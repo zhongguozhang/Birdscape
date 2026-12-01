@@ -23,7 +23,7 @@ try {
   });
   const settings = await desktop.firstWindow();
   await settings.getByRole('heading', { name: 'Birdscape', exact: true }).waitFor();
-  await settings.getByLabel('Language', { exact: true }).selectOption('zh');
+  await settings.getByLabel('Language').selectOption('zh');
   await settings.getByRole('heading', { name: '鸟境 · Birdscape', exact: true }).waitFor();
   await settings.getByRole('combobox').filter({
     has: settings.getByRole('option', { name: '60 秒', exact: true })
