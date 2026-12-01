@@ -2,6 +2,8 @@ name: Release smoke tests
 
 on:
   workflow_dispatch:
+  release:
+    types: [published]
 
 permissions:
   contents: read
@@ -13,31 +15,39 @@ jobs:
       matrix:
         include:
           - runner: macos-15-intel
-            target: darwin-x64
+            package: Birdscape-1.0.0-macos-x64.dmg
           - runner: windows-2025
-            target: win32-x64
+            package: Birdscape-1.0.0-windows-x64.zip
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 24.22.3
           package-manager-cache: false
       - run: npm install --global pnpm@11.25.0
       - run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Download published package
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || 'v1.0.0' }}
+          PACKAGE: ${{ matrix.package }}
+        run: gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$PACKAGE" --dir release-assets
       - name: Test Intel Mac DMG
         if: runner.os == 'macOS'
         run: |
-          python3 scripts/package-release.py --target ${{ matrix.target }}
           mount_path=$(mktemp -d "$RUNNER_TEMP/birdscape.XXXXXX")
-          hdiutil attach -nobrowse -readonly -mountpoint "$mount_path" artifacts/release-1.0/dist/Birdscape-1.0.0-macos-x64.dmg
+          hdiutil attach -nobrowse -readonly -mountpoint "$mount_path" release-assets/Birdscape-1.0.0-macos-x64.dmg
           trap 'hdiutil detach "$mount_path"' EXIT
           node scripts/verify-release.mjs "$mount_path/Birdscape.app/Contents/MacOS/Birdscape"
       - name: Test Windows x64 ZIP
         if: runner.os == 'Windows'
         run: |
-          python scripts/package-release.py --target ${{ matrix.target }}
+          $PSNativeCommandUseErrorActionPreference = $true
           $distribution = Join-Path $env:RUNNER_TEMP BirdscapeRelease
-          Expand-Archive -Path artifacts/release-1.0/dist/Birdscape-1.0.0-windows-x64.zip -DestinationPath $distribution
+          Expand-Archive -Path release-assets/Birdscape-1.0.0-windows-x64.zip -DestinationPath $distribution
           node scripts/verify-release.mjs (Join-Path $distribution Birdscape/Birdscape.exe)

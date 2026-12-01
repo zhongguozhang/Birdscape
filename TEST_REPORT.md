@@ -4,7 +4,8 @@
 
 - 使用官方 Electron 43.8.13 的 SHA-256 核验三份运行时。两份 DMG 校验和、应用临时签名校验、Mach-O 架构检查及 Windows ZIP CRC、PE x64 检查均通过。发行包只含 13 个正式合成条目和 11 幅匹配图谱。
 - Apple Silicon 环境验证依赖锁文件可重装、Svelte 检查 0 个错误与警告、原始 Worklet 44/44 通过。数据包收录和拒绝分支、自然调度回归均通过。
-- 正式应用离线冒烟测试入口为 `node scripts/verify-release.mjs <打包后的可执行文件>`。Intel 和 Windows 由公开仓库的 Release smoke tests 工作流运行。
+- 实际挂载 Apple Silicon DMG 启动 Electron 43.8.13 正式包。模拟离线时完成中英文设置切换、全屏、约一分钟换展、两种图谱与 Worklet 主角鸣声对应、有效 PCM 输出，以及 Escape 退出。
+- 正式应用离线冒烟测试入口为 `node scripts/verify-release.mjs <打包后的可执行文件>`。GitHub Release smoke tests 工作流下载并测试实际发布的 Intel Mac 和 Windows 文件。首轮跨平台验证发现 Windows 默认换行转换会破坏固定资源的哈希，已通过 Git 属性固定资源字节。Intel 测试机制作镜像遇到 `Resource busy`，测试流程改用正式发布包。
 - macOS 未作 Developer ID 签名或 Apple 公证。Windows 未作 Authenticode 签名。系统实际锁屏、休眠、唤醒和扬声器听感沿用未验证项。
 
 ## V0.1 验收记录

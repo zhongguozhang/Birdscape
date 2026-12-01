@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# The upstream files are verified byte for byte against their source.
+vendor/lyrebird/** -text
