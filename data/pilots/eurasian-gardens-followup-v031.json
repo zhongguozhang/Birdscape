@@ -1,0 +1,20 @@
+{
+  "upstream": "37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
+  "sourceManifest": "data/pilots/eurasian-gardens-followup-sources-v031.json",
+  "minimumSnrDb": 10,
+  "species": {
+    "alauda_arvensis": {
+      "fit": "bl-w1cdr0001421-bd2",
+      "holdout": "commons-skylark-gerding",
+      "bandHz": [1800, 9200],
+      "basis": "Wide passband encompassing the principal frequencies seen in the first Skylark take."
+    },
+    "upupa_epops": {
+      "fit": "xc135728",
+      "holdout": "commons-hoopoe-arkhipov",
+      "bandHz": [330, 1200],
+      "basis": "Range around the approximately 500 Hz song fundamental, retaining the lower harmonics.",
+      "source": "https://www.fssbirding.org.uk/hoopoesonogram.htm"
+    }
+  }
+}

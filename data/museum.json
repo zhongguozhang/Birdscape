@@ -1,0 +1,461 @@
+[
+  {
+    "id": "turdus_merula",
+    "synthesisId": "turdus_merula",
+    "scientific": "Turdus merula",
+    "english": "Common Blackbird",
+    "chinese": "欧乌鸫",
+    "historical": "Merula vulgaris",
+    "order": "Passeriformes",
+    "family": "Turdidae",
+    "range": {
+      "zh": "欧洲、西部亚洲及北非部分地区",
+      "en": "Europe, western Asia and parts of North Africa"
+    },
+    "habitat": {
+      "zh": "林地、树篱及庭园",
+      "en": "Woodland, hedges and gardens"
+    },
+    "voice": {
+      "zh": "圆润的笛音组成起伏鸣句。",
+      "en": "Rounded, fluted notes form flowing phrases."
+    },
+    "sources": [
+      "https://historical-bird-plates.wells.ee/gould-britain/ii-37/",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json",
+      "https://science.ebird.org/en/status-and-trends/species/eurbla/range-map"
+    ],
+    "plate": {
+      "title": "Blackbird",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": 1873,
+      "folio": "The Birds of Great Britain",
+      "plate": "ii-37",
+      "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-37/",
+      "scan": "https://www.biodiversitylibrary.org/page/53020476",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-britain-v2/sheet-birdsgreatbrita2goul-0152.jpg",
+      "file": "/museum/turdus_merula.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-37-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "以历史图谱的欧乌鸫为准，与现代 Turdus merula 同种。",
+        "en": "The historical plate’s Merula vulgaris is the modern Turdus merula."
+      }
+    }
+  },
+  {
+    "id": "parus_minor",
+    "synthesisId": "parus_minor",
+    "scientific": "Parus minor",
+    "english": "Japanese Tit",
+    "chinese": "日本山雀",
+    "historical": "Parus minor",
+    "order": "Passeriformes",
+    "family": "Paridae",
+    "range": {
+      "zh": "东亚，包括日本及东亚大陆部分地区",
+      "en": "East Asia, including Japan and parts of the adjacent mainland"
+    },
+    "habitat": {
+      "zh": null,
+      "en": null
+    },
+    "voice": {
+      "zh": "合成曲库包括成组的短哨音及联络叫。",
+      "en": "The synthesis repertoire includes grouped short whistles and contact calls."
+    },
+    "sources": [
+      "https://historical-bird-plates.wells.ee/gould-asia/ii-56/",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json"
+    ],
+    "plate": {
+      "title": "Chinese Tit",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": 1883,
+      "folio": "The Birds of Asia",
+      "plate": "ii-56",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/ii-56/",
+      "scan": "https://www.biodiversitylibrary.org/page/38534213",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-asia-v1/sheet-BirdsAsiaJohnGoIIGoul-0232.jpg",
+      "file": "/museum/parus_minor.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/ii-56-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "图版题名 Parus minor。采用现有鸣库的狭义日本山雀；合并分类中对应 Parus cinereus 的 minor 群，未扩大到整个亚洲山雀。",
+        "en": "The engraved Parus minor is the narrowly defined Japanese Tit used by Lyrebird. In lumped taxonomies it is the minor group of Parus cinereus."
+      }
+    }
+  },
+  {
+    "id": "luscinia_megarhynchos",
+    "synthesisId": "luscinia_megarhynchos",
+    "scientific": "Luscinia megarhynchos",
+    "english": "Common Nightingale",
+    "chinese": "新疆歌鸲",
+    "historical": "Philomela luscinia",
+    "order": "Passeriformes",
+    "family": "Muscicapidae",
+    "range": {
+      "zh": "欧洲及西亚部分地区繁殖，迁徙种群越冬于非洲。",
+      "en": "Breeds in parts of Europe and western Asia; migratory populations winter in Africa."
+    },
+    "habitat": {
+      "zh": null,
+      "en": null
+    },
+    "voice": {
+      "zh": "曲库由连串哨音和变化快速的花腔组成。",
+      "en": "The synthesis repertoire combines whistles with fast flourishes."
+    },
+    "sources": [
+      "https://historical-bird-plates.wells.ee/gould-europe/116/",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json",
+      "https://science.ebird.org/en/status-and-trends/species/comnig1/range-map"
+    ],
+    "plate": {
+      "title": "Nightingale",
+      "author": "John Gould & Elizabeth Gould",
+      "year": 1837,
+      "folio": "The Birds of Europe",
+      "plate": "116",
+      "source": "https://historical-bird-plates.wells.ee/gould-europe/116/",
+      "scan": "https://www.biodiversitylibrary.org/page/42173633",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIIGoul-0276.jpg",
+      "file": "/museum/luscinia_megarhynchos.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-europe/116-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "欧洲卷第 116 版为普通夜莺，须与第 117 版的 Luscinia luscinia 区分。",
+        "en": "Plate 116 is the Common Nightingale; plate 117 represents the Thrush Nightingale, Luscinia luscinia."
+      }
+    }
+  },
+  {
+    "id": "troglodytes_troglodytes",
+    "synthesisId": "troglodytes_troglodytes",
+    "scientific": "Troglodytes troglodytes",
+    "english": "Eurasian Wren",
+    "chinese": "鹪鹩",
+    "historical": "Troglodytes europaeus",
+    "order": "Passeriformes",
+    "family": "Troglodytidae",
+    "range": {
+      "zh": "欧亚大陆广布。",
+      "en": "Widespread across Eurasia."
+    },
+    "habitat": {
+      "zh": null,
+      "en": null
+    },
+    "voice": {
+      "zh": "合成曲库包含急促颤音和短促叫声。",
+      "en": "The synthesis repertoire includes rapid trills and short calls."
+    },
+    "sources": [
+      "https://historical-bird-plates.wells.ee/gould-britain/ii-63/",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json",
+      "https://science.ebird.org/en/status-and-trends/species/winwre4/range-map"
+    ],
+    "plate": {
+      "title": "Common Wren",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": 1873,
+      "folio": "The Birds of Great Britain",
+      "plate": "ii-63",
+      "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-63/",
+      "scan": "https://www.biodiversitylibrary.org/page/53020580",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-britain-v2/sheet-birdsgreatbrita2goul-0256.jpg",
+      "file": "/museum/troglodytes_troglodytes.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-63-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "Troglodytes europaeus 是欧亚鹪鹩的历史名称。",
+        "en": "Troglodytes europaeus is a historical name for the Eurasian Wren."
+      }
+    }
+  },
+  {
+    "id": "cuculus_canorus",
+    "synthesisId": "cuculus_canorus",
+    "scientific": "Cuculus canorus",
+    "english": "Common Cuckoo",
+    "chinese": "大杜鹃",
+    "historical": "Cuculus canorus",
+    "order": "Cuculiformes",
+    "family": "Cuculidae",
+    "range": {
+      "zh": "繁殖区横跨欧亚，部分种群迁往非洲等地越冬。",
+      "en": "Breeds across Eurasia, with some populations wintering in Africa."
+    },
+    "habitat": {
+      "zh": null,
+      "en": null
+    },
+    "voice": {
+      "zh": "雄鸟典型的两音节鸣叫，第二音较低。",
+      "en": "The male’s familiar two-note call drops in pitch on the second note."
+    },
+    "sources": [
+      "https://historical-bird-plates.wells.ee/gould-europe/240/",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json",
+      "https://science.ebird.org/en/status-and-trends/species/comcuc/range-map"
+    ],
+    "plate": {
+      "title": "Common Cuckoo",
+      "author": "John Gould & Elizabeth Gould",
+      "year": 1837,
+      "folio": "The Birds of Europe",
+      "plate": "240",
+      "source": "https://historical-bird-plates.wells.ee/gould-europe/240/",
+      "scan": "https://www.biodiversitylibrary.org/page/42357638",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIIIGoul-0374.jpg",
+      "file": "/museum/cuculus_canorus.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-europe/240-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "图版与鸣库均为 Cuculus canorus；选用仅标识该种的欧洲卷图版。",
+        "en": "The European plate and the synthesis inventory both identify Cuculus canorus."
+      }
+    }
+  },
+  {
+    "id": "strix_aluco",
+    "synthesisId": "strix_aluco",
+    "scientific": "Strix aluco",
+    "english": "Tawny Owl",
+    "chinese": "西灰林鸮",
+    "historical": "Syrnium aluco",
+    "order": "Strigiformes",
+    "family": "Strigidae",
+    "range": {
+      "zh": null,
+      "en": null
+    },
+    "habitat": {
+      "zh": null,
+      "en": null
+    },
+    "voice": {
+      "zh": "鸣库以低频、拉长的呜声为主要音节。",
+      "en": "The synthesis voice emphasizes low, drawn-out hoots."
+    },
+    "sources": [
+      "https://historical-bird-plates.wells.ee/gould-europe/47/",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json"
+    ],
+    "plate": {
+      "title": "Tawny or Wood Owl",
+      "author": "John Gould & Elizabeth Gould",
+      "year": 1837,
+      "folio": "The Birds of Europe",
+      "plate": "47",
+      "source": "https://historical-bird-plates.wells.ee/gould-europe/47/",
+      "scan": "https://www.biodiversitylibrary.org/page/42174427",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIGoul-0214.jpg",
+      "file": "/museum/strix_aluco.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-europe/47-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "Syrnium aluco 与图版所印 Strix aluco 为同一物种。",
+        "en": "Syrnium aluco and the engraved Strix aluco refer to the same species."
+      }
+    }
+  },
+  {
+    "id": "perisoreus_infaustus",
+    "synthesisId": "perisoreus_infaustus",
+    "scientific": "Perisoreus infaustus",
+    "english": "Siberian Jay",
+    "chinese": "北噪鸦",
+    "historical": "Garrulus infaustus",
+    "order": "Passeriformes",
+    "family": "Corvidae",
+    "range": {
+      "zh": "欧亚大陆北部。",
+      "en": "Northern Eurasia."
+    },
+    "habitat": {
+      "zh": "北方针叶林。",
+      "en": "Boreal coniferous forests."
+    },
+    "voice": {
+      "zh": "合成曲库包含遇到鹰时的警戒叫声。",
+      "en": "The synthesis repertoire includes alarm calls given in response to hawks."
+    },
+    "sources": [
+      "https://historical-bird-plates.wells.ee/gould-europe/215/",
+      "https://www.biodiversitylibrary.org/part/317396",
+      "https://ebird.org/species/sibjay1",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json"
+    ],
+    "plate": {
+      "title": "Siberian Jay",
+      "author": "Edward Lear · C. Hullmandel",
+      "year": 1837,
+      "folio": "The Birds of Europe",
+      "plate": "215",
+      "source": "https://historical-bird-plates.wells.ee/gould-europe/215/",
+      "scan": "https://www.biodiversitylibrary.org/page/42357538",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIIIGoul-0274.jpg",
+      "file": "/museum/perisoreus_infaustus.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-europe/215-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://www.biodiversitylibrary.org/part/317396",
+      "mapping": {
+        "zh": "第 215 图版题记 Garrulus infaustus，对应北噪鸦 Perisoreus infaustus。",
+        "en": "Plate 215 depicts Garrulus infaustus, the Siberian Jay now placed in Perisoreus."
+      }
+    }
+  },
+  {
+    "id": "poecile_atricapillus",
+    "synthesisId": "poecile_atricapillus",
+    "scientific": "Poecile atricapillus",
+    "english": "Black-capped Chickadee",
+    "chinese": "黑顶山雀",
+    "historical": "Parus atricapillus",
+    "order": "Passeriformes",
+    "family": "Paridae",
+    "range": {
+      "zh": "北美北部，包括加拿大南部和美国北部。",
+      "en": "Northern North America, including southern Canada and the northern United States."
+    },
+    "habitat": {
+      "zh": "阔叶林与混合林，也常见于有树木的庭园。",
+      "en": "Deciduous and mixed woods, including wooded gardens."
+    },
+    "voice": {
+      "zh": "曲库含清亮的哨音及 chick-a-dee 联络声。",
+      "en": "The synthesis repertoire includes clear whistles and chick-a-dee calls."
+    },
+    "sources": [
+      "https://www.nga.gov/artworks/32494-chestnut-backed-titmouse-black-capped-titmouse-and-chestnut-crowned-titmouse",
+      "https://historical-bird-plates.wells.ee/havell/353/",
+      "https://www.audubon.org/field-guide/bird/black-capped-chickadee",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json"
+    ],
+    "plate": {
+      "title": "Black-capt Titmouse (figs. 3–4)",
+      "author": "John James Audubon · Robert Havell Jr.",
+      "year": 1837,
+      "folio": "The Birds of America",
+      "plate": "353",
+      "source": "https://www.nga.gov/artworks/32494-chestnut-backed-titmouse-black-capped-titmouse-and-chestnut-crowned-titmouse",
+      "scan": "https://www.nga.gov/artworks/32494-chestnut-backed-titmouse-black-capped-titmouse-and-chestnut-crowned-titmouse",
+      "file": "/museum/poecile_atricapillus.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Robert_Havell_after_John_James_Audubon%2C_Chestnut-backed_Titmouse%2C_Black-capped_Titmouse_and_Chestnut-crowned_Titmouse%2C_1837%2C_NGA_32494.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/4/45/Robert_Havell_after_John_James_Audubon%2C_Chestnut-backed_Titmouse%2C_Black-capped_Titmouse_and_Chestnut-crowned_Titmouse%2C_1837%2C_NGA_32494.jpg",
+      "license": "Public Domain",
+      "licenseSource": "https://www.nga.gov/artworks/32494-chestnut-backed-titmouse-black-capped-titmouse-and-chestnut-crowned-titmouse",
+      "mapping": {
+        "zh": "只裁出第 353 版编号 3、4 的雄鸟和雌鸟。原标 Parus atricapillus，现为 Poecile atricapillus。",
+        "en": "Crop shows only figures 3 and 4, the male and female labelled Parus atricapillus. The current name is Poecile atricapillus."
+      }
+    }
+  },
+  {
+    "id": "horornis_diphone",
+    "scientific": "Horornis diphone",
+    "english": "Japanese Bush Warbler",
+    "chinese": "日本树莺",
+    "historical": "Salicaria cantans",
+    "family": "Cettiidae",
+    "range": {
+      "zh": "日本及周边部分地区。",
+      "en": "Japan and parts of the surrounding region."
+    },
+    "habitat": {
+      "zh": "林下、灌丛及竹草密生处。",
+      "en": "Woodland undergrowth, thickets and dense bamboo grass."
+    },
+    "voice": {
+      "zh": "长哨后接短促而清晰的鸣句。",
+      "en": "A drawn-out whistle precedes its sharply articulated flourish."
+    },
+    "sources": [
+      "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000005/explanation/01",
+      "https://collections.si.edu/search/detail/edanmdm:siris_sil_920455?print=yes",
+      "https://academic.oup.com/auk/article/135/3/798/5148958",
+      "https://science.ebird.org/en/gbbc/use-ebird-data/gbbc/2022-ebird-taxonomy-update",
+      "https://www.qsr.mlit.go.jp/yamakuni/birds/bird/uguisu.html",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json"
+    ],
+    "synthesisId": "horornis_diphone",
+    "order": "Passeriformes",
+    "plate": {
+      "title": "Salicaria cantans",
+      "author": "Joseph Wolf",
+      "year": 1850,
+      "folio": "Fauna Japonica · Aves (1850 bound edition)",
+      "plate": "XIX",
+      "source": "https://commons.wikimedia.org/wiki/File:Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+      "scan": "https://archive.org/details/faunajaponicasi4sieb/page/n206",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf#page=207",
+      "file": "/museum/horornis_diphone.jpg",
+      "license": "Public Domain",
+      "licenseSource": "https://commons.wikimedia.org/wiki/File:Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+      "mapping": {
+        "zh": "日本雄鸟图版 Salicaria cantans，经 Cettia diphone 对应 Horornis diphone 的 cantans 群。",
+        "en": "Plate XIX shows the Japanese male Salicaria cantans, in the cantans group of Horornis diphone (formerly Cettia diphone)."
+      }
+    }
+  },
+  {
+    "id": "zosterops_japonicus",
+    "scientific": "Zosterops japonicus",
+    "english": "Warbling White-eye",
+    "chinese": "日本绣眼鸟",
+    "historical": "Zosterops japonicus",
+    "family": "Zosteropidae",
+    "range": {
+      "zh": "见于日本。日本北部的种群有迁徙。",
+      "en": "Occurs in Japan. Populations in northern Japan migrate."
+    },
+    "habitat": {
+      "zh": "有树木的林地。",
+      "en": "Wooded habitats."
+    },
+    "voice": {
+      "zh": "多段高音细鸣连成变化迅速的鸣句。",
+      "en": "High notes form a rapidly varying warble."
+    },
+    "activity": {
+      "zh": "在日本部分地区，清晨常能听见鸣唱。",
+      "en": "Often heard singing in the morning in parts of Japan."
+    },
+    "sources": [
+      "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000005/explanation/01",
+      "https://www.mlit.go.jp/tagengo-db/en/R4-00456.html",
+      "https://www.mlit.go.jp/tagengo-db/en/R2-00819.html",
+      "https://www.mlit.go.jp/tagengo-db/R1-02826.html",
+      "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/data/inventory.json"
+    ],
+    "synthesisId": "zosterops_japonicus",
+    "order": "Passeriformes",
+    "plate": {
+      "title": "Zosterops japonicus",
+      "author": "C. J. Temminck & H. Schlegel (volume authors)",
+      "year": 1850,
+      "folio": "Fauna Japonica · Aves (1850 bound edition)",
+      "plate": "XXII",
+      "source": "https://commons.wikimedia.org/wiki/File:Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+      "scan": "https://archive.org/details/faunajaponicasi4sieb/page/n222",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf#page=223",
+      "file": "/museum/zosterops_japonicus.jpg",
+      "license": "Public Domain",
+      "licenseSource": "https://commons.wikimedia.org/wiki/File:Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+      "mapping": {
+        "zh": "第 XXII 版及原书第 57 页标注日本原产的 Zosterops japonicus。",
+        "en": "Plate XXII and page 57 identify Zosterops japonicus from Japan."
+      }
+    }
+  }
+]

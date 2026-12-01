@@ -1,0 +1,278 @@
+<script lang="ts">
+  import { onMount, tick } from 'svelte';
+  import type { ForestAudio } from './forest';
+  import { museumDeck, museumWords, nextExhibit, type Exhibit } from './museum';
+  import type { Desktop, Settings } from './settings';
+
+  let { settings, clock, complete, desktop }: {
+    settings: Settings; clock: string; complete: () => void;
+    desktop?: Pick<Desktop, 'lastMuseumExhibit' | 'rememberMuseumExhibit'>;
+  } = $props();
+  const transitionMs = 1500;
+  let exhibit = $state.raw<Exhibit>();
+  let fading = $state(false);
+  let failure = $state<'' | 'empty' | 'unavailable' | 'audioError'>('');
+  let edition = $state(0);
+  let wave = $state<HTMLCanvasElement>();
+  let audio: ForestAudio | undefined;
+  let starting: Promise<ForestAudio> | undefined;
+  const lifetime = new AbortController();
+  let primary: 'en' | 'zh' = $derived(settings.museumLanguage === 'en' ? 'en' : 'zh');
+  let t = $derived(museumWords[primary]);
+  let bilingual = $derived(settings.museumLanguage === 'both');
+  let facts = $derived(exhibit ? [
+    { key: 'range' as const, ...exhibit.range },
+    { key: 'habitat' as const, ...exhibit.habitat },
+    { key: 'activity' as const, ...exhibit.activity },
+    { key: 'voice' as const, ...exhibit.voice }
+  ].filter((fact) => fact[primary] || (bilingual && fact.en)) : []);
+
+  function pause(ms: number) {
+    return new Promise<boolean>((resolve) => {
+      if (lifetime.signal.aborted) { resolve(false); return; }
+      const cancel = () => { clearTimeout(timer); resolve(false); };
+      const timer = setTimeout(() => {
+        lifetime.signal.removeEventListener('abort', cancel);
+        resolve(true);
+      }, ms);
+      lifetime.signal.addEventListener('abort', cancel, { once: true });
+    });
+  }
+
+  async function decode(item: Exhibit) {
+    const image = new Image();
+    image.src = item.plate.file;
+    const decoded = await Promise.race([image.decode().then(() => true, () => false), pause(8000).then(() => false)]);
+    return decoded ? image : undefined;
+  }
+
+  export async function stop() {
+    lifetime.abort();
+    await Promise.allSettled([audio?.close(), starting?.then((instance) => instance.close())]);
+  }
+
+  async function play(item: Exhibit) {
+    try {
+      const [{ ForestAudio }, { birds }] = await Promise.all([import('./forest'), import('./catalog')]);
+      if (lifetime.signal.aborted) return;
+      const bird = birds.find((candidate) => candidate.id === item.synthesisId && candidate.scientific === item.scientific);
+      if (!bird) throw new Error(`Missing synthesis voice for ${item.id}`);
+      if (!audio) {
+        starting = ForestAudio.create(settings);
+        const instance = await starting;
+        starting = undefined;
+        if (lifetime.signal.aborted) { await instance.close(); return; }
+        audio = instance;
+      }
+      audio.setHero(bird);
+    } catch (error) {
+      starting = undefined;
+      console.error('Museum audio:', error);
+      await audio?.close().catch(console.error);
+      audio = undefined;
+      failure = 'audioError';
+    }
+  }
+
+  async function rotate() {
+    const deck = museumDeck(settings).slice();
+    if (!deck.length) { failure = 'empty'; return; }
+    const random = settings.museumOrder === 'random';
+    const expiry = settings.minutes ? performance.now() + settings.minutes * 60_000 : Infinity;
+    const lastId = random ? await desktop?.lastMuseumExhibit().catch(console.warn) : undefined;
+    if (lifetime.signal.aborted) return;
+    const previous = deck.find((candidate) => candidate.id === lastId);
+    let item = nextExhibit(deck, previous, random);
+    let decoded = await decode(item);
+    while (!decoded && !lifetime.signal.aborted) {
+      deck.splice(deck.indexOf(item), 1);
+      if (!deck.length) { failure = 'unavailable'; return; }
+      item = nextExhibit(deck, previous, random);
+      decoded = await decode(item);
+    }
+    while (decoded && !lifetime.signal.aborted) {
+      exhibit = item;
+      edition++;
+      fading = false;
+      failure = '';
+      await tick();
+      if (lifetime.signal.aborted) return;
+      desktop?.rememberMuseumExhibit(item.id);
+      // The same exhibit supplies both the displayed plate and the foreground voice.
+      const playing = play(item);
+      const switching = deck.length > 1 && settings.museumOrder !== 'fixed';
+      const next = switching ? nextExhibit(deck, item, random) : item;
+      const upcoming = switching ? decode(next) : Promise.resolve(decoded);
+      const length = switching ? settings.museumDuration * 1000 : Infinity;
+      const untilEnd = expiry - performance.now();
+      const untilTransition = length - (switching ? transitionMs : 0);
+      const dwell = Math.min(untilTransition, untilEnd);
+      if (Number.isFinite(dwell) && !await pause(Math.max(0, dwell))) return;
+      if (!Number.isFinite(dwell)) { await playing; return; }
+      if (untilEnd <= untilTransition || performance.now() >= expiry) {
+        await stop();
+        complete();
+        return;
+      }
+      let nextImage = await upcoming;
+      if (!nextImage) {
+        deck.splice(deck.indexOf(next), 1);
+        if (lifetime.signal.aborted) return;
+        // Keep the verified current plate and voice while an unreadable one is skipped.
+        const available = deck.filter((candidate) => candidate !== item);
+        for (const candidate of available) {
+          nextImage = await decode(candidate);
+          if (nextImage) {
+            await transition(playing);
+            item = candidate;
+            decoded = nextImage;
+            break;
+          }
+          deck.splice(deck.indexOf(candidate), 1);
+        }
+        if (!nextImage) {
+          if (Number.isFinite(expiry) && await pause(Math.max(0, expiry - performance.now()))) {
+            await stop();
+            complete();
+          }
+          return;
+        }
+      } else {
+        await transition(playing);
+        item = next;
+        decoded = nextImage;
+      }
+    }
+  }
+
+  async function transition(playing: Promise<void>) {
+    fading = true;
+    const dwell = pause(transitionMs);
+    await playing;
+    audio?.dimHero();
+    await dwell;
+  }
+
+  onMount(() => {
+    void rotate().catch((error) => { console.error('Museum rotation:', error); failure = 'unavailable'; void stop(); });
+    let frame = 0;
+    let last = 0;
+    const samples = new Float32Array(512);
+    const draw = (now: number) => {
+      frame = requestAnimationFrame(draw);
+      if (!wave || now - last < 90) return;
+      last = now;
+      const ctx = wave.getContext('2d');
+      if (!ctx) return;
+      const { width, height } = wave;
+      ctx.clearRect(0, 0, width, height);
+      const analyser = audio?.analyser;
+      if (!analyser || !audio?.activeBirdIds.length) return;
+      analyser.fftSize = samples.length;
+      analyser.getFloatTimeDomainData(samples);
+      ctx.beginPath();
+      for (const [i, sample] of samples.entries()) {
+        const x = width * i / (samples.length - 1);
+        const y = height * (0.5 + Math.tanh(sample * 14) * Math.sin(Math.PI * i / (samples.length - 1)) * 0.45);
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = 'rgba(75, 57, 38, 0.55)';
+      ctx.stroke();
+    };
+    if (settings.museumWave) frame = requestAnimationFrame(draw);
+    return () => { cancelAnimationFrame(frame); void stop(); };
+  });
+</script>
+
+<div class="museum" class:center={settings.museumLayout === 'center'} class:wide={settings.museumLayout === 'wide'}
+  class:auto={settings.museumLayout === 'auto'} style:--paper-light={settings.museumBrightness}>
+  <header>
+    <div class="museum-title">Birdscape <span>{t.title}</span></div>
+    {#if settings.clock}<time>{clock}</time>{/if}
+  </header>
+  {#if exhibit}
+    <article class:fading data-exhibit={exhibit.id} style:--drift={edition % 2 ? '0px' : '5px'}>
+      <figure>
+        <img src={exhibit.plate.file} alt={primary === 'zh' ? exhibit.chinese : exhibit.english} draggable="false" />
+      </figure>
+      <section class="label">
+        <div class="classification"><span>{exhibit.order}</span><span>{exhibit.family}</span></div>
+        <h1 lang={primary === 'zh' ? 'zh-CN' : 'en'}>{primary === 'zh' ? exhibit.chinese : exhibit.english}</h1>
+        {#if bilingual}<p class="english" lang="en">{exhibit.english}</p>{/if}
+        <p class="latin"><i>{exhibit.scientific}</i></p>
+        {#if settings.museumInfo && facts.length}
+          <dl>
+            {#each facts as fact (fact.key)}
+              <div><dt>{t[fact.key]}{#if bilingual} <span lang="en">{museumWords.en[fact.key]}</span>{/if}</dt>
+                <dd>{fact[primary]}{#if bilingual && fact.en}<span lang="en">{fact.en}</span>{/if}</dd>
+              </div>
+            {/each}
+          </dl>
+        {/if}
+        <footer>
+          <cite>{exhibit.plate.folio}</cite>
+          <span>{exhibit.plate.author} · {exhibit.plate.year}</span>
+        </footer>
+        {#if settings.museumWave}<canvas bind:this={wave} width="420" height="34" aria-label={t.wave}></canvas>{/if}
+      </section>
+    </article>
+  {/if}
+  {#if failure}<p class="failure" role="status">{t[failure]}</p>{/if}
+</div>
+
+<style>
+  .museum {
+    position: relative; width: 100%; min-height: 100dvh; padding: clamp(22px, 3.5vh, 44px) clamp(22px, 5vw, 112px);
+    display: flex; flex-direction: column; color: #382c21;
+    background:
+      radial-gradient(ellipse at 44% 36%, #fffbeb68, transparent 67%),
+      repeating-linear-gradient(126deg, #8e603908 0 1px, transparent 1px 4px),
+      #eee6d2;
+    filter: brightness(var(--paper-light));
+    font-family: Baskerville, Georgia, 'Songti SC', 'Noto Serif CJK SC', serif;
+  }
+  header { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid #78604455; gap: 20px; padding-bottom: 13px; color: #62513d }
+  .museum-title { font-size: clamp(15px, 2.4vw, 24px); letter-spacing: .14em; font-variant: small-caps; white-space: nowrap }
+  .museum-title span { font-variant: normal; margin-left: .65em; font-size: .63em; letter-spacing: .08em; border-left: 1px solid #78604455; padding-left: .9em }
+  time { font-size: clamp(15px, 2.2vw, 21px); font-variant-numeric: tabular-nums; white-space: nowrap }
+  article { flex: 1; display: grid; justify-content: center; justify-items: center; align-content: center; gap: clamp(15px, 3vh, 36px); padding-block: 18px 8px; opacity: 1; transition: opacity 1.5s ease; transform: translateY(var(--drift)); }
+  .wide article { grid-template-columns: minmax(0, 1.45fr) minmax(0, .85fr); align-items: center; align-content: center; justify-items: center; gap: clamp(20px, 4vw, 88px) }
+  article.fading { opacity: 0 }
+  figure { margin: 0; min-width: 0; width: 100%; display: grid; place-items: center; }
+  figure img { display: block; width: 100%; height: min(48vh, 580px); object-fit: contain; mix-blend-mode: multiply }
+  .wide figure img { height: min(78vh, 1000px); }
+  .label { width: min(100%, 470px); text-align: center; }
+  .wide .label { text-align: left; justify-self: start }
+  .classification { display: flex; justify-content: center; gap: 14px; color: #6d4d36; text-transform: uppercase; font-size: clamp(9px, 1.1vw, 12px); letter-spacing: .16em; }
+  .wide .classification { justify-content: start }
+  h1 { font-size: clamp(32px, 4.3vw, 67px); line-height: 1.08; font-weight: 500; margin: .27em 0 .05em; letter-spacing: -.015em; text-wrap: balance }
+  .english { font-size: clamp(19px, 2.1vw, 31px); margin: 0 0 .35em; color: #5d4936 }
+  .latin { font-size: clamp(16px, 1.7vw, 25px); color: #604b36; margin: .35em 0 .65em }
+  dl { margin: 12px 0; text-align: left; display: grid; gap: 7px; }
+  dl div { display: grid; grid-template-columns: minmax(64px, .27fr) 1fr; gap: 7px; }
+  dt { font-size: clamp(11px, 1.25vw, 14px); color: #6d4d36; font-weight: 600; }
+  dd { margin: 0; font-size: clamp(11px, 1.4vw, 16px); line-height: 1.35 }
+  dd span, dt span { display: block; color: #665641; }
+  footer { border-top: 1px solid #78604455; padding-top: 9px; display: flex; flex-direction: column; gap: 2px; margin-top: 10px; color: #65543f; font-size: clamp(10px, 1.2vw, 14px) }
+  canvas { display: block; max-width: 100%; height: 29px; margin-top: 6px }
+  .failure { text-align: center; font-size: 14px; color: #6d4d36 }
+  @media (min-aspect-ratio: 4/3) and (min-width: 820px) {
+    .auto article { grid-template-columns: minmax(0, 1.45fr) minmax(0, .85fr); align-items: center; justify-items: center; gap: clamp(20px, 4vw, 88px) }
+    .auto figure img { height: min(78vh, 1000px) }
+    .auto .label { text-align: left; justify-self: start }
+    .auto .classification { justify-content: start }
+  }
+  @media (max-width: 680px) {
+    .wide article { grid-template-columns: minmax(0, 1fr); }
+    .wide figure img { height: 42vh; }
+    figure img { height: 42vh; }
+    dl { gap: 4px; }
+  }
+  @media (max-height: 660px) {
+    .museum { padding-block: 15px; }
+    article { gap: 10px; }
+    h1 { font-size: clamp(24px, 4vw, 48px); }
+    dl { gap: 3px; margin-block: 6px; }
+  }
+  @media (prefers-reduced-motion: reduce) { article { transition: none; } }
+</style>

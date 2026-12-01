@@ -1,0 +1,272 @@
+{
+  "species": [
+    {
+      "id": "upupa_epops",
+      "common": "Eurasian Hoopoe",
+      "scientific": "Upupa epops",
+      "bank": "learned",
+      "summary": "Learned from 1 field recordings: 6 syllable types fitted from 78 segmented syllables. No documented function is attached to any of them.",
+      "syllables": [
+        {
+          "id": "L00",
+          "label": "learned L00 · 551 Hz · 104 ms",
+          "function": "",
+          "confidence": "unlabelled",
+          "refs": [],
+          "dur": 0.104,
+          "level": 0.9,
+          "timbre": "reed",
+          "contour": [
+            [
+              0.0,
+              527.2
+            ],
+            [
+              1.0,
+              575.5
+            ]
+          ],
+          "attack": 0.004,
+          "hold": false,
+          "harmonic": 0.9,
+          "am": 12.0,
+          "amDepth": 0.8,
+          "formants": [
+            [
+              600.0,
+              6.0,
+              0.15
+            ],
+            [
+              1800.0,
+              6.0,
+              0.05
+            ],
+            [
+              3000.0,
+              6.0,
+              0.03
+            ],
+            [
+              4200.0,
+              6.0,
+              0.0214
+            ]
+          ],
+          "gammaScale": 0.5,
+          "tractQ": 12.0,
+          "rough": 0.65,
+          "learned": {
+            "members": 10,
+            "resynthesisCosine": 0.818,
+            "rivalCosine": 0.7998,
+            "nearestOwn": true,
+            "f0ErrorPercent": -4.0
+          }
+        },
+        {
+          "id": "L01",
+          "label": "learned L01 · 555 Hz · 107 ms",
+          "function": "",
+          "confidence": "unlabelled",
+          "refs": [],
+          "dur": 0.1067,
+          "level": 0.75,
+          "timbre": "buzz",
+          "contour": [
+            [
+              0.0,
+              527.2
+            ],
+            [
+              1.0,
+              584.7
+            ]
+          ],
+          "attack": 0.004,
+          "hold": false,
+          "harmonic": 0.0,
+          "am": 140.0,
+          "amDepth": 0.15,
+          "formants": [
+            [
+              600.0,
+              6.0,
+              0.15
+            ],
+            [
+              1800.0,
+              6.0,
+              0.05
+            ],
+            [
+              3000.0,
+              6.0,
+              0.03
+            ],
+            [
+              4200.0,
+              6.0,
+              0.0214
+            ]
+          ],
+          "gammaScale": 0.5,
+          "rough": 0.4,
+          "learned": {
+            "members": 16,
+            "resynthesisCosine": 0.8478,
+            "rivalCosine": 0.8317,
+            "nearestOwn": true,
+            "f0ErrorPercent": -2.96
+          }
+        },
+        {
+          "id": "L04",
+          "label": "learned L04 · 575 Hz · 112 ms",
+          "function": "",
+          "confidence": "unlabelled",
+          "refs": [],
+          "dur": 0.112,
+          "level": 0.9,
+          "timbre": "reed",
+          "contour": [
+            [
+              0.0,
+              553.6
+            ],
+            [
+              1.0,
+              597.9
+            ]
+          ],
+          "attack": 0.032,
+          "hold": false,
+          "harmonic": 0.2,
+          "am": 9.62,
+          "amDepth": 0.8,
+          "formants": [
+            [
+              600.0,
+              6.0,
+              0.15
+            ],
+            [
+              1800.0,
+              6.0,
+              0.05
+            ],
+            [
+              3000.0,
+              6.0,
+              0.03
+            ],
+            [
+              4200.0,
+              6.0,
+              0.0214
+            ]
+          ],
+          "tractQ": 6.0,
+          "rough": 0.2,
+          "learned": {
+            "members": 15,
+            "resynthesisCosine": 0.8886,
+            "rivalCosine": 0.8874,
+            "nearestOwn": true,
+            "f0ErrorPercent": 0.85
+          }
+        },
+        {
+          "id": "L05",
+          "label": "learned L05 · 576 Hz · 109 ms",
+          "function": "",
+          "confidence": "unlabelled",
+          "refs": [],
+          "dur": 0.1093,
+          "level": 0.9,
+          "timbre": "pure",
+          "contour": [
+            [
+              0.0,
+              556.5
+            ],
+            [
+              1.0,
+              596.6
+            ]
+          ],
+          "attack": 0.004,
+          "hold": false,
+          "harmonic": 0.2,
+          "am": 12.0,
+          "amDepth": 0.6,
+          "formants": [
+            [
+              600.0,
+              6.0,
+              0.15
+            ],
+            [
+              1800.0,
+              6.0,
+              0.05
+            ],
+            [
+              3000.0,
+              6.0,
+              0.03
+            ],
+            [
+              4200.0,
+              6.0,
+              0.0214
+            ]
+          ],
+          "tractQ": 20.0,
+          "rough": 0.65,
+          "learned": {
+            "members": 19,
+            "resynthesisCosine": 0.8613,
+            "rivalCosine": 0.8817,
+            "nearestOwn": false,
+            "f0ErrorPercent": -0.78
+          }
+        }
+      ],
+      "songs": [
+        {
+          "id": "triplet-1",
+          "label": "Three-note call",
+          "sequence": [
+            "L01",
+            "L04",
+            "L05"
+          ],
+          "gaps": [
+            0.0907,
+            0.0987
+          ],
+          "refs": [
+            "https://commons.wikimedia.org/wiki/File:Upupa_epops_%C2%B7_XC135728.ogg"
+          ]
+        },
+        {
+          "id": "triplet-2",
+          "label": "Three-note call",
+          "sequence": [
+            "L00",
+            "L04",
+            "L05"
+          ],
+          "gaps": [
+            0.0934,
+            0.1013
+          ],
+          "refs": [
+            "https://commons.wikimedia.org/wiki/File:Upupa_epops_%C2%B7_XC135728.ogg"
+          ]
+        }
+      ]
+    }
+  ]
+}

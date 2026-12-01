@@ -1,0 +1,117 @@
+{
+  "roster": [
+    {
+      "id": "erithacus_rubecula",
+      "zh": "欧亚鸲",
+      "layer": 0,
+      "recording": "bl-w1cdr0001425-bd16",
+      "spans": [
+        [
+          1.38,
+          4.34
+        ],
+        [
+          9.36,
+          11.6
+        ],
+        [
+          20.17,
+          23.13
+        ],
+        [
+          26.42,
+          28.15
+        ]
+      ]
+    },
+    {
+      "id": "sylvia_atricapilla",
+      "zh": "黑顶林莺",
+      "layer": 1,
+      "recording": "commons-blackcap-arkhipov",
+      "spans": [
+        [
+          0.96,
+          3.0
+        ],
+        [
+          8.17,
+          10.36
+        ],
+        [
+          14.6,
+          16.17
+        ]
+      ]
+    },
+    {
+      "id": "sitta_europaea",
+      "zh": "普通䴓",
+      "layer": 1,
+      "recording": "bl-w1cdr0001520-bd24",
+      "spans": [
+        [
+          8.23,
+          10.44
+        ],
+        [
+          14.61,
+          16.99
+        ],
+        [
+          20.58,
+          23.23
+        ],
+        [
+          36.12,
+          38.56
+        ]
+      ]
+    },
+    {
+      "id": "phylloscopus_collybita",
+      "zh": "叽喳柳莺",
+      "layer": 2,
+      "recording": "bl-w1cdr0001497-bd9",
+      "spans": [
+        [
+          5.28,
+          7.7
+        ],
+        [
+          17.18,
+          22.57
+        ],
+        [
+          29.17,
+          32.36
+        ],
+        [
+          37.15,
+          40.65
+        ]
+      ]
+    },
+    {
+      "id": "spilopelia_chinensis",
+      "zh": "珠颈斑鸠",
+      "layer": 0,
+      "forest": false,
+      "recording": "commons-spotted-dove-ianbu",
+      "spans": [
+        [
+          0.14,
+          1.12
+        ],
+        [
+          3.71,
+          4.7
+        ],
+        [
+          7.14,
+          8.13
+        ]
+      ]
+    }
+  ]
+}

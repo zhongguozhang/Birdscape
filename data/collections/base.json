@@ -1,0 +1,92 @@
+{
+  "id": "lyrebird-authored",
+  "license": "CC-BY-NC-SA-4.0",
+  "source": "https://github.com/sha5b/Lyrebird/tree/37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
+  "attribution": "Shahab Nedaei and Lyrebird contributors",
+  "schema": 1,
+  "parameterFormat": "lyrebird-inventory-v1",
+  "status": "released",
+  "version": "1.0.0",
+  "species": [
+    "parus_minor",
+    "poecile_atricapillus",
+    "perisoreus_infaustus",
+    "lonchura_striata",
+    "taeniopygia_guttata",
+    "horornis_diphone",
+    "turdus_merula",
+    "luscinia_megarhynchos",
+    "troglodytes_troglodytes",
+    "cuculus_canorus",
+    "strix_aluco",
+    "zosterops_japonicus"
+  ],
+  "files": {
+    "inventory": {
+      "path": "vendor/lyrebird/data/inventory.json",
+      "sha256": "fcddd25c0f000b5b7f1b5801a8aae9f9fb71aa865b790348c3ae3681a6850b2f"
+    },
+    "names": {
+      "path": "data/bird-names.json",
+      "sha256": "1a65c29a9f6a0eef0fea1df91d5f2cff898f27cbbb023c3f6f52b91e0d34823e"
+    },
+    "exhibits": {
+      "path": "data/museum.json",
+      "sha256": "992e6eded02d6ea9b636ce62d2fa15a0c9ff12b276d2da663e263e10e961dd67"
+    },
+    "calibration": {
+      "path": "data/calibration.json",
+      "sha256": "889f2111ee34ee591b151c114ea5383ca148aecd760a7e69aac5393a572afad4"
+    },
+    "credits": {
+      "path": "data/collections/base-credits.json",
+      "sha256": "6e16c028ddfb971e794c38e56ba722994d6ec9fe8ec4f2c7e61d48afbade7500"
+    },
+    "forest": {
+      "path": "data/forest-regions.json",
+      "sha256": "cc32c8d128c85301b30d2a36c3feec51f9776cc15b346e536d2054b6d7b4bcf0"
+    }
+  },
+  "images": {
+    "turdus_merula": {
+      "path": "static/museum/turdus_merula.webp",
+      "sha256": "6244b3b22a8e8fd03f999dc3c814eac5e35ea6f5fbb88ded5e7361245585b03d"
+    },
+    "parus_minor": {
+      "path": "static/museum/parus_minor.webp",
+      "sha256": "da04204f38d78ca4604166e31d0cadd11155dd61da86c25e76534c7f16e1b560"
+    },
+    "luscinia_megarhynchos": {
+      "path": "static/museum/luscinia_megarhynchos.webp",
+      "sha256": "5f418427bf49bf15abfb87ea95683f2d509f47bfe63ca3220d63d553cd5ee208"
+    },
+    "troglodytes_troglodytes": {
+      "path": "static/museum/troglodytes_troglodytes.webp",
+      "sha256": "f42a6f9ddbaa92be8b994b92d1d4ba255da5682f6138c0c55cfa2a2643517722"
+    },
+    "cuculus_canorus": {
+      "path": "static/museum/cuculus_canorus.webp",
+      "sha256": "0a8f6f987ebacc60f2b0291856d3e0a32479c9e9d846f0a60084f1e4b3b9a740"
+    },
+    "strix_aluco": {
+      "path": "static/museum/strix_aluco.webp",
+      "sha256": "eb345635de018d73649b8fd7fc3cda35ee2880d0708781280bec8264513befb4"
+    },
+    "perisoreus_infaustus": {
+      "path": "static/museum/perisoreus_infaustus.webp",
+      "sha256": "52fa830572753e577ecefcd262dacf49f01140a707671b3740a2d17e5a16467d"
+    },
+    "poecile_atricapillus": {
+      "path": "static/museum/poecile_atricapillus.jpg",
+      "sha256": "54231e3383ffd03dfe53a24dcaafba125113d6a2e4b4c9c33a9d1c292fbeccee"
+    },
+    "horornis_diphone": {
+      "path": "static/museum/horornis_diphone.jpg",
+      "sha256": "1c1931326adeb89fe11adfe85b0d6fd1fd85009b99d63bea8781df4680219a45"
+    },
+    "zosterops_japonicus": {
+      "path": "static/museum/zosterops_japonicus.jpg",
+      "sha256": "d34ec195bebe0c7b617e7229aa621f286e6da103a858a68b236e4613d834cb84"
+    }
+  }
+}

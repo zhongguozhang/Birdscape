@@ -1,0 +1,13 @@
+{
+  "museum": true,
+  "museumCollection": "distribution",
+  "museumDuration": 120,
+  "museumOrder": "random",
+  "museumLanguage": "both",
+  "museumLayout": "auto",
+  "museumBird": "turdus_merula",
+  "museumFavorites": [],
+  "museumInfo": true,
+  "museumWave": false,
+  "museumBrightness": 0.9
+}

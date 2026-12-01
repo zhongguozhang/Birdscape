@@ -1,0 +1,22 @@
+{
+  "zh": {
+    "title":"鸟境 · Birdscape","language":"语言","chinese":"简体中文","english":"English","system":"跟随系统","idle":"空闲时间（分钟）","volume":"音量",
+    "density":"鸣叫密度","interval":"鸣叫间隔倍率","voices":"最多同时鸣叫","mute":"静音","clock":"显示时间","auto":"空闲自动启动",
+    "preview":"预览屏保","reset":"恢复默认","bird":"试听鸟类","birds":"声景鸟类","random":"随机组合","settings":"设置与试听","quit":"退出 Birdscape",
+    "setScreensaver":"设为屏保","cancelScreensaver":"取消屏保","screensaverEnabled":"已设为屏保。Birdscape 在菜单栏运行时，电脑空闲 {minutes} 分钟后自动启动。","screensaverDisabled":"已取消屏保，空闲自动启动已关闭。","screensaverSaveError":"屏保设置未能保存，请重试。",
+    "play":"播放鸟鸣","stop":"停止试听","wave":"实时鸟鸣波形","mode":"声景模式","duration":"播放时长","infinite":"无限持续","minutes":"分钟",
+    "single":"单鸟自然鸣唱","forest":"森林合唱","dawn":"清晨鸟鸣","quiet":"静谧自然","gain":"响度","standard":"标准","enhanced":"增强","high":"高响度",
+    "compare":"试听对照","original":"V0.1 原始声音","boosted":"V0.1.1 增强声音","solo":"V0.1.1 单鸟自然鸣唱","scene":"V0.1.1 多鸟自然声景",
+    "error":"无法完成操作","startupError":"界面未能加载。请退出后重新启动 Birdscape。","settingsError":"无法读取设置，当前使用默认值。","birdError":"鸟鸣数据未能加载。请检查本地构建。","audioError":"鸟鸣音频未能启动。请检查音频设备或本地构建。"
+  },
+  "en": {
+    "title":"Birdscape","language":"Language","chinese":"简体中文","english":"English","system":"System language","idle":"Idle time (minutes)","volume":"Volume",
+    "density":"Call density","interval":"Pause multiplier","voices":"Maximum simultaneous birds","mute":"Mute","clock":"Show time","auto":"Start when idle",
+    "preview":"Preview screensaver","reset":"Restore defaults","bird":"Audition bird","birds":"Soundscape birds","random":"Random mix","settings":"Settings and audition","quit":"Quit Birdscape",
+    "setScreensaver":"Set as screensaver","cancelScreensaver":"Cancel screensaver","screensaverEnabled":"Screensaver enabled. Birdscape starts after {minutes} min of inactivity while it runs in the menu bar.","screensaverDisabled":"Screensaver canceled. Automatic start is off.","screensaverSaveError":"Could not save the screensaver settings. Try again.",
+    "play":"Play birdsong","stop":"Stop audition","wave":"Live birdsong waveform","mode":"Soundscape mode","duration":"Playback duration","infinite":"Until stopped","minutes":"minutes",
+    "single":"Solo natural song","forest":"Forest chorus","dawn":"Dawn chorus","quiet":"Quiet nature","gain":"Loudness","standard":"Standard","enhanced":"Enhanced","high":"High",
+    "compare":"Listening comparison","original":"V0.1 original sound","boosted":"V0.1.1 enhanced sound","solo":"V0.1.1 solo natural song","scene":"V0.1.1 multi-bird soundscape",
+    "error":"Unable to complete the action","startupError":"The interface could not load. Quit and relaunch Birdscape.","settingsError":"Settings could not be read. Defaults are in use.","birdError":"Birdsong data could not load. Check the local build.","audioError":"Birdsong audio could not start. Check the audio device or local build."
+  }
+}

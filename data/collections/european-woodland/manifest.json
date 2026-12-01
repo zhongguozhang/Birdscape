@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "parameterFormat": "lyrebird-inventory-v1",
+  "version": "1.0.0",
+  "id": "european-woodland",
+  "status": "released",
+  "source": "https://commons.wikimedia.org/wiki/File:Upupa_epops_%C2%B7_XC135728.ogg",
+  "attribution": "Fernand DEROUSSEN (fit source); Vladimir Yu. Arkhipov (independent comparison); John Gould & Henry Constantine Richter (plate)",
+  "license": "CC-BY-SA-3.0",
+  "species": [
+    "upupa_epops"
+  ],
+  "files": {
+    "inventory": {
+      "path": "inventory.json",
+      "sha256": "5c697816b12772c861759a6586115749941e425dbcb0a0c247d487289b371451"
+    },
+    "names": {
+      "path": "names.json",
+      "sha256": "63218e441782150eaff37dfdd63c501bdb20b3282d7be9d079a46ed023382143"
+    },
+    "calibration": {
+      "path": "calibration.json",
+      "sha256": "4af8a0f5950925befcc5d7f9007ec881618769e899b193bbf5c2df109233c594"
+    },
+    "exhibits": {
+      "path": "exhibits.json",
+      "sha256": "1ce80bf4fca75f0b634421ec1beec054f1f9ad12c0aa29a176a579a987e28317"
+    },
+    "credits": {
+      "path": "credits.json",
+      "sha256": "f3bb62def057d023185ce684ff0929b56b38512eb6c48f3b9ba5d92f18f448f0"
+    },
+    "forest": {
+      "path": "forest.json",
+      "sha256": "15386d80311f809669f381a8319c38910715874db00e578cc646ef3aa94993e5"
+    }
+  },
+  "images": {
+    "upupa_epops": {
+      "path": "upupa_epops.webp",
+      "sha256": "70284271f7195a5733d8d68f88fa69113b4bca1757bcdb20118ab6e30fe8115a"
+    }
+  }
+}

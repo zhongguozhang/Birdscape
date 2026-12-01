@@ -1,0 +1,36 @@
+{
+  "upstream": "37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
+  "sourceManifest": "data/pilots/european-woodland.json",
+  "minimumSnrDb": 10,
+  "species": {
+    "erithacus_rubecula": {
+      "chinese": "欧亚鸲",
+      "fit": "bl-w1cdr0001425-bd16",
+      "holdout": "commons-robin-arkhipov",
+      "bandHz": [2500, 9000],
+      "basis": "Broad screening band from both public files' V0.3 frequency distributions."
+    },
+    "phylloscopus_collybita": {
+      "chinese": "叽喳柳莺",
+      "fit": "bl-w1cdr0001497-bd9",
+      "holdout": "xc125415",
+      "bandHz": [2800, 7800],
+      "basis": "Published Common Chiffchaff song spectrograms and the clean British Library recording.",
+      "source": "https://www.britishbirds.co.uk/sites/default/files/V101_N04_P174-188_A001.pdf#page=3"
+    },
+    "sylvia_atricapilla": {
+      "chinese": "黑顶林莺",
+      "fit": "bl-w1cdr0001539-bd11",
+      "holdout": "commons-blackcap-arkhipov",
+      "bandHz": [1900, 5000],
+      "basis": "Broad screening band from both public files' V0.3 frequency distributions."
+    },
+    "sitta_europaea": {
+      "chinese": "普通䴓",
+      "fit": "bl-w1cdr0001520-bd24",
+      "holdout": "xc466459",
+      "bandHz": [2400, 3700],
+      "basis": "Broad screening band around the series of short whistles on the British Library recording."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "upstream": "37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
+  "sourceManifest": "data/pilots/eurasian-gardens-followup-sources-v031.json",
+  "minimumSnrDb": 10,
+  "species": {
+    "spilopelia_chinensis": {
+      "fit": "xc497557",
+      "holdout": "commons-spotted-dove-ianbu",
+      "bandHz": [450, 1150],
+      "basis": "Published perch coos and the actual recording support a narrow low-frequency band. The fit and holdout differ in call context, so this is a cross-context diagnostic.",
+      "source": "https://www.nature.com/articles/srep32519"
+    }
+  }
+}

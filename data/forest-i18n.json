@@ -1,0 +1,42 @@
+{
+  "zh": {
+    "scene": "森林声景",
+    "dawn": "清晨森林",
+    "afternoon": "林间午后",
+    "valley": "山林溪谷",
+    "night": "夜间森林",
+    "pure": "单鸟纯净试听",
+    "note": "生态风格声景。伴唱根据展出物种的地理范围及场景筛选。",
+    "hero": "主角鸟鸣音量",
+    "background": "背景鸟鸣音量",
+    "depth": "空间纵深",
+    "voices": "森林同时发声上限",
+    "museumOld": "V0.2 博物馆单鸟",
+    "livingSolo": "V0.3 单鸟纯净试听",
+    "livingForest": "V0.3 森林声景",
+    "activity": "森林活跃度",
+    "hushed": "静谧森林",
+    "naturalActivity": "自然森林",
+    "lively": "热闹森林"
+  },
+  "en": {
+    "scene": "Forest soundscape",
+    "dawn": "Dawn forest",
+    "afternoon": "Woodland afternoon",
+    "valley": "Wooded valley",
+    "night": "Forest at night",
+    "pure": "Solo birdsong",
+    "note": "An ecological soundscape interpretation. Companion birds are selected for the exhibit’s region and the scene.",
+    "hero": "Featured bird volume",
+    "background": "Companion birds volume",
+    "depth": "Spatial depth",
+    "voices": "Simultaneous forest voices",
+    "museumOld": "V0.2 Museum solo",
+    "livingSolo": "V0.3 Solo birdsong",
+    "livingForest": "V0.3 Forest soundscape",
+    "activity": "Forest activity",
+    "hushed": "Quiet forest",
+    "naturalActivity": "Natural forest",
+    "lively": "Lively forest"
+  }
+}

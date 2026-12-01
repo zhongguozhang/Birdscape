@@ -1,0 +1,926 @@
+{
+  "spilopelia_chinensis": {
+    "name": {
+      "zh": "珠颈斑鸠",
+      "en": "Spotted Dove",
+      "scientific": "Spilopelia chinensis"
+    },
+    "personal": "approved-curated-only",
+    "distribution": "pending",
+    "hearing": "accepted",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT55242",
+        "recordist": "lifeisamazing",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/35635546"
+      },
+      {
+        "archive_id": "INAT55246",
+        "recordist": "Box Hill North Cubs",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/102068920"
+      },
+      {
+        "archive_id": "INAT55263",
+        "recordist": "Joel Poyitt",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      }
+    ],
+    "pitchPercent": 3.45,
+    "independentCoverage": 0.863,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "旧版约 2.1 kHz 类型同叫型待审"
+    ],
+    "rightsNote": "INAT55263 参与全部旧版音节。旧版保持实验，独立授权精选版已通过个人馆藏审核。"
+  },
+  "pica_serica": {
+    "name": {
+      "zh": "东方喜鹊",
+      "en": "Oriental Magpie",
+      "scientific": "Pica serica"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 3,
+    "recordings": [
+      {
+        "archive_id": "INAT92495",
+        "recordist": "paulyou",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/92327003"
+      },
+      {
+        "archive_id": "INAT92498",
+        "recordist": "paulyou",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/88463202"
+      },
+      {
+        "archive_id": "INAT92500",
+        "recordist": "corsak",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/98747242"
+      }
+    ],
+    "pitchPercent": 0.94,
+    "independentCoverage": null,
+    "plateVerified": false,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "缺少核准图谱",
+      "等待人工试听"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "pycnonotus_sinensis": {
+    "name": {
+      "zh": "白头鹎",
+      "en": "Light-vented Bulbul",
+      "scientific": "Pycnonotus sinensis"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT165814",
+        "recordist": "jeff_huangchenho",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/78182063"
+      },
+      {
+        "archive_id": "INAT165816",
+        "recordist": "johnallcock",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/14198666"
+      },
+      {
+        "archive_id": "INAT165819",
+        "recordist": "Hua Wan",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      }
+    ],
+    "pitchPercent": 19.84,
+    "independentCoverage": 0.592,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听",
+      "独立参考频谱覆盖偏低，待复核叫型"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "alcedo_atthis": {
+    "name": {
+      "zh": "普通翠鸟",
+      "en": "Common Kingfisher",
+      "scientific": "Alcedo atthis"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT56913",
+        "recordist": "Julien Piolain",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/37592865"
+      },
+      {
+        "archive_id": "INAT56924",
+        "recordist": "Nelson Conceição",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "AMBIGUOUS"
+      },
+      {
+        "archive_id": "INAT56926",
+        "recordist": "Jeremy Barker",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/64785851"
+      }
+    ],
+    "pitchPercent": 26.39,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "urocissa_erythroryncha": {
+    "name": {
+      "zh": "红嘴蓝鹊",
+      "en": "Red-billed Blue-Magpie",
+      "scientific": "Urocissa erythroryncha"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 1,
+    "recordings": [
+      {
+        "archive_id": "INAT92645",
+        "recordist": "johnallcock",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/60680191"
+      },
+      {
+        "archive_id": "INAT92646",
+        "recordist": "danamihaimileazachi",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      },
+      {
+        "archive_id": "INAT92647",
+        "recordist": "jassssssmine",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      }
+    ],
+    "pitchPercent": 50.0,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "garrulax_canorus": {
+    "name": {
+      "zh": "画眉",
+      "en": "Chinese Hwamei",
+      "scientific": "Garrulax canorus"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT112139",
+        "recordist": "Amaël Borzée",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/74212541"
+      },
+      {
+        "archive_id": "INAT112141",
+        "recordist": "johnallcock",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/11882921"
+      }
+    ],
+    "pitchPercent": 5.97,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "oriolus_chinensis": {
+    "name": {
+      "zh": "黑枕黄鹂",
+      "en": "Black-naped Oriole",
+      "scientific": "Oriolus chinensis"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT126974",
+        "recordist": "Soh Kam Yung",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/72968799"
+      },
+      {
+        "archive_id": "INAT126985",
+        "recordist": "anapompom",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "INSUFFICIENT_METADATA"
+      },
+      {
+        "archive_id": "INAT126987",
+        "recordist": "lava_chen",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/178218937"
+      }
+    ],
+    "pitchPercent": 42.73,
+    "independentCoverage": null,
+    "plateVerified": false,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "缺少核准图谱",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "copsychus_saularis": {
+    "name": {
+      "zh": "鹊鸲",
+      "en": "Oriental Magpie-Robin",
+      "scientific": "Copsychus saularis"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 3,
+    "recordings": [
+      {
+        "archive_id": "INAT121722",
+        "recordist": "Gerard Chartier",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/63315155"
+      },
+      {
+        "archive_id": "INAT121743",
+        "recordist": "hyshbioteacher",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/73581560"
+      },
+      {
+        "archive_id": "INAT121746",
+        "recordist": "Akata Yang",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/77030521"
+      }
+    ],
+    "pitchPercent": 10.3,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "halcyon_smyrnensis": {
+    "name": {
+      "zh": "白胸翡翠",
+      "en": "White-throated Kingfisher",
+      "scientific": "Halcyon smyrnensis"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 1,
+    "recordings": [
+      {
+        "archive_id": "INAT57408",
+        "recordist": "Pavel Borodin",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/37582405"
+      }
+    ],
+    "pitchPercent": 2.25,
+    "independentCoverage": 0.511,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听",
+      "独立参考频谱覆盖偏低，待复核叫型"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "lanius_schach": {
+    "name": {
+      "zh": "棕背伯劳",
+      "en": "Long-tailed Shrike",
+      "scientific": "Lanius schach"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT112023",
+        "recordist": "johnallcock",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "AMBIGUOUS"
+      },
+      {
+        "archive_id": "INAT112024",
+        "recordist": "Hong",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/52358610"
+      },
+      {
+        "archive_id": "INAT112026",
+        "recordist": "ChanSK",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/102432456"
+      }
+    ],
+    "pitchPercent": 192.9,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "leiothrix_lutea": {
+    "name": {
+      "zh": "红嘴相思鸟",
+      "en": "Red-billed Leiothrix",
+      "scientific": "Leiothrix lutea"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 3,
+    "recordings": [
+      {
+        "archive_id": "INAT112262",
+        "recordist": "elizaainahaina",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/78143668"
+      },
+      {
+        "archive_id": "INAT112267",
+        "recordist": "André Balças",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/58246190"
+      },
+      {
+        "archive_id": "INAT112269",
+        "recordist": "Christin New",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/100342205"
+      }
+    ],
+    "pitchPercent": 45.97,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "pericrocotus_divaricatus": {
+    "name": {
+      "zh": "灰山椒鸟",
+      "en": "Ashy Minivet",
+      "scientific": "Pericrocotus divaricatus"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 1,
+    "recordings": [
+      {
+        "archive_id": "INAT76954",
+        "recordist": "sconk",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/70427072"
+      },
+      {
+        "archive_id": "INAT76955",
+        "recordist": "Genghis Attenborough",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      }
+    ],
+    "pitchPercent": 12.13,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "pterorhinus_chinensis": {
+    "name": {
+      "zh": "黑喉噪鹛",
+      "en": "Black-throated Laughingthrush",
+      "scientific": "Pterorhinus chinensis"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 1,
+    "recordings": [
+      {
+        "archive_id": "INAT112371",
+        "recordist": "Joe Wong",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "AMBIGUOUS"
+      },
+      {
+        "archive_id": "INAT112374",
+        "recordist": "johnallcock",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/37300668"
+      }
+    ],
+    "pitchPercent": 20.61,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "pterorhinus_perspicillatus": {
+    "name": {
+      "zh": "黑脸噪鹛",
+      "en": "Masked Laughingthrush",
+      "scientific": "Pterorhinus perspicillatus"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 3,
+    "recordings": [
+      {
+        "archive_id": "INAT112405",
+        "recordist": "johnallcock",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/24242954"
+      },
+      {
+        "archive_id": "INAT112406",
+        "recordist": "lava_chen",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/102995964"
+      },
+      {
+        "archive_id": "INAT112408",
+        "recordist": "Tony Iwane",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/18992645"
+      }
+    ],
+    "pitchPercent": 69.8,
+    "independentCoverage": null,
+    "plateVerified": false,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "缺少核准图谱",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "pycnonotus_jocosus": {
+    "name": {
+      "zh": "红耳鹎",
+      "en": "Red-whiskered Bulbul",
+      "scientific": "Pycnonotus jocosus"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT165632",
+        "recordist": "agscorby",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/38145894"
+      },
+      {
+        "archive_id": "INAT165656",
+        "recordist": "Eric Johnson",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/38205785"
+      },
+      {
+        "archive_id": "INAT165676",
+        "recordist": "Dan Horowitz",
+        "licence": "CC0-1.0",
+        "original_review": "NOT_FOUND"
+      }
+    ],
+    "pitchPercent": 42.59,
+    "independentCoverage": 0.495,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核",
+      "独立参考频谱覆盖偏低，待复核叫型"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "turdus_hortulorum": {
+    "name": {
+      "zh": "灰背鸫",
+      "en": "Grey-backed Thrush",
+      "scientific": "Turdus hortulorum"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 0,
+    "recordings": [
+      {
+        "archive_id": "INAT189475",
+        "recordist": "Ivan Solodkii",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      },
+      {
+        "archive_id": "INAT189476",
+        "recordist": "Ivan Solodkii",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      },
+      {
+        "archive_id": "INAT189477",
+        "recordist": "Ivan Solodkii",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      }
+    ],
+    "pitchPercent": 24.91,
+    "independentCoverage": null,
+    "plateVerified": false,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "缺少核准图谱",
+      "等待人工试听"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "aegithalos_concinnus": {
+    "name": {
+      "zh": "红头长尾山雀",
+      "en": "Black-throated Tit",
+      "scientific": "Aegithalos concinnus"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT73821",
+        "recordist": "arskey",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/63149596"
+      },
+      {
+        "archive_id": "INAT73823",
+        "recordist": "Hong",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/78324642"
+      },
+      {
+        "archive_id": "INAT73824",
+        "recordist": "Name",
+        "licence": "CC-BY-4.0",
+        "original_review": "INSUFFICIENT_METADATA"
+      }
+    ],
+    "pitchPercent": 82.13,
+    "independentCoverage": null,
+    "plateVerified": false,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "缺少核准图谱",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "cyanoderma_ruficeps": {
+    "name": {
+      "zh": "红头穗鹛",
+      "en": "Rufous-capped Babbler",
+      "scientific": "Cyanoderma ruficeps"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT176767",
+        "recordist": "paulyou",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/76874755"
+      },
+      {
+        "archive_id": "INAT176781",
+        "recordist": "yuhungni",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/76417279"
+      }
+    ],
+    "pitchPercent": 2.15,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听",
+      "拟合录音间的主要音高差异显著，代表鸣句叫型未核准"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。 INAT176767 主要为 418–487 Hz，INAT176781 约 2.08 kHz，两条录音未能支持同一代表鸣句。"
+  },
+  "emberiza_elegans": {
+    "name": {
+      "zh": "黄喉鹀",
+      "en": "Yellow-throated Bunting",
+      "scientific": "Emberiza elegans"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 0,
+    "recordings": [
+      {
+        "archive_id": "INAT93903",
+        "recordist": "Ivan Solodkii",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "NOT_FOUND"
+      }
+    ],
+    "pitchPercent": 48.19,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "原始来源未闭合",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "仍缺原始链接或唯一对应证据，还需确认归档生产参数的个人使用范围。"
+  },
+  "sittiparus_varius": {
+    "name": {
+      "zh": "杂色山雀",
+      "en": "Varied Tit",
+      "scientific": "Sittiparus varius"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 1,
+    "recordings": [
+      {
+        "archive_id": "INAT137160",
+        "recordist": "belvedere04",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/71480163"
+      }
+    ],
+    "pitchPercent": 89.05,
+    "independentCoverage": null,
+    "plateVerified": false,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "缺少核准图谱",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "enicurus_maculatus": {
+    "name": {
+      "zh": "斑背燕尾",
+      "en": "Spotted Forktail",
+      "scientific": "Enicurus maculatus"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 1,
+    "recordings": [
+      {
+        "archive_id": "INAT121903",
+        "recordist": "Ramnarayan K",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/51944021"
+      }
+    ],
+    "pitchPercent": 36.4,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "monticola_solitarius": {
+    "name": {
+      "zh": "蓝矶鸫",
+      "en": "Blue Rock Thrush",
+      "scientific": "Monticola solitarius"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT125353",
+        "recordist": "Valery Kambalin",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/80738682"
+      },
+      {
+        "archive_id": "INAT125357",
+        "recordist": "mauro_fioretto",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/189046664"
+      }
+    ],
+    "pitchPercent": 11.66,
+    "independentCoverage": 0.291,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听",
+      "独立参考频谱覆盖偏低，待复核叫型"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "zoothera_aurea": {
+    "name": {
+      "zh": "白氏地鸫",
+      "en": "White’s Thrush",
+      "scientific": "Zoothera aurea"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT194444",
+        "recordist": "Nina Sadykova",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/51901032"
+      },
+      {
+        "archive_id": "INAT194445",
+        "recordist": "Татьяна Абазова",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/79353693"
+      }
+    ],
+    "pitchPercent": 48.58,
+    "independentCoverage": null,
+    "plateVerified": true,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  },
+  "psilopogon_haemacephalus": {
+    "name": {
+      "zh": "赤胸拟啄木鸟",
+      "en": "Coppersmith Barbet",
+      "scientific": "Psilopogon haemacephalus"
+    },
+    "personal": "pending",
+    "distribution": "pending",
+    "hearing": "unheard",
+    "matchedOriginals": 2,
+    "recordings": [
+      {
+        "archive_id": "INAT208332",
+        "recordist": "Samuel Lee",
+        "licence": "CC-BY-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/93687185"
+      },
+      {
+        "archive_id": "INAT208335",
+        "recordist": "dbeadle",
+        "licence": "CC-BY-NC-4.0",
+        "original_review": "MATCH",
+        "uri": "https://www.inaturalist.org/observations/34735539"
+      }
+    ],
+    "pitchPercent": 578.63,
+    "independentCoverage": null,
+    "plateVerified": false,
+    "blockers": [
+      "拟合参数个人使用范围未确认",
+      "缺少核准图谱",
+      "等待人工试听",
+      "部分音节音高偏差明显，待逐节复核"
+    ],
+    "rightsNote": "需使用已定位的公开原件独立重建，或取得现有拟合数据适用个人屏保的明确依据。"
+  }
+}

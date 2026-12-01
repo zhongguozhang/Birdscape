@@ -1,0 +1,675 @@
+[
+  {
+    "bird": "parus_minor",
+    "syllable": "A",
+    "level": 0.85,
+    "raw": {
+      "peak": 0.07325152307748795,
+      "rms": 0.03478523388376042,
+      "samples": 4320
+    },
+    "baseline": {
+      "peak": 0.04769061133265495,
+      "rms": 0.02262838106771363,
+      "samples": 4320
+    }
+  },
+  {
+    "bird": "parus_minor",
+    "syllable": "B",
+    "level": 0.8,
+    "raw": {
+      "peak": 0.08218885958194733,
+      "rms": 0.031064613560522345,
+      "samples": 3840
+    },
+    "baseline": {
+      "peak": 0.05353180319070816,
+      "rms": 0.0202059210436315,
+      "samples": 3840
+    }
+  },
+  {
+    "bird": "parus_minor",
+    "syllable": "C",
+    "level": 0.82,
+    "raw": {
+      "peak": 0.07395678758621216,
+      "rms": 0.03753307400234232,
+      "samples": 4800
+    },
+    "baseline": {
+      "peak": 0.04815128818154335,
+      "rms": 0.024418904328832,
+      "samples": 4800
+    }
+  },
+  {
+    "bird": "parus_minor",
+    "syllable": "D",
+    "level": 0.95,
+    "am": 95,
+    "raw": {
+      "peak": 0.13724739849567413,
+      "rms": 0.04540446101119712,
+      "samples": 6720
+    },
+    "baseline": {
+      "peak": 0.08972278237342834,
+      "rms": 0.02956681447095465,
+      "samples": 6720
+    }
+  },
+  {
+    "bird": "parus_minor",
+    "syllable": "jar",
+    "level": 0.9,
+    "am": 60,
+    "raw": {
+      "peak": 0.16646043956279755,
+      "rms": 0.04674804196664935,
+      "samples": 8640
+    },
+    "baseline": {
+      "peak": 0.10911832004785538,
+      "rms": 0.030453894839679627,
+      "samples": 8640
+    }
+  },
+  {
+    "bird": "parus_minor",
+    "syllable": "tsupi",
+    "level": 0.9,
+    "raw": {
+      "peak": 0.0802965834736824,
+      "rms": 0.02423120100688295,
+      "samples": 6240
+    },
+    "baseline": {
+      "peak": 0.05229443311691284,
+      "rms": 0.01576111756467207,
+      "samples": 6240
+    }
+  },
+  {
+    "bird": "poecile_atricapillus",
+    "syllable": "chickA",
+    "level": 0.8,
+    "raw": {
+      "peak": 0.06772895157337189,
+      "rms": 0.03422751408821843,
+      "samples": 3360
+    },
+    "baseline": {
+      "peak": 0.04408474639058113,
+      "rms": 0.022265016766537346,
+      "samples": 3360
+    }
+  },
+  {
+    "bird": "poecile_atricapillus",
+    "syllable": "chickB",
+    "level": 0.75,
+    "raw": {
+      "peak": 0.08493731170892715,
+      "rms": 0.03587551130987312,
+      "samples": 2880
+    },
+    "baseline": {
+      "peak": 0.05532963573932648,
+      "rms": 0.023339999695355433,
+      "samples": 2880
+    }
+  },
+  {
+    "bird": "poecile_atricapillus",
+    "syllable": "chickC",
+    "level": 0.8,
+    "raw": {
+      "peak": 0.08476162701845169,
+      "rms": 0.0400204775599313,
+      "samples": 3840
+    },
+    "baseline": {
+      "peak": 0.05521469935774803,
+      "rms": 0.02604296044518362,
+      "samples": 3840
+    }
+  },
+  {
+    "bird": "poecile_atricapillus",
+    "syllable": "chickD",
+    "level": 0.95,
+    "am": 55,
+    "raw": {
+      "peak": 0.14941124618053436,
+      "rms": 0.04492050175012535,
+      "samples": 5760
+    },
+    "baseline": {
+      "peak": 0.09777940809726715,
+      "rms": 0.029255963173983924,
+      "samples": 5760
+    }
+  },
+  {
+    "bird": "poecile_atricapillus",
+    "syllable": "feebee",
+    "level": 0.9,
+    "raw": {
+      "peak": 0.07725085318088531,
+      "rms": 0.023019491695978722,
+      "samples": 24000
+    },
+    "baseline": {
+      "peak": 0.05030355229973793,
+      "rms": 0.014971881706588525,
+      "samples": 24000
+    }
+  },
+  {
+    "bird": "perisoreus_infaustus",
+    "syllable": "hawkPerched",
+    "level": 0.85,
+    "raw": {
+      "peak": 0.07547411322593689,
+      "rms": 0.03605623891508578,
+      "samples": 10560
+    },
+    "baseline": {
+      "peak": 0.04914255067706108,
+      "rms": 0.023458136085940835,
+      "samples": 10560
+    }
+  },
+  {
+    "bird": "perisoreus_infaustus",
+    "syllable": "hawkSearching",
+    "level": 0.9,
+    "am": 38,
+    "raw": {
+      "peak": 0.1298987865447998,
+      "rms": 0.04516351627504702,
+      "samples": 7680
+    },
+    "baseline": {
+      "peak": 0.0848676860332489,
+      "rms": 0.02940817796664626,
+      "samples": 7680
+    }
+  },
+  {
+    "bird": "perisoreus_infaustus",
+    "syllable": "hawkAttacking",
+    "level": 1,
+    "am": 120,
+    "raw": {
+      "peak": 0.17054535448551178,
+      "rms": 0.05049190196077718,
+      "samples": 5280
+    },
+    "baseline": {
+      "peak": 0.1118437871336937,
+      "rms": 0.03290165705424496,
+      "samples": 5280
+    }
+  },
+  {
+    "bird": "lonchura_striata",
+    "syllable": "a",
+    "level": 0.85,
+    "raw": {
+      "peak": 0.07657203823328018,
+      "rms": 0.031142553181720534,
+      "samples": 3360
+    },
+    "baseline": {
+      "peak": 0.049859948456287384,
+      "rms": 0.020261306318154988,
+      "samples": 3360
+    }
+  },
+  {
+    "bird": "lonchura_striata",
+    "syllable": "b",
+    "level": 0.8,
+    "am": 140,
+    "raw": {
+      "peak": 0.15275029838085175,
+      "rms": 0.05308656977216609,
+      "samples": 2400
+    },
+    "baseline": {
+      "peak": 0.0999956801533699,
+      "rms": 0.03459592646743891,
+      "samples": 2400
+    }
+  },
+  {
+    "bird": "lonchura_striata",
+    "syllable": "c",
+    "level": 0.9,
+    "raw": {
+      "peak": 0.07922893017530441,
+      "rms": 0.03268065980077552,
+      "samples": 4320
+    },
+    "baseline": {
+      "peak": 0.05159645155072212,
+      "rms": 0.02125936180491732,
+      "samples": 4320
+    }
+  },
+  {
+    "bird": "lonchura_striata",
+    "syllable": "d",
+    "level": 0.82,
+    "raw": {
+      "peak": 0.10050562769174576,
+      "rms": 0.03852017820260493,
+      "samples": 2880
+    },
+    "baseline": {
+      "peak": 0.0655285120010376,
+      "rms": 0.025069634107737424,
+      "samples": 2880
+    }
+  },
+  {
+    "bird": "lonchura_striata",
+    "syllable": "e",
+    "level": 0.88,
+    "am": 70,
+    "raw": {
+      "peak": 0.12507587671279907,
+      "rms": 0.04412522284105633,
+      "samples": 5280
+    },
+    "baseline": {
+      "peak": 0.08168595284223557,
+      "rms": 0.02872827384576697,
+      "samples": 5280
+    }
+  },
+  {
+    "bird": "lonchura_striata",
+    "syllable": "f",
+    "level": 0.86,
+    "raw": {
+      "peak": 0.05869610607624054,
+      "rms": 0.024489180945075052,
+      "samples": 3840
+    },
+    "baseline": {
+      "peak": 0.03819209709763527,
+      "rms": 0.01592608925922301,
+      "samples": 3840
+    }
+  },
+  {
+    "bird": "taeniopygia_guttata",
+    "syllable": "intro",
+    "level": 0.6,
+    "raw": {
+      "peak": 0.09677426517009735,
+      "rms": 0.03767262069366901,
+      "samples": 2160
+    },
+    "baseline": {
+      "peak": 0.06308158487081528,
+      "rms": 0.024516312960090846,
+      "samples": 2160
+    }
+  },
+  {
+    "bird": "taeniopygia_guttata",
+    "syllable": "zf1",
+    "level": 0.9,
+    "am": 45,
+    "raw": {
+      "peak": 0.1196293905377388,
+      "rms": 0.04147847076531787,
+      "samples": 4320
+    },
+    "baseline": {
+      "peak": 0.07809709012508392,
+      "rms": 0.027000831994374155,
+      "samples": 4320
+    }
+  },
+  {
+    "bird": "taeniopygia_guttata",
+    "syllable": "zf2",
+    "level": 0.88,
+    "raw": {
+      "peak": 0.0546029768884182,
+      "rms": 0.02350589518926107,
+      "samples": 3360
+    },
+    "baseline": {
+      "peak": 0.035523828119039536,
+      "rms": 0.015286679052383149,
+      "samples": 3360
+    }
+  },
+  {
+    "bird": "taeniopygia_guttata",
+    "syllable": "zf3",
+    "level": 0.92,
+    "raw": {
+      "peak": 0.09344714134931564,
+      "rms": 0.03413809185663167,
+      "samples": 5760
+    },
+    "baseline": {
+      "peak": 0.060901131480932236,
+      "rms": 0.02220940549777277,
+      "samples": 5760
+    }
+  },
+  {
+    "bird": "taeniopygia_guttata",
+    "syllable": "distance",
+    "level": 0.95,
+    "raw": {
+      "peak": 0.0900454968214035,
+      "rms": 0.03244291118572655,
+      "samples": 7680
+    },
+    "baseline": {
+      "peak": 0.05867310240864754,
+      "rms": 0.021109354037205114,
+      "samples": 7680
+    }
+  },
+  {
+    "bird": "horornis_diphone",
+    "syllable": "ho",
+    "level": 0.8,
+    "raw": {
+      "peak": 0.06501728296279907,
+      "rms": 0.0430053952124283,
+      "samples": 43200
+    },
+    "baseline": {
+      "peak": 0.04231512174010277,
+      "rms": 0.02797772031328726,
+      "samples": 43200
+    }
+  },
+  {
+    "bird": "horornis_diphone",
+    "syllable": "ho2",
+    "level": 0.95,
+    "raw": {
+      "peak": 0.050092872232198715,
+      "rms": 0.02234397579413808,
+      "samples": 5760
+    },
+    "baseline": {
+      "peak": 0.032584983855485916,
+      "rms": 0.014528703994587281,
+      "samples": 5760
+    }
+  },
+  {
+    "bird": "horornis_diphone",
+    "syllable": "kyo",
+    "level": 1,
+    "raw": {
+      "peak": 0.09936535358428955,
+      "rms": 0.03473174375441558,
+      "samples": 9600
+    },
+    "baseline": {
+      "peak": 0.0647805705666542,
+      "rms": 0.02259761367180478,
+      "samples": 9600
+    }
+  },
+  {
+    "bird": "turdus_merula",
+    "syllable": "flute1",
+    "level": 0.9,
+    "raw": {
+      "peak": 0.04516035318374634,
+      "rms": 0.01892656732733477,
+      "samples": 13440
+    },
+    "baseline": {
+      "peak": 0.029372259974479675,
+      "rms": 0.01230594580581208,
+      "samples": 13440
+    }
+  },
+  {
+    "bird": "turdus_merula",
+    "syllable": "flute2",
+    "level": 0.88,
+    "raw": {
+      "peak": 0.10674913227558136,
+      "rms": 0.03093691389221167,
+      "samples": 14400
+    },
+    "baseline": {
+      "peak": 0.06962660700082779,
+      "rms": 0.020126032318207455,
+      "samples": 14400
+    }
+  },
+  {
+    "bird": "turdus_merula",
+    "syllable": "twitter",
+    "level": 0.6,
+    "am": 45,
+    "raw": {
+      "peak": 0.13418085873126984,
+      "rms": 0.04602452272161386,
+      "samples": 10560
+    },
+    "baseline": {
+      "peak": 0.08769568800926208,
+      "rms": 0.029971452413674327,
+      "samples": 10560
+    }
+  },
+  {
+    "bird": "luscinia_megarhynchos",
+    "syllable": "whistleCrescendo",
+    "level": 0.95,
+    "raw": {
+      "peak": 0.05126179754734039,
+      "rms": 0.02848982396368188,
+      "samples": 16320
+    },
+    "baseline": {
+      "peak": 0.03334655240178108,
+      "rms": 0.018526666717559804,
+      "samples": 16320
+    }
+  },
+  {
+    "bird": "luscinia_megarhynchos",
+    "syllable": "sobTrill",
+    "level": 0.9,
+    "am": 22,
+    "raw": {
+      "peak": 0.16210883855819702,
+      "rms": 0.047008690576735714,
+      "samples": 19200
+    },
+    "baseline": {
+      "peak": 0.10621873289346695,
+      "rms": 0.030629991822349406,
+      "samples": 19200
+    }
+  },
+  {
+    "bird": "luscinia_megarhynchos",
+    "syllable": "jugJug",
+    "level": 1,
+    "raw": {
+      "peak": 0.0756450891494751,
+      "rms": 0.033405281358108954,
+      "samples": 6720
+    },
+    "baseline": {
+      "peak": 0.04925426468253136,
+      "rms": 0.021730739344998546,
+      "samples": 6720
+    }
+  },
+  {
+    "bird": "luscinia_megarhynchos",
+    "syllable": "flourish",
+    "level": 0.92,
+    "raw": {
+      "peak": 0.050962310284376144,
+      "rms": 0.018255771154797117,
+      "samples": 12480
+    },
+    "baseline": {
+      "peak": 0.03315142169594765,
+      "rms": 0.011870074947696011,
+      "samples": 12480
+    }
+  },
+  {
+    "bird": "troglodytes_troglodytes",
+    "syllable": "wrenTrill",
+    "level": 1,
+    "am": 28,
+    "raw": {
+      "peak": 0.16313442587852478,
+      "rms": 0.04534470828810541,
+      "samples": 26400
+    },
+    "baseline": {
+      "peak": 0.10690175741910934,
+      "rms": 0.02953833278563052,
+      "samples": 26400
+    }
+  },
+  {
+    "bird": "troglodytes_troglodytes",
+    "syllable": "wrenChip",
+    "level": 0.9,
+    "am": 180,
+    "raw": {
+      "peak": 0.1729995757341385,
+      "rms": 0.05339873330945977,
+      "samples": 2400
+    },
+    "baseline": {
+      "peak": 0.11348295956850052,
+      "rms": 0.034806386236830536,
+      "samples": 2400
+    }
+  },
+  {
+    "bird": "cuculus_canorus",
+    "syllable": "cuck",
+    "level": 0.9,
+    "raw": {
+      "peak": 0.056555941700935364,
+      "rms": 0.0347683520517966,
+      "samples": 8160
+    },
+    "baseline": {
+      "peak": 0.03679680451750755,
+      "rms": 0.02261299637295044,
+      "samples": 8160
+    }
+  },
+  {
+    "bird": "cuculus_canorus",
+    "syllable": "oo",
+    "level": 0.8,
+    "raw": {
+      "peak": 0.06129619479179382,
+      "rms": 0.0371764662510334,
+      "samples": 11520
+    },
+    "baseline": {
+      "peak": 0.03988766670227051,
+      "rms": 0.02418121528229346,
+      "samples": 11520
+    }
+  },
+  {
+    "bird": "strix_aluco",
+    "syllable": "hooFirst",
+    "level": 0.85,
+    "raw": {
+      "peak": 0.05887135490775108,
+      "rms": 0.03538458140965792,
+      "samples": 14400
+    },
+    "baseline": {
+      "peak": 0.03830636292695999,
+      "rms": 0.023014430786361242,
+      "samples": 14400
+    }
+  },
+  {
+    "bird": "strix_aluco",
+    "syllable": "hooLong",
+    "level": 0.95,
+    "raw": {
+      "peak": 0.06848850846290588,
+      "rms": 0.03683193357926484,
+      "samples": 45600
+    },
+    "baseline": {
+      "peak": 0.04458054155111313,
+      "rms": 0.023957302268234212,
+      "samples": 45600
+    }
+  },
+  {
+    "bird": "zosterops_japonicus",
+    "syllable": "warbleUp",
+    "level": 0.85,
+    "raw": {
+      "peak": 0.04248124733567238,
+      "rms": 0.020295016325866517,
+      "samples": 4800
+    },
+    "baseline": {
+      "peak": 0.027627816423773766,
+      "rms": 0.013195420750387687,
+      "samples": 4800
+    }
+  },
+  {
+    "bird": "zosterops_japonicus",
+    "syllable": "warbleDown",
+    "level": 0.82,
+    "raw": {
+      "peak": 0.10329432785511017,
+      "rms": 0.03718631402255433,
+      "samples": 4320
+    },
+    "baseline": {
+      "peak": 0.0673583522439003,
+      "rms": 0.02420070378985564,
+      "samples": 4320
+    }
+  },
+  {
+    "bird": "zosterops_japonicus",
+    "syllable": "mejiroChirr",
+    "level": 0.75,
+    "am": 130,
+    "raw": {
+      "peak": 0.15103304386138916,
+      "rms": 0.05097721464385268,
+      "samples": 3360
+    },
+    "baseline": {
+      "peak": 0.09885560721158981,
+      "rms": 0.033214461887120274,
+      "samples": 3360
+    }
+  }
+]

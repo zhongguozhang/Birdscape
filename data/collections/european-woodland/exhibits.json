@@ -1,0 +1,47 @@
+[
+  {
+    "id": "upupa_epops",
+    "scientific": "Upupa epops",
+    "english": "Eurasian Hoopoe",
+    "chinese": "戴胜",
+    "synthesisId": "upupa_epops",
+    "historical": "Upupa epops",
+    "order": "Bucerotiformes",
+    "family": "Upupidae",
+    "range": {
+      "zh": "欧洲、亚洲及北非",
+      "en": "Europe, Asia and northern Africa"
+    },
+    "habitat": {
+      "zh": "半开阔地带、田野、草地及村庄边缘",
+      "en": "Semi-open country, fields, grasslands and village edges"
+    },
+    "voice": {
+      "zh": "鸣句多为三声，音色低沉而空灵。",
+      "en": "The low, hollow song often comes in groups of three."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0200/027600",
+      "https://doi.org/10.2173/bow.hoopoe.01",
+      "https://historical-bird-plates.wells.ee/gould-britain/ii-12/"
+    ],
+    "plate": {
+      "title": "Hoopoe",
+      "author": "John Gould & Henry Constantine Richter; printed by Walter",
+      "year": 1873,
+      "folio": "The Birds of Great Britain",
+      "plate": "ii-12",
+      "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-12/",
+      "scan": "https://www.biodiversitylibrary.org/page/53020378",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-britain-v2/sheet-birdsgreatbrita2goul-0054.jpg",
+      "file": "/collection-assets/upupa_epops.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-12-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "图谱刻字 UPUPA EPOPS 与现代戴胜学名一致。",
+        "en": "The engraved UPUPA EPOPS is the modern Eurasian Hoopoe."
+      }
+    }
+  }
+]

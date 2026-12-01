@@ -1,0 +1,17 @@
+Birdscape
+
+Birdscape's contributions to the application and documentation are licensed under
+Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International
+(CC BY-NC-SA 4.0), except where a file or the third-party notices specify its own
+license.
+
+License text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Birdscape uses Lyrebird's original Worklet and hand-authored synthesis
+parameters. Lyrebird's copyright, license and attribution are preserved under
+vendor/lyrebird. Birdscape adds the museum interface, local playback and spatial
+audio scheduling, desktop controls, and data-pack validation.
+
+Individual bird data packages, illustrations, dependencies and Electron runtime
+components retain their respective licenses. See THIRD_PARTY_LICENSES.md and
+UPSTREAM_PROVENANCE.md for the asset-level provenance.

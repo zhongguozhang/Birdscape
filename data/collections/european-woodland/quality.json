@@ -1,0 +1,132 @@
+{
+  "species": "upupa_epops",
+  "method": "Pinned 48 kHz Worklet, analytic fallback path used by Electron. Pitch error is measured against the requested contour; mel coverage uses independent recording patches.",
+  "fitSource": "xc135728",
+  "holdoutSource": "commons-hoopoe-arkhipov",
+  "metrics": {
+    "bird": "upupa_epops",
+    "independentRecording": "commons-hoopoe-arkhipov",
+    "independentNotes": 12,
+    "types": 4,
+    "medianPitchErrorPct": 3.4714557596118576,
+    "worstTypePitchErrorPct": 5.857831086887854,
+    "medianClosestMfccDistance": 5.105173649139429,
+    "holdoutCoverageMelCosine": 0.9802636910556999,
+    "measurements": [
+      {
+        "id": "L00",
+        "hz": [
+          [
+            521.484375,
+            null
+          ],
+          [
+            518.5546875,
+            null
+          ],
+          [
+            521.484375,
+            null
+          ]
+        ],
+        "medianPitchErrorPct": 5.857831086887854,
+        "mfccDistance": 5.323832413060437,
+        "closestDurationRatio": 0.9490384615384615,
+        "envelopeCosine": 0.9076192491323576
+      },
+      {
+        "id": "L01",
+        "hz": [
+          [
+            524.4140625,
+            null
+          ],
+          [
+            530.2734375,
+            null
+          ],
+          [
+            533.203125,
+            null
+          ]
+        ],
+        "medianPitchErrorPct": 4.490708101533036,
+        "mfccDistance": 5.134916976305607,
+        "closestDurationRatio": 0.9250234301780693,
+        "envelopeCosine": 0.9517547935542683
+      },
+      {
+        "id": "L04",
+        "hz": [
+          [
+            615.234375,
+            null
+          ],
+          [
+            583.0078125,
+            null
+          ],
+          [
+            597.65625,
+            null
+          ]
+        ],
+        "medianPitchErrorPct": 2.4522034176906793,
+        "mfccDistance": 5.075430321973251,
+        "closestDurationRatio": 0.88125,
+        "envelopeCosine": 0.9687571201757188
+      },
+      {
+        "id": "L05",
+        "hz": [
+          [
+            591.796875,
+            null
+          ],
+          [
+            583.0078125,
+            null
+          ],
+          [
+            585.9375,
+            null
+          ]
+        ],
+        "medianPitchErrorPct": 1.1812791763840425,
+        "mfccDistance": 4.73094079692545,
+        "closestDurationRatio": 0.9030192131747484,
+        "envelopeCosine": 0.9670612787004877
+      }
+    ],
+    "medianEnvelopeCosine": 0.959408036127378
+  },
+  "phrases": {
+    "fitTriplets": 26,
+    "holdoutTriplets": 4,
+    "matchedMotifs": {
+      "L01>L04>L05": 5,
+      "L00>L04>L05": 1
+    },
+    "fitGaps": [
+      0.088,
+      0.1067
+    ],
+    "holdoutGaps": [
+      0.064,
+      0.072
+    ]
+  },
+  "rawRms": 0.012872189296606672,
+  "referenceRms": 0.03625570813183704,
+  "boundedGain": 2.8,
+  "manualListening": "NOT_VERIFIED",
+  "electronOfflineSolo": {
+    "id": "upupa_epops",
+    "voices": {
+      "upupa_epops": 9
+    },
+    "peak": 0.841288149356842,
+    "clipped": 0,
+    "image": 1157
+  }
+}

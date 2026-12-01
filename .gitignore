@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.svelte-kit/
+build/
+out/
+
+.env
+
+artifacts/
+
+data/catalog.generated.json
+data/catalog.generated.json.*.tmp
+static/collection-assets/

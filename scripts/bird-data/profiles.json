@@ -1,0 +1,670 @@
+{
+  "Spilopelia chinensis": {
+    "version": "0.1.0",
+    "english": "Spotted Dove",
+    "chinese": "珠颈斑鸠",
+    "taxonomyVersion": "Taiwan Bird Record Committee 2026 / HK LCSD 2025",
+    "taxonomy": "https://species123.naturedb.org/taxon/t0086298",
+    "historical": "Streptopelia chinensis / Turtur suratensis",
+    "order": "Columbiformes",
+    "family": "Columbidae",
+    "range": {
+      "zh": "原产于南亚、东亚和东南亚，其他地区也有引入种群。",
+      "en": "Native to South, East and Southeast Asia, with introduced populations elsewhere."
+    },
+    "habitat": {
+      "zh": "常见于疏林、田野、庭园和城市公园。",
+      "en": "Found in open woodland, fields, gardens and urban parks."
+    },
+    "voice": {
+      "zh": "常发出低沉的咕咕声。",
+      "en": "Often gives a low coo."
+    },
+    "sources": [
+      "https://www.lcsd.gov.hk/sc/green/birds/overview/bird_1.html",
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/3/1/31",
+      "https://birdnet.cornell.edu/taxonomy/species/Spilopelia%20chinensis",
+      "https://species123.naturedb.org/taxon/t0086298"
+    ],
+    "plateMapping": {
+      "zh": "麦吉尔大学 2007 年复核为 Streptopelia chinensis，与现代珠颈斑鸠对应。原画题字为 Turtur suratensis。",
+      "en": "McGill's 2007 identification uses the synonym Streptopelia chinensis. The painting is inscribed Turtur suratensis."
+    },
+    "forest": {
+      "east_asia_gardens": {
+        "day": [
+          "spilopelia_chinensis",
+          "parus_minor",
+          "cuculus_canorus"
+        ],
+        "afternoon": [
+          "spilopelia_chinensis",
+          "parus_minor"
+        ]
+      }
+    },
+    "rights": {
+      "privatePreview": "approved",
+      "scope": "Noncommercial local research evaluation only. No training recordings in the pack.",
+      "publicDistribution": "pending",
+      "reason": "The training archive lists three CC BY-NC 4.0 attributions. Direct observation links and the scope for independent publication of derivative production parameters remain unresolved.",
+      "terms": [
+        "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/NOTICE.md",
+        "https://github.com/visipedia/inat_sounds/blob/main/2024/README.md#terms-of-use"
+      ]
+    },
+    "independent": {
+      "id": "commons-spotted-dove-ianbu",
+      "plan": "data/pilots/spotted-dove-followup-v031.json",
+      "originals": "artifacts/v031/spotted-dove/originals",
+      "archivedReport": "artifacts/audio-expansion-pilot/route-a/dove-holdout.ndjson",
+      "archivedInventory": "artifacts/audio-expansion-pilot/route-a/dove-inventory.json"
+    }
+  },
+  "Pica serica": {
+    "english": "Oriental Magpie",
+    "chinese": "东方喜鹊",
+    "taxonomyVersion": "The Avifauna of Hong Kong / Hong Kong List 2024",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0260/033600",
+    "order": "Passeriformes",
+    "family": "Corvidae",
+    "range": {
+      "zh": "俄罗斯远东、中国东部和朝鲜半岛，南达中南半岛北部。",
+      "en": "From the Russian Far East through eastern China and Korea to northern Indochina."
+    },
+    "habitat": {
+      "zh": "常见于村落、农田和开阔湿地。",
+      "en": "Villages, farmland and open wetlands."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0260/033600",
+      "https://avifauna.hkbws.org.hk/hk-list",
+      "https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/august-2018/updates-corrections-2018/"
+    ],
+    "historical": "Pica pica serica",
+    "voice": {
+      "zh": "常发出短促粗哑的叫声。",
+      "en": "Often gives a short, harsh call."
+    }
+  },
+  "Pycnonotus sinensis": {
+    "english": "Light-vented Bulbul",
+    "chinese": "白头鹎",
+    "taxonomyVersion": "The Avifauna of Hong Kong / Hong Kong List 2024",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0290/035900",
+    "order": "Passeriformes",
+    "family": "Pycnonotidae",
+    "range": {
+      "zh": "见于中国中东部和南部、越南北部，分布已向北扩展到朝鲜半岛。",
+      "en": "Occurs in central, eastern and southern China and northern Vietnam, with a northward expansion to Korea."
+    },
+    "habitat": {
+      "zh": "常见于林地、灌丛、农田和城市公园。",
+      "en": "Woodland, scrub, farmland and urban parks."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0290/035900",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "historical": "Ixus sinensis",
+    "voice": {
+      "zh": "叫声常较为沙哑。",
+      "en": "Calls often have a raspy quality."
+    }
+  },
+  "Alcedo atthis": {
+    "english": "Common Kingfisher",
+    "chinese": "普通翠鸟",
+    "taxonomyVersion": "The Avifauna of Hong Kong / Hong Kong List 2024",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0200/028300",
+    "order": "Coraciiformes",
+    "family": "Alcedinidae",
+    "range": {
+      "zh": "从西欧、北非到东亚，部分种群赴南亚和东南亚越冬。",
+      "en": "Ranges from western Europe and northern Africa to East Asia, with some populations wintering in South and Southeast Asia."
+    },
+    "habitat": {
+      "zh": "多见于淡水湿地和水道，也在海岸觅食。",
+      "en": "Mostly freshwater wetlands and waterways, sometimes coastal shores."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0200/028300",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "historical": "Alcedo bengalensis",
+    "voice": {
+      "zh": "常发出尖锐高音，可单发或连续。",
+      "en": "Often gives a sharp high call, singly or in a series."
+    }
+  },
+  "Urocissa erythroryncha": {
+    "english": "Red-billed Blue-Magpie",
+    "chinese": "红嘴蓝鹊",
+    "taxonomyVersion": "The Avifauna of Hong Kong / Hong Kong List 2024",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0260/033400",
+    "order": "Passeriformes",
+    "family": "Corvidae",
+    "range": {
+      "zh": "从喜马拉雅山西部经中南半岛分布至中国。",
+      "en": "From the western Himalayas through Indochina to China."
+    },
+    "habitat": {
+      "zh": "常见于灌丛、林缘、大型公园和城市边缘。",
+      "en": "Shrubland, woodland edges, large parks and the urban fringe."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0260/033400",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "historical": "Urocissa sinensis",
+    "voice": {
+      "zh": "联络叫声清脆，可反复发出，也能模仿其他鸟的叫声。",
+      "en": "Gives repeated ringing contact calls and can mimic other birds."
+    }
+  },
+  "Garrulax canorus": {
+    "english": "Chinese Hwamei",
+    "chinese": "画眉",
+    "taxonomyVersion": "The Avifauna of Hong Kong / Hong Kong List 2024",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0370/044200",
+    "order": "Passeriformes",
+    "family": "Leiothrichidae",
+    "range": {
+      "zh": "主要原产于中国中部和东部，并延伸至老挝、越南北部。",
+      "en": "Native mainly to central and eastern China, extending into northern Laos and Vietnam."
+    },
+    "habitat": {
+      "zh": "常见于灌丛和林缘。",
+      "en": "Mainly shrubland and woodland edges."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0370/044200",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "voice": {
+      "zh": "歌声多变，偶尔模仿其他鸟。",
+      "en": "Variable song sometimes includes mimicry."
+    },
+    "plate": {
+      "species": "Garrulax canorus",
+      "historicalName": "Brown Indian Thrush",
+      "title": "Brown Bird with a Butterfly · A Natural History of Uncommon Birds, IV.184",
+      "author": "George Edwards",
+      "year": "1751",
+      "file": "garrulax_canorus.jpg",
+      "source": "https://www.nga.gov/artworks/62708-brown-bird-butterfly",
+      "scan": "https://www.biodiversitylibrary.org/page/50196445",
+      "download": "https://api.nga.gov/iiif/1e6eefca-09a4-4794-969f-316859ac45d8/full/full/0/default.jpg?attachment_filename=brown_bird_with_a_butterfly_1983.105.9.jpg",
+      "licence": "CC0-1.0",
+      "licenceSource": "https://commons.wikimedia.org/wiki/File:George_Edwards,_Brown_Bird_with_a_Butterfly,_NGA_62708.jpg",
+      "sha256": "b13e6d3e3cf3193d6e25fdd4c98f76eb2ce1b8a871e25f7157725cf9c25e159e"
+    }
+  },
+  "Oriolus chinensis": {
+    "english": "Black-naped Oriole",
+    "chinese": "黑枕黄鹂",
+    "taxonomyVersion": "The Avifauna of Hong Kong / Hong Kong List 2024",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0250/032400",
+    "order": "Passeriformes",
+    "family": "Oriolidae",
+    "range": {
+      "zh": "广布于南亚和东亚，由印度延伸至乌苏里地区及小巽他群岛。",
+      "en": "Distributed from India east to the Ussuri region and the Lesser Sundas."
+    },
+    "habitat": {
+      "zh": "在有乔木的林地与开阔地活动。",
+      "en": "Occurs in wooded areas and open country with trees."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0250/032400",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ]
+  },
+  "Copsychus saularis": {
+    "english": "Oriental Magpie-Robin",
+    "chinese": "鹊鸲",
+    "taxonomyVersion": "The Avifauna of Hong Kong / Hong Kong List 2024",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0400/047400",
+    "order": "Passeriformes",
+    "family": "Muscicapidae",
+    "range": {
+      "zh": "见于南亚、中国南部和东部以及中南半岛。",
+      "en": "Occurs in South Asia, southern and eastern China, and Indochina."
+    },
+    "habitat": {
+      "zh": "常见于林缘、园林和人居附近有树木的地方。",
+      "en": "Found around woodland edges, gardens and wooded areas near settlements."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0400/047400",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "historical": "Gracula saularis",
+    "voice": {
+      "zh": "鸣声个体差异明显，有时含模仿声。",
+      "en": "Song varies among individuals and sometimes includes mimicry."
+    },
+    "plate": {
+      "species": "Copsychus saularis",
+      "historicalName": "Copsychus saularis / Gracula saularis",
+      "title": "Dial Bird · The Birds of Asia, III.24",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1850–1883 (folio)",
+      "file": "copsychus_saularis.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/iii-24/",
+      "scan": "https://www.biodiversitylibrary.org/page/38533757",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/iii-24-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/iii-24/",
+      "sha256": "258ee0d555ca74e2f45b6d4b26f6054fc2d59f796c473a9aa7c4d7ceaee83843"
+    }
+  },
+  "Halcyon smyrnensis": {
+    "chinese": "白胸翡翠",
+    "english": "White-throated Kingfisher",
+    "order": "Coraciiformes",
+    "family": "Alcedinidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/hk-list",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "南亚至中国南部及东南亚。",
+      "en": "South Asia to southern China and Southeast Asia."
+    },
+    "habitat": {
+      "zh": "湿地、农田和有树木的开阔地。",
+      "en": "Wetlands, farmland, and open country with trees."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "plate": {
+      "species": "Halcyon smyrnensis",
+      "title": "“Indian Kingfisher” (White-throated Kingfisher) · Gould, The Birds of Asia, volume I, plate 43",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1850–1883 (folio)",
+      "file": "halcyon_smyrnensis.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/i-43/",
+      "scan": "https://www.biodiversitylibrary.org/page/37485838",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/i-43-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/i-43/",
+      "sha256": "56485a2786f08ce1fa337905406e16d422f9ac9e89b47b8466782ff624ac7cbc"
+    }
+  },
+  "Lanius schach": {
+    "chinese": "棕背伯劳",
+    "english": "Long-tailed Shrike",
+    "order": "Passeriformes",
+    "family": "Laniidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/hk-list",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "南亚、东亚和东南亚。",
+      "en": "South, East and Southeast Asia."
+    },
+    "habitat": {
+      "zh": "灌木、农田和有高处栖点的开阔地。",
+      "en": "Scrub, farmland and open areas with elevated perches."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "plate": {
+      "species": "Lanius schach",
+      "title": "Lanius nigriceps · Illustrations of Indian Ornithology, plate XVII",
+      "author": "R. E. B. (plate signature); T. C. Jerdon (text)",
+      "year": "1847",
+      "file": "lanius_schach.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:LaniusNigricepsJerdon.jpg",
+      "scan": "https://commons.wikimedia.org/wiki/File:LaniusNigricepsJerdon.jpg",
+      "licence": "Public Domain",
+      "licenceSource": "https://commons.wikimedia.org/wiki/File:LaniusNigricepsJerdon.jpg",
+      "sha256": "2dd2a2d49495d8fa9aa1d984dbce187da389f8d2774f15b7f94fcfbaa6fda72b",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/6/68/LaniusNigricepsJerdon.jpg"
+    }
+  },
+  "Leiothrix lutea": {
+    "chinese": "红嘴相思鸟",
+    "english": "Red-billed Leiothrix",
+    "order": "Passeriformes",
+    "family": "Leiothrichidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0370/044000",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "喜马拉雅山区至中国南部。",
+      "en": "From the Himalayas east into southern China."
+    },
+    "habitat": {
+      "zh": "林下灌丛、竹丛与林缘。",
+      "en": "Dense woodland undergrowth, bamboo and edges."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0370/044000",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "plate": {
+      "species": "Leiothrix lutea",
+      "title": "“Fork-tailed Leiothrix” (Red-billed Leiothrix) · Gould, The Birds of Asia, volume IV, plate 15",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1850–1883 (folio)",
+      "file": "leiothrix_lutea.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/iv-15/",
+      "scan": "https://www.biodiversitylibrary.org/page/39021939",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/iv-15-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/iv-15/",
+      "sha256": "ebd229f5d27188509635ce6e2c5b21e55dbb9bdc6cb0458e729a9cfb05db2dd4"
+    }
+  },
+  "Pericrocotus divaricatus": {
+    "chinese": "灰山椒鸟",
+    "english": "Ashy Minivet",
+    "order": "Passeriformes",
+    "family": "Campephagidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/hk-list",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "繁殖于东亚，部分种群南迁至东南亚。",
+      "en": "Breeds in East Asia, with populations wintering farther south in Southeast Asia."
+    },
+    "habitat": {
+      "zh": "林地和林缘，常在树冠活动。",
+      "en": "Woodland and edges, often in the canopy."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "plate": {
+      "species": "Pericrocotus divaricatus",
+      "title": "“Grey Pericrocotus” (Ashy Minivet) · Gould, The Birds of Asia, volume II, plate 11",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1850–1883 (folio)",
+      "file": "pericrocotus_divaricatus.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/ii-11/",
+      "scan": "https://www.biodiversitylibrary.org/page/38534033",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/ii-11-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/ii-11/",
+      "sha256": "bf0fb9d8946a017708b3197d9ecdef3ae90829db0b603daed1b1b9d3a397caf9"
+    }
+  },
+  "Pterorhinus chinensis": {
+    "chinese": "黑喉噪鹛",
+    "english": "Black-throated Laughingthrush",
+    "order": "Passeriformes",
+    "family": "Leiothrichidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/hk-list",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "中国南部至中南半岛。",
+      "en": "Southern China to mainland Southeast Asia."
+    },
+    "habitat": {
+      "zh": "常在林地与林缘的浓密下层植被活动。",
+      "en": "Dense undergrowth in woodland and along its edges."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "plate": {
+      "species": "Pterorhinus chinensis",
+      "title": "“Chinese Garrulax” (Black-throated Laughingthrush) · Gould, The Birds of Asia, volume III, plate 54",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1850–1883 (folio)",
+      "file": "pterorhinus_chinensis.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/iii-54/",
+      "scan": "https://www.biodiversitylibrary.org/page/38533877",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/iii-54-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/iii-54/",
+      "sha256": "8998898adfdca325dabf40f87efc756dfa4dfc80a8c46f3770edafd98d533655"
+    }
+  },
+  "Pterorhinus perspicillatus": {
+    "chinese": "黑脸噪鹛",
+    "english": "Masked Laughingthrush",
+    "order": "Passeriformes",
+    "family": "Leiothrichidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/hk-list",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "中国南部至越南北部。",
+      "en": "Southern China to northern Vietnam."
+    },
+    "habitat": {
+      "zh": "灌丛、疏林和公园。",
+      "en": "Scrub, open woodland and parks."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ]
+  },
+  "Pycnonotus jocosus": {
+    "chinese": "红耳鹎",
+    "english": "Red-whiskered Bulbul",
+    "order": "Passeriformes",
+    "family": "Pycnonotidae",
+    "taxonomy": "https://www.lcsd.gov.hk/sc/green/birds/overview/bird_6.html",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "南亚、中国南部和东南亚，其他地区也有引入种群。",
+      "en": "South Asia, southern China and Southeast Asia, with introduced populations elsewhere."
+    },
+    "habitat": {
+      "zh": "疏林、灌丛、庭园和城市公园。",
+      "en": "Open woodland, scrub, gardens and urban parks."
+    },
+    "sources": [
+      "https://www.lcsd.gov.hk/sc/green/birds/overview/bird_6.html",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ],
+    "plate": {
+      "species": "Pycnonotus jocosus",
+      "title": "Red-whiskered Bulbul · McGill item 098",
+      "author": "Elizabeth Gwillim",
+      "year": "1801–1807",
+      "file": "pycnonotus_jocosus.png",
+      "source": "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus",
+      "scan": "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus",
+      "licence": "Public Domain",
+      "licenceSource": "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus",
+      "sha256": "1fd7a40473d332d02f6bdbc76311f4dc57ba3db5bcb28364c21a1c47498c89d4"
+    }
+  },
+  "Turdus hortulorum": {
+    "chinese": "灰背鸫",
+    "english": "Grey-backed Thrush",
+    "order": "Passeriformes",
+    "family": "Turdidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0390/046700",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "range": {
+      "zh": "在东北亚繁殖，部分种群在中国南部及越南越冬。",
+      "en": "Breeds in northeast Asia, with populations wintering in southern China and Vietnam."
+    },
+    "habitat": {
+      "zh": "温带林地，越冬期也可见于公园。",
+      "en": "Temperate woodland, with winter records in parks."
+    },
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0390/046700",
+      "https://avifauna.hkbws.org.hk/hk-list"
+    ]
+  },
+  "Aegithalos concinnus": {
+    "chinese": "红头长尾山雀",
+    "english": "Black-throated Tit",
+    "order": "Passeriformes",
+    "family": "Aegithalidae",
+    "taxonomy": "https://www.jiangjin.gov.cn/bm/qlyj_69024/dt_81485/202501/P020250121595941191776.pdf#page=4",
+    "taxonomyVersion": "中国野生动物名录 江津",
+    "sources": [
+      "https://www.jiangjin.gov.cn/bm/qlyj_69024/dt_81485/202501/P020250121595941191776.pdf#page=4"
+    ]
+  },
+  "Cyanoderma ruficeps": {
+    "chinese": "红头穗鹛",
+    "english": "Rufous-capped Babbler",
+    "order": "Passeriformes",
+    "family": "Timaliidae",
+    "taxonomy": "https://www.jiangjin.gov.cn/bm/qlyj_69024/dt_81485/202501/P020250121595941191776.pdf#page=4",
+    "taxonomyVersion": "中国野生动物名录 江津",
+    "sources": [
+      "https://www.jiangjin.gov.cn/bm/qlyj_69024/dt_81485/202501/P020250121595941191776.pdf#page=4",
+      "https://historical-bird-plates.wells.ee/gould-asia/iv-10/"
+    ],
+    "historical": "Stachyris ruficeps",
+    "plate": {
+      "species": "Cyanoderma ruficeps",
+      "historicalName": "Stachyris ruficeps",
+      "title": "Red-headed Stachyris · The Birds of Asia, IV.10",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1850–1883 (folio)",
+      "file": "cyanoderma_ruficeps.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/iv-10/",
+      "scan": "https://www.biodiversitylibrary.org/page/39021919",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/iv-10-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/iv-10/",
+      "sha256": "60f4fc573ee994cfaa5d08595c1ab24f14f80800d36c8dbef4fffb2ca30f36ef"
+    }
+  },
+  "Emberiza elegans": {
+    "chinese": "黄喉鹀",
+    "english": "Yellow-throated Bunting",
+    "order": "Passeriformes",
+    "family": "Emberizidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/hk-list",
+    "taxonomyVersion": "Hong Kong List 2024",
+    "sources": [
+      "https://avifauna.hkbws.org.hk/hk-list",
+      "https://historical-bird-plates.wells.ee/gould-asia/v-12/"
+    ],
+    "historical": "Euspiza elegans",
+    "plate": {
+      "species": "Emberiza elegans",
+      "historicalName": "Euspiza elegans",
+      "title": "Elegant Bunting · The Birds of Asia, V.12",
+      "author": "John Gould & William Matthew Hart",
+      "year": "1850–1883 (folio)",
+      "file": "emberiza_elegans.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/v-12/",
+      "scan": "https://www.biodiversitylibrary.org/page/39191854",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/v-12-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/v-12/",
+      "sha256": "d9bd5dee0422595f7d43caabfe9618f7cadc8aef48e6f575f1cffa24f609b8d6"
+    }
+  },
+  "Sittiparus varius": {
+    "chinese": "杂色山雀",
+    "english": "Varied Tit",
+    "order": "Passeriformes",
+    "family": "Paridae",
+    "taxonomy": "https://chinabirdnet.org/document/china_bird_list_v3.0.pdf#page=27",
+    "taxonomyVersion": "中国鸟类名录 3.0",
+    "sources": [
+      "https://chinabirdnet.org/document/china_bird_list_v3.0.pdf#page=27"
+    ]
+  },
+  "Enicurus maculatus": {
+    "chinese": "斑背燕尾",
+    "english": "Spotted Forktail",
+    "order": "Passeriformes",
+    "family": "Muscicapidae",
+    "taxonomy": "https://lhsr.sh.gov.cn/sydwml/",
+    "taxonomyVersion": "上海市绿化和市容管理局名录",
+    "sources": [
+      "https://lhsr.sh.gov.cn/sydwml/",
+      "https://historical-bird-plates.wells.ee/gould-asia/iv-69/"
+    ],
+    "historical": "Enicurus guttatus",
+    "plate": {
+      "species": "Enicurus maculatus",
+      "historicalName": "Enicurus guttatus",
+      "title": "Spotted Forktail · The Birds of Asia, IV.69",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1850–1883 (folio)",
+      "file": "enicurus_maculatus.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-asia/iv-69/",
+      "scan": "https://www.biodiversitylibrary.org/page/39022193",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-asia/iv-69-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-asia/iv-69/",
+      "sha256": "ecae1eb889847d3bbf13e886b912f4bbd65307aa1ca8601e88823768031a44ac"
+    }
+  },
+  "Monticola solitarius": {
+    "chinese": "蓝矶鸫",
+    "english": "Blue Rock Thrush",
+    "order": "Passeriformes",
+    "family": "Muscicapidae",
+    "taxonomy": "https://avifauna.hkbws.org.hk/species/0410/051300",
+    "taxonomyVersion": "The Avifauna of Hong Kong",
+    "sources": [
+      "https://avifauna.hkbws.org.hk/species/0410/051300",
+      "https://historical-bird-plates.wells.ee/gould-britain/ii-43/"
+    ],
+    "range": {
+      "zh": "从非洲西北部向东，经过欧洲南部和中东，延伸至东亚。",
+      "en": "Breeds from northwest Africa east through southern Europe and the Middle East to eastern Asia."
+    },
+    "habitat": {
+      "zh": "常见于岩石地带和海岸，有时也出现于村庄及农地。",
+      "en": "Found mainly in rocky or coastal areas, and sometimes around villages and farmland."
+    },
+    "historical": "Petrocossyphus cyanus",
+    "plate": {
+      "species": "Monticola solitarius",
+      "historicalName": "Petrocossyphus cyanus",
+      "title": "Blue Rock-Thrush · The Birds of Great Britain, II.43",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1862–1873 (folio)",
+      "file": "monticola_solitarius.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-43/",
+      "scan": "https://www.biodiversitylibrary.org/page/53020500",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-43-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-britain/ii-43/",
+      "sha256": "6cc3701f54bd9ff5a652a8359a0c2219217d58cfb28efc54826897c5cc30b96f"
+    }
+  },
+  "Zoothera aurea": {
+    "chinese": "白氏地鸫",
+    "english": "White’s Thrush",
+    "order": "Passeriformes",
+    "family": "Turdidae",
+    "taxonomy": "https://www.bird.org.tw/download/5698",
+    "taxonomyVersion": "Taiwan Bird Record Committee 2026",
+    "sources": [
+      "https://www.bird.org.tw/download/5698",
+      "https://historical-bird-plates.wells.ee/gould-britain/ii-39/"
+    ],
+    "historical": "Oreocincla aurea",
+    "plate": {
+      "species": "Zoothera aurea",
+      "historicalName": "Oreocincla aurea",
+      "title": "White’s Thrush · The Birds of Great Britain, II.39",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": "1862–1873 (folio)",
+      "file": "zoothera_aurea.webp",
+      "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-39/",
+      "scan": "https://www.biodiversitylibrary.org/page/53020484",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-39-crop.webp",
+      "licence": "Public Domain",
+      "licenceSource": "https://historical-bird-plates.wells.ee/gould-britain/ii-39/",
+      "sha256": "e4ac315fcbd2df37a6b10d5a67b38845f93969b687aaaf9c230da495f128e5d3"
+    }
+  },
+  "Psilopogon haemacephalus": {
+    "chinese": "赤胸拟啄木鸟",
+    "english": "Coppersmith Barbet",
+    "order": "Piciformes",
+    "family": "Megalaimidae",
+    "taxonomy": "https://lhsr.sh.gov.cn/sydwml/",
+    "taxonomyVersion": "上海市绿化和市容管理局名录",
+    "sources": [
+      "https://lhsr.sh.gov.cn/sydwml/"
+    ]
+  }
+}

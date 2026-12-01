@@ -1,0 +1,102 @@
+{
+  "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+  "version": "15.2",
+  "entries": [
+    {
+      "id": "parus_minor",
+      "scientific": "Parus minor",
+      "english": "Japanese Tit",
+      "chinese": "日本山雀",
+      "source": "https://www.epd.gov.hk/eia/files/applications/en/pp_176/fep_4994/progress/action_165697/emar202501.pdf",
+      "version": "HK EPD January 2025, Appendix K"
+    },
+    {
+      "id": "poecile_atricapillus",
+      "scientific": "Poecile atricapillus",
+      "english": "Black-capped Chickadee",
+      "chinese": "黑顶山雀",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "perisoreus_infaustus",
+      "scientific": "Perisoreus infaustus",
+      "english": "Siberian Jay",
+      "chinese": "北噪鸦",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "lonchura_striata",
+      "scientific": "Lonchura striata domestica",
+      "english": "Bengalese finch",
+      "chinese": null,
+      "source": "https://github.com/sha5b/Lyrebird/tree/37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
+      "version": "Lyrebird 37fa8b1"
+    },
+    {
+      "id": "taeniopygia_guttata",
+      "scientific": "Taeniopygia guttata",
+      "english": "Zebra finch",
+      "chinese": null,
+      "source": "https://github.com/sha5b/Lyrebird/tree/37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
+      "version": "Lyrebird 37fa8b1"
+    },
+    {
+      "id": "horornis_diphone",
+      "scientific": "Horornis diphone",
+      "english": "Japanese Bush Warbler",
+      "chinese": "日本树莺",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "turdus_merula",
+      "scientific": "Turdus merula",
+      "english": "Common Blackbird",
+      "chinese": "欧乌鸫",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "luscinia_megarhynchos",
+      "scientific": "Luscinia megarhynchos",
+      "english": "Common Nightingale",
+      "chinese": "新疆歌鸲",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "troglodytes_troglodytes",
+      "scientific": "Troglodytes troglodytes",
+      "english": "Eurasian Wren",
+      "chinese": "鹪鹩",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "cuculus_canorus",
+      "scientific": "Cuculus canorus",
+      "english": "Common Cuckoo",
+      "chinese": "大杜鹃",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "strix_aluco",
+      "scientific": "Strix aluco",
+      "english": "Tawny Owl",
+      "chinese": "西灰林鸮",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    },
+    {
+      "id": "zosterops_japonicus",
+      "scientific": "Zosterops japonicus",
+      "english": "Warbling White-eye",
+      "chinese": "日本绣眼鸟",
+      "source": "https://www.worldbirdnames.org/ioc-lists/master-list-2/",
+      "version": "IOC World Bird List 15.2"
+    }
+  ]
+}

@@ -1,0 +1,2450 @@
+{
+  "schema": 1,
+  "scope": "Local non-commercial evaluation. Formal V0.3.1 stays frozen.",
+  "production": {
+    "pinned_sha": "37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
+    "site": "https://lyrebird.variable.gallery/",
+    "upstreamOwnWork": "CC-BY-NC-SA-4.0",
+    "notice": "https://github.com/sha5b/Lyrebird/blob/37fa8b1bad4b6012013182fa1f78ac3288aa1a77/NOTICE.md",
+    "inatTerms": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+    "inatMetadataSha256": "85a88f5990e1e62adadd548e659fb277196b7e9d707e23b96750d475df377804",
+    "publicBlobs": {
+      "points.json": {
+        "bytes": 32989942,
+        "blobSha": "bf9ba96d7abe3dde2263d99eb95db2bfea4f601c",
+        "sha256": "95dcfd5cbb485daea3837da85ec39c07f2a9e8903c01027a2fc7a0eaf064e094"
+      },
+      "manifest.json": {
+        "bytes": 113149,
+        "blobSha": "89f85c0c44b62fd367010bb685f356c783342016",
+        "sha256": "6eaaeea5e8c26278ac27a5cc141f45d131d79e0b40ca70a8fc44b3827474b54d"
+      },
+      "inventory/index.json": {
+        "bytes": 319759,
+        "blobSha": "8da7afbe5523f7762c67764590bbfbbb8cfa1d2a",
+        "sha256": "84ed8041a8280b4d230c0a065c5b2b95f60b3deb9ddcb14295cefaabf31cb351"
+      },
+      "syrinx-calibration.json": {
+        "bytes": 238638,
+        "blobSha": "5ae944abcab666e61cb1cae059dc352ea9fd9f89",
+        "sha256": "ad4ae530beb1eb15002f62d111c4b83965993481ff1d4749ef0a82e8adb451f2"
+      }
+    },
+    "species": {
+      "pica_serica": {
+        "id": "pica_serica",
+        "zh": "东方喜鹊",
+        "scientific": "Pica serica",
+        "blobSha": "107c713c30afd688d2cb352ec1d0ff5cd143ad31",
+        "bytes": 2623,
+        "observations": 30,
+        "expected": [
+          "3",
+          "30"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L00": {
+            "members": 16,
+            "rows": 16,
+            "sources": {
+              "INAT92500": 3,
+              "INAT92495": 12,
+              "INAT92498": 1
+            }
+          },
+          "L01": {
+            "members": 14,
+            "rows": 14,
+            "sources": {
+              "INAT92500": 13,
+              "INAT92498": 1
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT92495",
+            "archive": "iNatSounds 2024 train",
+            "species": "Pica serica",
+            "recordist": "paulyou",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02586_Animalia_Chordata_Aves_Passeriformes_Corvidae_Pica_serica/71d43ccb-499f-4c93-b3b1-e843f6a4dd36.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 12
+          },
+          {
+            "id": "INAT92498",
+            "archive": "iNatSounds 2024 train",
+            "species": "Pica serica",
+            "recordist": "paulyou",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02586_Animalia_Chordata_Aves_Passeriformes_Corvidae_Pica_serica/a6b1d4a8-5a8d-4558-ab5e-41122a7a5083.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 2
+          },
+          {
+            "id": "INAT92500",
+            "archive": "iNatSounds 2024 train",
+            "species": "Pica serica",
+            "recordist": "corsak",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02586_Animalia_Chordata_Aves_Passeriformes_Corvidae_Pica_serica/f2dbca52-4887-4026-9af5-72d1420c213d.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 16
+          }
+        ],
+        "localPlayback": true
+      },
+      "passer_montanus": {
+        "id": "passer_montanus",
+        "zh": "树麻雀",
+        "scientific": "Passer montanus",
+        "blobSha": "da6e88cfd11595f413af063422ec2a03cb019be9",
+        "bytes": 20687,
+        "observations": 2460,
+        "expected": [
+          "35",
+          "2460"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "chunks",
+          "gaps",
+          "songTypes",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L26": {
+            "members": 39,
+            "rows": 39,
+            "sources": {
+              "INAT159757": 1,
+              "XC966257": 1,
+              "XC936173": 1,
+              "INAT159753": 36
+            }
+          },
+          "L12": {
+            "members": 100,
+            "rows": 100,
+            "sources": {
+              "XC43764": 1,
+              "INAT159757": 1,
+              "XC1133463": 6,
+              "XC1133462": 3,
+              "XC1133448": 1,
+              "XC1133437": 2,
+              "XC1083079": 13,
+              "XC936173": 6,
+              "XC924137": 59,
+              "INAT159753": 8
+            }
+          },
+          "L27": {
+            "members": 55,
+            "rows": 55,
+            "sources": {
+              "INAT159757": 1,
+              "XC966257": 12,
+              "XC936173": 3,
+              "XC924137": 38,
+              "INAT159753": 1
+            }
+          },
+          "L03": {
+            "members": 706,
+            "rows": 706,
+            "sources": {
+              "XC143465": 14,
+              "XC90122": 22,
+              "XC43764": 12,
+              "XC1157664": 38,
+              "XC1149289": 1,
+              "XC1149126": 6,
+              "XC1139418": 5,
+              "XC1138885": 175,
+              "XC1133464": 8,
+              "XC1133463": 156,
+              "XC1133462": 5,
+              "XC1133448": 25,
+              "XC1133437": 5,
+              "XC1104910": 1,
+              "XC1085919": 2,
+              "XC1083079": 22,
+              "XC1062520": 2,
+              "XC1029103": 2,
+              "XC1027901": 56,
+              "XC1027898": 31,
+              "XC997051": 6,
+              "XC990523": 81,
+              "XC966188": 26,
+              "XC936173": 1,
+              "XC926073": 1,
+              "XC899207": 1,
+              "XC899206": 2
+            }
+          },
+          "L21": {
+            "members": 144,
+            "rows": 144,
+            "sources": {
+              "XC90122": 7,
+              "XC43764": 1,
+              "XC966188": 1,
+              "XC936173": 87,
+              "XC924137": 39,
+              "INAT159753": 9
+            }
+          },
+          "L01": {
+            "members": 981,
+            "rows": 981,
+            "sources": {
+              "XC143465": 33,
+              "XC90122": 50,
+              "XC43764": 24,
+              "XC1157664": 27,
+              "XC1149289": 15,
+              "XC1149126": 10,
+              "XC1146588": 18,
+              "XC1140331": 2,
+              "XC1139418": 56,
+              "XC1138885": 103,
+              "XC1133464": 24,
+              "XC1133463": 31,
+              "XC1133462": 44,
+              "XC1133448": 7,
+              "XC1133437": 39,
+              "XC1104910": 25,
+              "XC1094306": 4,
+              "XC1085919": 16,
+              "XC1083079": 67,
+              "XC1062520": 28,
+              "XC1029103": 1,
+              "XC1027901": 61,
+              "XC1027898": 56,
+              "XC997051": 65,
+              "XC990523": 35,
+              "XC966188": 10,
+              "XC936173": 1,
+              "XC926073": 16,
+              "XC899208": 14,
+              "XC899207": 14,
+              "XC899206": 85
+            }
+          },
+          "L22": {
+            "members": 210,
+            "rows": 210,
+            "sources": {
+              "XC143465": 2,
+              "XC90122": 15,
+              "XC1157664": 10,
+              "XC1149289": 3,
+              "XC1146588": 3,
+              "XC1140331": 5,
+              "XC1139418": 5,
+              "XC1138885": 12,
+              "XC1133464": 10,
+              "XC1133463": 27,
+              "XC1133462": 2,
+              "XC1133448": 9,
+              "XC1133437": 11,
+              "XC1085919": 1,
+              "XC1083079": 22,
+              "XC1062520": 1,
+              "XC1029103": 1,
+              "XC1027901": 13,
+              "XC1027898": 8,
+              "XC997051": 15,
+              "XC990523": 4,
+              "XC966188": 5,
+              "XC926073": 20,
+              "XC899208": 1,
+              "XC899206": 5
+            }
+          },
+          "L23": {
+            "members": 225,
+            "rows": 225,
+            "sources": {
+              "XC143465": 3,
+              "XC90122": 4,
+              "XC43764": 11,
+              "XC1140331": 89,
+              "XC1139418": 3,
+              "XC1138885": 2,
+              "XC1133464": 12,
+              "XC1133463": 19,
+              "XC1133448": 8,
+              "XC1133437": 3,
+              "XC1104910": 1,
+              "XC1083079": 4,
+              "XC1027901": 4,
+              "XC1027898": 2,
+              "XC997051": 11,
+              "XC966188": 28,
+              "XC899208": 13,
+              "XC899207": 6,
+              "XC899206": 2
+            }
+          }
+        },
+        "complete": false,
+        "recordings": [
+          {
+            "id": "INAT159753",
+            "archive": "iNatSounds 2024 train",
+            "species": "Passer montanus",
+            "recordist": "Hong",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03627_Animalia_Chordata_Aves_Passeriformes_Passeridae_Passer_montanus/d99d10d6-bfb1-4350-8b74-f72a785c0f86.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 54
+          },
+          {
+            "id": "INAT159757",
+            "archive": "iNatSounds 2024 train",
+            "species": "Passer montanus",
+            "recordist": "Hong",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03627_Animalia_Chordata_Aves_Passeriformes_Passeridae_Passer_montanus/e9aff726-b1d8-4dc2-9423-a98fec4e136c.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 3
+          },
+          {
+            "id": "XC1027898",
+            "source": "https://xeno-canto.org/1027898",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 97
+          },
+          {
+            "id": "XC1027901",
+            "source": "https://xeno-canto.org/1027901",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 134
+          },
+          {
+            "id": "XC1029103",
+            "source": "https://xeno-canto.org/1029103",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 4
+          },
+          {
+            "id": "XC1062520",
+            "source": "https://xeno-canto.org/1062520",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 31
+          },
+          {
+            "id": "XC1083079",
+            "source": "https://xeno-canto.org/1083079",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 128
+          },
+          {
+            "id": "XC1085919",
+            "source": "https://xeno-canto.org/1085919",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 19
+          },
+          {
+            "id": "XC1094306",
+            "source": "https://xeno-canto.org/1094306",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 4
+          },
+          {
+            "id": "XC1104910",
+            "source": "https://xeno-canto.org/1104910",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 27
+          },
+          {
+            "id": "XC1133437",
+            "source": "https://xeno-canto.org/1133437",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 60
+          },
+          {
+            "id": "XC1133448",
+            "source": "https://xeno-canto.org/1133448",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 50
+          },
+          {
+            "id": "XC1133462",
+            "source": "https://xeno-canto.org/1133462",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 54
+          },
+          {
+            "id": "XC1133463",
+            "source": "https://xeno-canto.org/1133463",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 239
+          },
+          {
+            "id": "XC1133464",
+            "source": "https://xeno-canto.org/1133464",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 54
+          },
+          {
+            "id": "XC1138885",
+            "source": "https://xeno-canto.org/1138885",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 292
+          },
+          {
+            "id": "XC1139418",
+            "source": "https://xeno-canto.org/1139418",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 69
+          },
+          {
+            "id": "XC1140331",
+            "source": "https://xeno-canto.org/1140331",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 96
+          },
+          {
+            "id": "XC1146588",
+            "source": "https://xeno-canto.org/1146588",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 21
+          },
+          {
+            "id": "XC1149126",
+            "source": "https://xeno-canto.org/1149126",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 16
+          },
+          {
+            "id": "XC1149289",
+            "source": "https://xeno-canto.org/1149289",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 19
+          },
+          {
+            "id": "XC1157664",
+            "source": "https://xeno-canto.org/1157664",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 75
+          },
+          {
+            "id": "XC143465",
+            "source": "https://xeno-canto.org/143465",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 52
+          },
+          {
+            "id": "XC43764",
+            "source": "https://xeno-canto.org/43764",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 49
+          },
+          {
+            "id": "XC899206",
+            "source": "https://xeno-canto.org/899206",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 94
+          },
+          {
+            "id": "XC899207",
+            "source": "https://xeno-canto.org/899207",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 21
+          },
+          {
+            "id": "XC899208",
+            "source": "https://xeno-canto.org/899208",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 28
+          },
+          {
+            "id": "XC90122",
+            "source": "https://xeno-canto.org/90122",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 98
+          },
+          {
+            "id": "XC924137",
+            "source": "https://xeno-canto.org/924137",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 136
+          },
+          {
+            "id": "XC926073",
+            "source": "https://xeno-canto.org/926073",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 37
+          },
+          {
+            "id": "XC936173",
+            "source": "https://xeno-canto.org/936173",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 99
+          },
+          {
+            "id": "XC966188",
+            "source": "https://xeno-canto.org/966188",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 70
+          },
+          {
+            "id": "XC966257",
+            "source": "https://xeno-canto.org/966257",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 13
+          },
+          {
+            "id": "XC990523",
+            "source": "https://xeno-canto.org/990523",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 120
+          },
+          {
+            "id": "XC997051",
+            "source": "https://xeno-canto.org/997051",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 97
+          }
+        ],
+        "localPlayback": false
+      },
+      "garrulax_canorus": {
+        "id": "garrulax_canorus",
+        "zh": "画眉",
+        "scientific": "Garrulax canorus",
+        "blobSha": "2755fc16d5dcd9528a383930bc13d99ccb319641",
+        "bytes": 4819,
+        "observations": 71,
+        "expected": [
+          "2",
+          "71"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L08": {
+            "members": 3,
+            "rows": 3,
+            "sources": {
+              "INAT112141": 3
+            }
+          },
+          "L03": {
+            "members": 11,
+            "rows": 11,
+            "sources": {
+              "INAT112139": 1,
+              "INAT112141": 10
+            }
+          },
+          "L04": {
+            "members": 8,
+            "rows": 8,
+            "sources": {
+              "INAT112139": 8
+            }
+          },
+          "L09": {
+            "members": 25,
+            "rows": 25,
+            "sources": {
+              "INAT112139": 4,
+              "INAT112141": 21
+            }
+          },
+          "L05": {
+            "members": 24,
+            "rows": 24,
+            "sources": {
+              "INAT112139": 8,
+              "INAT112141": 16
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT112139",
+            "archive": "iNatSounds 2024 train",
+            "species": "Garrulax canorus",
+            "recordist": "Amaël Borzée",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03081_Animalia_Chordata_Aves_Passeriformes_Leiothrichidae_Garrulax_canorus/ac66e8fe-9657-4415-9325-d675b74c11a8.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 21
+          },
+          {
+            "id": "INAT112141",
+            "archive": "iNatSounds 2024 train",
+            "species": "Garrulax canorus",
+            "recordist": "johnallcock",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03081_Animalia_Chordata_Aves_Passeriformes_Leiothrichidae_Garrulax_canorus/b3606464-a827-4bd0-95bf-af4726287163.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 50
+          }
+        ],
+        "localPlayback": false
+      },
+      "alauda_arvensis": {
+        "id": "alauda_arvensis",
+        "zh": "云雀",
+        "scientific": "Alauda arvensis",
+        "blobSha": "0ce4ec8b2d896a628c3b0192b011909fb16ac7f7",
+        "bytes": 9059,
+        "observations": 1221,
+        "expected": [
+          "6",
+          "1221"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L72": {
+            "members": 9,
+            "rows": 9,
+            "sources": {
+              "INAT74351": 9
+            }
+          },
+          "L76": {
+            "members": 10,
+            "rows": 10,
+            "sources": {
+              "INAT74639": 10
+            }
+          },
+          "L77": {
+            "members": 231,
+            "rows": 231,
+            "sources": {
+              "XC123169": 53,
+              "XC123170": 65,
+              "XC158166": 112,
+              "INAT74639": 1
+            }
+          },
+          "L74": {
+            "members": 363,
+            "rows": 363,
+            "sources": {
+              "XC123169": 107,
+              "XC123170": 130,
+              "XC158166": 123,
+              "INAT74639": 3
+            }
+          },
+          "L78": {
+            "members": 126,
+            "rows": 126,
+            "sources": {
+              "XC123169": 39,
+              "XC123170": 45,
+              "XC158166": 40,
+              "INAT74639": 2
+            }
+          },
+          "L26": {
+            "members": 130,
+            "rows": 130,
+            "sources": {
+              "XC123169": 53,
+              "XC123170": 36,
+              "XC158166": 31,
+              "INAT74639": 10
+            }
+          },
+          "L75": {
+            "members": 49,
+            "rows": 49,
+            "sources": {
+              "INAT74639": 21,
+              "INAT74283": 28
+            }
+          },
+          "L79": {
+            "members": 303,
+            "rows": 303,
+            "sources": {
+              "XC123169": 107,
+              "XC123170": 97,
+              "XC158166": 85,
+              "INAT74639": 14
+            }
+          }
+        },
+        "complete": false,
+        "recordings": [
+          {
+            "id": "INAT74283",
+            "archive": "iNatSounds 2024 train",
+            "species": "Alauda arvensis",
+            "recordist": "Jakob Stanič",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02378_Animalia_Chordata_Aves_Passeriformes_Alaudidae_Alauda_arvensis/061706c6-cba8-485e-960e-519abe8ef120.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 28
+          },
+          {
+            "id": "INAT74351",
+            "archive": "iNatSounds 2024 train",
+            "species": "Alauda arvensis",
+            "recordist": "bente1958",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02378_Animalia_Chordata_Aves_Passeriformes_Alaudidae_Alauda_arvensis/2c043f5e-5674-4047-af3f-68eda8351c49.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 9
+          },
+          {
+            "id": "INAT74639",
+            "archive": "iNatSounds 2024 train",
+            "species": "Alauda arvensis",
+            "recordist": "Francis Knoch",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02378_Animalia_Chordata_Aves_Passeriformes_Alaudidae_Alauda_arvensis/f84246d3-2116-42d8-b402-a960f12ae76a.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 61
+          },
+          {
+            "id": "XC123169",
+            "source": "https://xeno-canto.org/123169",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 359
+          },
+          {
+            "id": "XC123170",
+            "source": "https://xeno-canto.org/123170",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 373
+          },
+          {
+            "id": "XC158166",
+            "source": "https://xeno-canto.org/158166",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 391
+          }
+        ],
+        "localPlayback": false
+      },
+      "spilopelia_chinensis": {
+        "id": "spilopelia_chinensis",
+        "zh": "珠颈斑鸠",
+        "scientific": "Spilopelia chinensis",
+        "blobSha": "9d889c07e2f4c0d503162fdf512626b9f2a2a0f1",
+        "bytes": 3448,
+        "observations": 41,
+        "expected": [
+          "3",
+          "41"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L02": {
+            "members": 9,
+            "rows": 9,
+            "sources": {
+              "INAT55263": 3,
+              "INAT55246": 6
+            }
+          },
+          "L03": {
+            "members": 19,
+            "rows": 19,
+            "sources": {
+              "INAT55263": 7,
+              "INAT55242": 1,
+              "INAT55246": 11
+            }
+          },
+          "L01": {
+            "members": 13,
+            "rows": 13,
+            "sources": {
+              "INAT55263": 6,
+              "INAT55246": 7
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT55242",
+            "archive": "iNatSounds 2024 train",
+            "species": "Spilopelia chinensis",
+            "recordist": "lifeisamazing",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/01935_Animalia_Chordata_Aves_Columbiformes_Columbidae_Spilopelia_chinensis/85a84ce1-799e-437e-aaa3-91d9bd1e834b.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 1
+          },
+          {
+            "id": "INAT55246",
+            "archive": "iNatSounds 2024 train",
+            "species": "Spilopelia chinensis",
+            "recordist": "Box Hill North Cubs",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/01935_Animalia_Chordata_Aves_Columbiformes_Columbidae_Spilopelia_chinensis/8b8f8a43-b276-49e1-81e5-73d17e653b4f.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 24
+          },
+          {
+            "id": "INAT55263",
+            "archive": "iNatSounds 2024 train",
+            "species": "Spilopelia chinensis",
+            "recordist": "Joel Poyitt",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/01935_Animalia_Chordata_Aves_Columbiformes_Columbidae_Spilopelia_chinensis/b337a6a8-cee2-49e4-bbe0-01b81b0b6141.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 16
+          }
+        ],
+        "localPlayback": true
+      },
+      "pycnonotus_sinensis": {
+        "id": "pycnonotus_sinensis",
+        "zh": "白头鹎",
+        "scientific": "Pycnonotus sinensis",
+        "blobSha": "f629b6395af47a2c95ff8f7a91fa568c11b7fb84",
+        "bytes": 7712,
+        "observations": 179,
+        "expected": [
+          "3",
+          "179"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L05": {
+            "members": 9,
+            "rows": 9,
+            "sources": {
+              "INAT165814": 9
+            }
+          },
+          "L08": {
+            "members": 11,
+            "rows": 11,
+            "sources": {
+              "INAT165816": 2,
+              "INAT165814": 9
+            }
+          },
+          "L11": {
+            "members": 3,
+            "rows": 3,
+            "sources": {
+              "INAT165814": 3
+            }
+          },
+          "L09": {
+            "members": 47,
+            "rows": 47,
+            "sources": {
+              "INAT165816": 9,
+              "INAT165814": 38
+            }
+          },
+          "L10": {
+            "members": 20,
+            "rows": 20,
+            "sources": {
+              "INAT165816": 4,
+              "INAT165814": 16
+            }
+          },
+          "L03": {
+            "members": 48,
+            "rows": 48,
+            "sources": {
+              "INAT165816": 22,
+              "INAT165814": 26
+            }
+          },
+          "L12": {
+            "members": 27,
+            "rows": 27,
+            "sources": {
+              "INAT165816": 14,
+              "INAT165814": 13
+            }
+          },
+          "L13": {
+            "members": 14,
+            "rows": 14,
+            "sources": {
+              "INAT165819": 14
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT165814",
+            "archive": "iNatSounds 2024 train",
+            "species": "Pycnonotus sinensis",
+            "recordist": "jeff_huangchenho",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03819_Animalia_Chordata_Aves_Passeriformes_Pycnonotidae_Pycnonotus_sinensis/c9599190-3d08-45d6-97ab-164832aa13f6.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 114
+          },
+          {
+            "id": "INAT165816",
+            "archive": "iNatSounds 2024 train",
+            "species": "Pycnonotus sinensis",
+            "recordist": "johnallcock",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03819_Animalia_Chordata_Aves_Passeriformes_Pycnonotidae_Pycnonotus_sinensis/dd51fa8d-2bd8-492b-a7b3-70528df2c09f.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 51
+          },
+          {
+            "id": "INAT165819",
+            "archive": "iNatSounds 2024 train",
+            "species": "Pycnonotus sinensis",
+            "recordist": "Hua Wan",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03819_Animalia_Chordata_Aves_Passeriformes_Pycnonotidae_Pycnonotus_sinensis/ecb44acf-11ba-4655-b56c-05bbd24f99bd.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 14
+          }
+        ],
+        "localPlayback": true
+      },
+      "oriolus_chinensis": {
+        "id": "oriolus_chinensis",
+        "zh": "黑枕黄鹂",
+        "scientific": "Oriolus chinensis",
+        "blobSha": "a187d8b829d1a4f144b71de9a597c46d80353278",
+        "bytes": 9620,
+        "observations": 71,
+        "expected": [
+          "3",
+          "71"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "chunks",
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L02": {
+            "members": 10,
+            "rows": 10,
+            "sources": {
+              "INAT126985": 1,
+              "INAT126987": 9
+            }
+          },
+          "L03": {
+            "members": 18,
+            "rows": 18,
+            "sources": {
+              "INAT126974": 1,
+              "INAT126987": 17
+            }
+          },
+          "L04": {
+            "members": 12,
+            "rows": 12,
+            "sources": {
+              "INAT126987": 12
+            }
+          },
+          "L05": {
+            "members": 25,
+            "rows": 25,
+            "sources": {
+              "INAT126985": 3,
+              "INAT126974": 18,
+              "INAT126987": 4
+            }
+          },
+          "L07": {
+            "members": 6,
+            "rows": 6,
+            "sources": {
+              "INAT126985": 1,
+              "INAT126974": 5
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT126974",
+            "archive": "iNatSounds 2024 train",
+            "species": "Oriolus chinensis",
+            "recordist": "Soh Kam Yung",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03387_Animalia_Chordata_Aves_Passeriformes_Oriolidae_Oriolus_chinensis/b84981e1-4537-4ef4-b22f-bb9d877b23b6.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 24
+          },
+          {
+            "id": "INAT126985",
+            "archive": "iNatSounds 2024 train",
+            "species": "Oriolus chinensis",
+            "recordist": "anapompom",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03387_Animalia_Chordata_Aves_Passeriformes_Oriolidae_Oriolus_chinensis/d438ca18-b019-45a7-92fd-6a42bbbaef35.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 5
+          },
+          {
+            "id": "INAT126987",
+            "archive": "iNatSounds 2024 train",
+            "species": "Oriolus chinensis",
+            "recordist": "lava_chen",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03387_Animalia_Chordata_Aves_Passeriformes_Oriolidae_Oriolus_chinensis/fcc4909f-f2e5-4d95-b445-5ad0ae7906b0.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 42
+          }
+        ],
+        "localPlayback": false
+      },
+      "copsychus_saularis": {
+        "id": "copsychus_saularis",
+        "zh": "鹊鸲",
+        "scientific": "Copsychus saularis",
+        "blobSha": "ecc55f764b616e4a0355f430b0c12487b24ba531",
+        "bytes": 4466,
+        "observations": 66,
+        "expected": [
+          "3",
+          "66"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L10": {
+            "members": 1,
+            "rows": 1,
+            "sources": {
+              "INAT121743": 1
+            }
+          },
+          "L11": {
+            "members": 2,
+            "rows": 2,
+            "sources": {
+              "INAT121722": 2
+            }
+          },
+          "L12": {
+            "members": 32,
+            "rows": 32,
+            "sources": {
+              "INAT121722": 2,
+              "INAT121746": 30
+            }
+          },
+          "L04": {
+            "members": 5,
+            "rows": 5,
+            "sources": {
+              "INAT121722": 5
+            }
+          },
+          "L03": {
+            "members": 26,
+            "rows": 26,
+            "sources": {
+              "INAT121722": 21,
+              "INAT121746": 5
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT121722",
+            "archive": "iNatSounds 2024 train",
+            "species": "Copsychus saularis",
+            "recordist": "Gerard Chartier",
+            "licenceLabel": "Attribution License",
+            "licence": "http://creativecommons.org/licenses/by/4.0/",
+            "file": "train/03289_Animalia_Chordata_Aves_Passeriformes_Muscicapidae_Copsychus_saularis/3878d58d-6351-4c40-99c2-07c64be2615e.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 0,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 30
+          },
+          {
+            "id": "INAT121743",
+            "archive": "iNatSounds 2024 train",
+            "species": "Copsychus saularis",
+            "recordist": "hyshbioteacher",
+            "licenceLabel": "Attribution License",
+            "licence": "http://creativecommons.org/licenses/by/4.0/",
+            "file": "train/03289_Animalia_Chordata_Aves_Passeriformes_Muscicapidae_Copsychus_saularis/8d820fcc-be01-44a7-9631-726b810cadb6.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 0,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 1
+          },
+          {
+            "id": "INAT121746",
+            "archive": "iNatSounds 2024 train",
+            "species": "Copsychus saularis",
+            "recordist": "Akata Yang",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/03289_Animalia_Chordata_Aves_Passeriformes_Muscicapidae_Copsychus_saularis/9b3e8aa9-3a90-4835-abe7-1afbc51ffdab.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 35
+          }
+        ],
+        "localPlayback": false
+      },
+      "urocissa_erythroryncha": {
+        "id": "urocissa_erythroryncha",
+        "zh": "红嘴蓝鹊",
+        "scientific": "Urocissa erythroryncha",
+        "blobSha": "fb50bbec169f9c90b9267c66988b9f03c415e56c",
+        "bytes": 8554,
+        "observations": 104,
+        "expected": [
+          "3",
+          "104"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L09": {
+            "members": 22,
+            "rows": 22,
+            "sources": {
+              "INAT92646": 9,
+              "INAT92647": 13
+            }
+          },
+          "L01": {
+            "members": 16,
+            "rows": 16,
+            "sources": {
+              "INAT92646": 10,
+              "INAT92647": 6
+            }
+          },
+          "L07": {
+            "members": 7,
+            "rows": 7,
+            "sources": {
+              "INAT92646": 2,
+              "INAT92645": 1,
+              "INAT92647": 4
+            }
+          },
+          "L06": {
+            "members": 5,
+            "rows": 5,
+            "sources": {
+              "INAT92646": 5
+            }
+          },
+          "L08": {
+            "members": 9,
+            "rows": 9,
+            "sources": {
+              "INAT92646": 8,
+              "INAT92647": 1
+            }
+          },
+          "L05": {
+            "members": 15,
+            "rows": 15,
+            "sources": {
+              "INAT92646": 14,
+              "INAT92647": 1
+            }
+          },
+          "L13": {
+            "members": 10,
+            "rows": 10,
+            "sources": {
+              "INAT92646": 1,
+              "INAT92647": 9
+            }
+          },
+          "L14": {
+            "members": 20,
+            "rows": 20,
+            "sources": {
+              "INAT92646": 4,
+              "INAT92647": 16
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT92645",
+            "archive": "iNatSounds 2024 train",
+            "species": "Urocissa erythroryncha",
+            "recordist": "johnallcock",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02592_Animalia_Chordata_Aves_Passeriformes_Corvidae_Urocissa_erythroryncha/b6681d8b-23ce-441d-a171-27c92921168e.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 1
+          },
+          {
+            "id": "INAT92646",
+            "archive": "iNatSounds 2024 train",
+            "species": "Urocissa erythroryncha",
+            "recordist": "danamihaimileazachi",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02592_Animalia_Chordata_Aves_Passeriformes_Corvidae_Urocissa_erythroryncha/d63b3123-5371-4410-8097-63dee4aa6f23.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 53
+          },
+          {
+            "id": "INAT92647",
+            "archive": "iNatSounds 2024 train",
+            "species": "Urocissa erythroryncha",
+            "recordist": "jassssssmine",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02592_Animalia_Chordata_Aves_Passeriformes_Corvidae_Urocissa_erythroryncha/dfe07a0a-fa9b-4adf-a780-deec90c059e4.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 50
+          }
+        ],
+        "localPlayback": true
+      },
+      "alcedo_atthis": {
+        "id": "alcedo_atthis",
+        "zh": "普通翠鸟",
+        "scientific": "Alcedo atthis",
+        "blobSha": "0546538a7ac8c82a351dace39ac828db3aee833b",
+        "bytes": 12785,
+        "observations": 134,
+        "expected": [
+          "3",
+          "134"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "chunks",
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L00": {
+            "members": 18,
+            "rows": 18,
+            "sources": {
+              "INAT56924": 18
+            }
+          },
+          "L01": {
+            "members": 23,
+            "rows": 23,
+            "sources": {
+              "INAT56924": 23
+            }
+          },
+          "L02": {
+            "members": 9,
+            "rows": 9,
+            "sources": {
+              "INAT56924": 9
+            }
+          },
+          "L03": {
+            "members": 9,
+            "rows": 9,
+            "sources": {
+              "INAT56924": 9
+            }
+          },
+          "L04": {
+            "members": 10,
+            "rows": 10,
+            "sources": {
+              "INAT56924": 10
+            }
+          },
+          "L05": {
+            "members": 15,
+            "rows": 15,
+            "sources": {
+              "INAT56913": 1,
+              "INAT56924": 10,
+              "INAT56926": 4
+            }
+          },
+          "L06": {
+            "members": 36,
+            "rows": 36,
+            "sources": {
+              "INAT56913": 5,
+              "INAT56924": 28,
+              "INAT56926": 3
+            }
+          },
+          "L07": {
+            "members": 14,
+            "rows": 14,
+            "sources": {
+              "INAT56913": 3,
+              "INAT56924": 1,
+              "INAT56926": 10
+            }
+          }
+        },
+        "complete": true,
+        "recordings": [
+          {
+            "id": "INAT56913",
+            "archive": "iNatSounds 2024 train",
+            "species": "Alcedo atthis",
+            "recordist": "Julien Piolain",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/01959_Animalia_Chordata_Aves_Coraciiformes_Alcedinidae_Alcedo_atthis/1af08596-5c13-4d1e-8172-4e1dcee93a2a.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 9
+          },
+          {
+            "id": "INAT56924",
+            "archive": "iNatSounds 2024 train",
+            "species": "Alcedo atthis",
+            "recordist": "Nelson Conceição",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/01959_Animalia_Chordata_Aves_Coraciiformes_Alcedinidae_Alcedo_atthis/945f828b-ce56-4bf5-a1e6-85428021eadd.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 108
+          },
+          {
+            "id": "INAT56926",
+            "archive": "iNatSounds 2024 train",
+            "species": "Alcedo atthis",
+            "recordist": "Jeremy Barker",
+            "licenceLabel": "Attribution License",
+            "licence": "http://creativecommons.org/licenses/by/4.0/",
+            "file": "train/01959_Animalia_Chordata_Aves_Coraciiformes_Alcedinidae_Alcedo_atthis/9cf02ff1-7bb1-41c0-ab4b-045e43ba39dc.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 0,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 17
+          }
+        ],
+        "localPlayback": true
+      },
+      "dendrocopos_major": {
+        "id": "dendrocopos_major",
+        "zh": "大斑啄木鸟",
+        "scientific": "Dendrocopos major",
+        "blobSha": "acc4d519f362936b1e999caa1da6b4289ef87f07",
+        "bytes": 9827,
+        "observations": 113,
+        "expected": [
+          "5",
+          "113"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "chunks",
+          "gaps",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L16": {
+            "members": 5,
+            "rows": 5,
+            "sources": {
+              "INAT209995": 5
+            }
+          },
+          "L17": {
+            "members": 3,
+            "rows": 3,
+            "sources": {
+              "INAT209995": 3
+            }
+          },
+          "L12": {
+            "members": 7,
+            "rows": 7,
+            "sources": {
+              "XC98172": 5,
+              "INAT209995": 2
+            }
+          },
+          "L01": {
+            "members": 8,
+            "rows": 8,
+            "sources": {
+              "XC98172": 6,
+              "INAT209995": 2
+            }
+          },
+          "L02": {
+            "members": 10,
+            "rows": 10,
+            "sources": {
+              "XC148528": 8,
+              "XC98172": 1,
+              "INAT209995": 1
+            }
+          },
+          "L14": {
+            "members": 6,
+            "rows": 6,
+            "sources": {
+              "XC148528": 5,
+              "INAT209995": 1
+            }
+          },
+          "L03": {
+            "members": 13,
+            "rows": 13,
+            "sources": {
+              "XC148528": 10,
+              "INAT209995": 3
+            }
+          },
+          "L05": {
+            "members": 61,
+            "rows": 61,
+            "sources": {
+              "XC72629": 56,
+              "INAT210202": 5
+            }
+          }
+        },
+        "complete": false,
+        "recordings": [
+          {
+            "id": "INAT209995",
+            "archive": "iNatSounds 2024 train",
+            "species": "Dendrocopos major",
+            "recordist": "felixf",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/04815_Animalia_Chordata_Aves_Piciformes_Picidae_Dendrocopos_major/0f6cfe6e-8f72-4b9e-b32b-71a197c52b22.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 17
+          },
+          {
+            "id": "INAT210202",
+            "archive": "iNatSounds 2024 train",
+            "species": "Dendrocopos major",
+            "recordist": "A Emmerson",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/04815_Animalia_Chordata_Aves_Piciformes_Picidae_Dendrocopos_major/7dcdcfbd-7f19-48f1-a8a8-03af7d40b66f.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 5
+          },
+          {
+            "id": "XC148528",
+            "source": "https://xeno-canto.org/148528",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 23
+          },
+          {
+            "id": "XC72629",
+            "source": "https://xeno-canto.org/72629",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 56
+          },
+          {
+            "id": "XC98172",
+            "source": "https://xeno-canto.org/98172",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 12
+          }
+        ],
+        "localPlayback": false
+      },
+      "hirundo_rustica": {
+        "id": "hirundo_rustica",
+        "zh": "家燕",
+        "scientific": "Hirundo rustica",
+        "blobSha": "d03a5a6296c351fb1fa2f6513285a1aad2cb7494",
+        "bytes": 9711,
+        "observations": 5385,
+        "expected": [
+          "35",
+          "5385"
+        ],
+        "countMatches": true,
+        "membersMatch": true,
+        "grammar": [
+          "gaps",
+          "songTypes",
+          "songTyping",
+          "start",
+          "transitions"
+        ],
+        "songs": 1,
+        "types": {
+          "L23": {
+            "members": 137,
+            "rows": 137,
+            "sources": {
+              "XC157322": 6,
+              "XC157331": 4,
+              "XC157279": 1,
+              "INAT104851": 4,
+              "XC1156317": 1,
+              "XC1150321": 16,
+              "XC1149076": 1,
+              "XC1141588": 8,
+              "XC1138664": 1,
+              "XC1091716": 2,
+              "XC1090606": 2,
+              "XC1068668": 1,
+              "XC1043387": 2,
+              "XC1043345": 3,
+              "XC1031969": 1,
+              "XC1029397": 3,
+              "XC1029127": 4,
+              "XC1029124": 3,
+              "XC1029121": 1,
+              "XC1029079": 62,
+              "XC1026106": 4,
+              "XC1026096": 2,
+              "XC1022105": 2,
+              "XC1020499": 1,
+              "INAT104781": 2
+            }
+          },
+          "L09": {
+            "members": 1086,
+            "rows": 1086,
+            "sources": {
+              "XC157322": 49,
+              "XC157331": 74,
+              "XC157279": 77,
+              "INAT104851": 3,
+              "XC1156317": 73,
+              "XC1150321": 16,
+              "XC1149076": 1,
+              "XC1149071": 23,
+              "XC1141588": 30,
+              "XC1138664": 4,
+              "XC1096079": 87,
+              "XC1091716": 46,
+              "XC1090606": 43,
+              "XC1068668": 1,
+              "XC1043387": 4,
+              "XC1043342": 1,
+              "XC1033020": 4,
+              "XC1031969": 130,
+              "XC1031966": 107,
+              "XC1029398": 46,
+              "XC1029397": 91,
+              "XC1029127": 17,
+              "XC1029124": 9,
+              "XC1029121": 6,
+              "XC1029079": 2,
+              "XC1026106": 48,
+              "XC1026096": 22,
+              "XC1022105": 27,
+              "XC1020499": 30,
+              "INAT104781": 15
+            }
+          },
+          "L13": {
+            "members": 542,
+            "rows": 542,
+            "sources": {
+              "XC157322": 11,
+              "XC157331": 18,
+              "XC157279": 3,
+              "INAT104851": 10,
+              "XC1156317": 41,
+              "XC1150321": 21,
+              "XC1149076": 4,
+              "XC1149071": 19,
+              "XC1141588": 11,
+              "XC1138664": 8,
+              "XC1096079": 48,
+              "XC1091716": 20,
+              "XC1090606": 8,
+              "XC1068668": 2,
+              "XC1068667": 1,
+              "XC1043342": 1,
+              "XC1031969": 83,
+              "XC1031966": 81,
+              "XC1029398": 24,
+              "XC1029397": 32,
+              "XC1029127": 9,
+              "XC1029124": 40,
+              "XC1029121": 1,
+              "XC1029079": 7,
+              "XC1026106": 6,
+              "XC1026096": 11,
+              "XC1022105": 15,
+              "XC1020499": 4,
+              "INAT104781": 3
+            }
+          },
+          "L24": {
+            "members": 572,
+            "rows": 572,
+            "sources": {
+              "XC157322": 1,
+              "INAT104851": 2,
+              "XC1156317": 4,
+              "XC1150321": 150,
+              "XC1149076": 57,
+              "XC1149071": 26,
+              "XC1141588": 3,
+              "XC1138664": 232,
+              "XC1090606": 21,
+              "XC1068668": 6,
+              "XC1043387": 4,
+              "XC1043386": 4,
+              "XC1043345": 20,
+              "XC1043342": 3,
+              "XC1033020": 3,
+              "XC1029397": 1,
+              "XC1029127": 1,
+              "XC1029124": 9,
+              "XC1029079": 23,
+              "INAT104781": 2
+            }
+          },
+          "L25": {
+            "members": 869,
+            "rows": 869,
+            "sources": {
+              "XC157322": 18,
+              "XC157331": 70,
+              "XC157279": 35,
+              "XC1156317": 96,
+              "XC1150321": 1,
+              "XC1149076": 1,
+              "XC1149071": 33,
+              "XC1141588": 22,
+              "XC1138664": 2,
+              "XC1096079": 79,
+              "XC1091716": 40,
+              "XC1090606": 35,
+              "XC1068668": 3,
+              "XC1043387": 1,
+              "XC1043342": 2,
+              "XC1033020": 16,
+              "XC1032442": 1,
+              "XC1031969": 110,
+              "XC1031966": 71,
+              "XC1029398": 50,
+              "XC1029397": 77,
+              "XC1029127": 12,
+              "XC1029124": 30,
+              "XC1029121": 2,
+              "XC1029079": 1,
+              "XC1026106": 23,
+              "XC1026096": 3,
+              "XC1022105": 16,
+              "XC1020499": 18,
+              "INAT104781": 1
+            }
+          },
+          "L14": {
+            "members": 1263,
+            "rows": 1263,
+            "sources": {
+              "XC157322": 16,
+              "XC157331": 49,
+              "XC157279": 30,
+              "XC1156317": 84,
+              "XC1150321": 1,
+              "XC1149071": 17,
+              "XC1141588": 29,
+              "XC1138664": 2,
+              "XC1102130": 2,
+              "XC1096079": 107,
+              "XC1091716": 58,
+              "XC1090606": 113,
+              "XC1068668": 6,
+              "XC1043342": 1,
+              "XC1033020": 5,
+              "XC1032442": 9,
+              "XC1031969": 15,
+              "XC1031966": 32,
+              "XC1029398": 69,
+              "XC1029397": 122,
+              "XC1029127": 47,
+              "XC1029124": 46,
+              "XC1029121": 4,
+              "XC1029079": 5,
+              "XC1026106": 104,
+              "XC1026096": 54,
+              "XC1022105": 163,
+              "XC1020499": 70,
+              "INAT104781": 3
+            }
+          },
+          "L21": {
+            "members": 474,
+            "rows": 474,
+            "sources": {
+              "XC157322": 3,
+              "XC157331": 6,
+              "XC157279": 5,
+              "INAT104851": 6,
+              "XC1156317": 19,
+              "XC1150321": 14,
+              "XC1149076": 9,
+              "XC1149071": 19,
+              "XC1141588": 5,
+              "XC1138664": 6,
+              "XC1096079": 20,
+              "XC1091716": 9,
+              "XC1090606": 7,
+              "XC1068668": 3,
+              "XC1043345": 9,
+              "XC1043342": 6,
+              "XC1033020": 1,
+              "XC1032442": 3,
+              "XC1031969": 6,
+              "XC1031966": 17,
+              "XC1029398": 23,
+              "XC1029397": 13,
+              "XC1029127": 47,
+              "XC1029124": 126,
+              "XC1029121": 2,
+              "XC1029079": 16,
+              "XC1026106": 15,
+              "XC1026096": 15,
+              "XC1022105": 33,
+              "XC1020499": 11
+            }
+          },
+          "L19": {
+            "members": 442,
+            "rows": 442,
+            "sources": {
+              "INAT104851": 2,
+              "XC1156317": 4,
+              "XC1150321": 61,
+              "XC1149076": 29,
+              "XC1149071": 4,
+              "XC1141588": 1,
+              "XC1138664": 57,
+              "XC1091716": 4,
+              "XC1090606": 48,
+              "XC1068668": 7,
+              "XC1068667": 2,
+              "XC1043387": 1,
+              "XC1043386": 8,
+              "XC1043345": 194,
+              "XC1043342": 2,
+              "XC1032442": 2,
+              "XC1029398": 1,
+              "XC1029397": 7,
+              "XC1029127": 1,
+              "XC1029124": 2,
+              "XC1029079": 2,
+              "XC1026096": 2,
+              "INAT104781": 1
+            }
+          }
+        },
+        "complete": false,
+        "recordings": [
+          {
+            "id": "INAT104781",
+            "archive": "iNatSounds 2024 train",
+            "species": "Hirundo rustica",
+            "recordist": "William Hull",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02959_Animalia_Chordata_Aves_Passeriformes_Hirundinidae_Hirundo_rustica/764b238c-ca8a-470a-955b-82131126899f.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 27
+          },
+          {
+            "id": "INAT104851",
+            "archive": "iNatSounds 2024 train",
+            "species": "Hirundo rustica",
+            "recordist": "Graham Clarkson",
+            "licenceLabel": "Attribution-NonCommercial License",
+            "licence": "http://creativecommons.org/licenses/by-nc/4.0/",
+            "file": "train/02959_Animalia_Chordata_Aves_Passeriformes_Hirundinidae_Hirundo_rustica/b04f52f1-2b66-488e-a453-7c55a23b1b71.wav",
+            "source": "https://github.com/visipedia/inat_sounds/tree/main/2024",
+            "metadata": "https://ml-inat-competition-datasets.s3.amazonaws.com/sounds/2024/train.json.tar.gz",
+            "publisherFlag": 1,
+            "verifiedType": "archive attribution snapshot",
+            "observations": 27
+          },
+          {
+            "id": "XC1020499",
+            "source": "https://xeno-canto.org/1020499",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 134
+          },
+          {
+            "id": "XC1022105",
+            "source": "https://xeno-canto.org/1022105",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 256
+          },
+          {
+            "id": "XC1026096",
+            "source": "https://xeno-canto.org/1026096",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 109
+          },
+          {
+            "id": "XC1026106",
+            "source": "https://xeno-canto.org/1026106",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 200
+          },
+          {
+            "id": "XC1029079",
+            "source": "https://xeno-canto.org/1029079",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 118
+          },
+          {
+            "id": "XC1029121",
+            "source": "https://xeno-canto.org/1029121",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 16
+          },
+          {
+            "id": "XC1029124",
+            "source": "https://xeno-canto.org/1029124",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 265
+          },
+          {
+            "id": "XC1029127",
+            "source": "https://xeno-canto.org/1029127",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 138
+          },
+          {
+            "id": "XC1029397",
+            "source": "https://xeno-canto.org/1029397",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 346
+          },
+          {
+            "id": "XC1029398",
+            "source": "https://xeno-canto.org/1029398",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 213
+          },
+          {
+            "id": "XC1031966",
+            "source": "https://xeno-canto.org/1031966",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 308
+          },
+          {
+            "id": "XC1031969",
+            "source": "https://xeno-canto.org/1031969",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 345
+          },
+          {
+            "id": "XC1032442",
+            "source": "https://xeno-canto.org/1032442",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 15
+          },
+          {
+            "id": "XC1033020",
+            "source": "https://xeno-canto.org/1033020",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 29
+          },
+          {
+            "id": "XC1043342",
+            "source": "https://xeno-canto.org/1043342",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 16
+          },
+          {
+            "id": "XC1043345",
+            "source": "https://xeno-canto.org/1043345",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 226
+          },
+          {
+            "id": "XC1043386",
+            "source": "https://xeno-canto.org/1043386",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 12
+          },
+          {
+            "id": "XC1043387",
+            "source": "https://xeno-canto.org/1043387",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 12
+          },
+          {
+            "id": "XC1068667",
+            "source": "https://xeno-canto.org/1068667",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 3
+          },
+          {
+            "id": "XC1068668",
+            "source": "https://xeno-canto.org/1068668",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 29
+          },
+          {
+            "id": "XC1090606",
+            "source": "https://xeno-canto.org/1090606",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 277
+          },
+          {
+            "id": "XC1091716",
+            "source": "https://xeno-canto.org/1091716",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 179
+          },
+          {
+            "id": "XC1096079",
+            "source": "https://xeno-canto.org/1096079",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 341
+          },
+          {
+            "id": "XC1102130",
+            "source": "https://xeno-canto.org/1102130",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 2
+          },
+          {
+            "id": "XC1138664",
+            "source": "https://xeno-canto.org/1138664",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 312
+          },
+          {
+            "id": "XC1141588",
+            "source": "https://xeno-canto.org/1141588",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 109
+          },
+          {
+            "id": "XC1149071",
+            "source": "https://xeno-canto.org/1149071",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 141
+          },
+          {
+            "id": "XC1149076",
+            "source": "https://xeno-canto.org/1149076",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 102
+          },
+          {
+            "id": "XC1150321",
+            "source": "https://xeno-canto.org/1150321",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 280
+          },
+          {
+            "id": "XC1156317",
+            "source": "https://xeno-canto.org/1156317",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 322
+          },
+          {
+            "id": "XC157279",
+            "source": "https://xeno-canto.org/157279",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 151
+          },
+          {
+            "id": "XC157322",
+            "source": "https://xeno-canto.org/157322",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 104
+          },
+          {
+            "id": "XC157331",
+            "source": "https://xeno-canto.org/157331",
+            "verifiedType": "recordist and licence unresolved",
+            "observations": 221
+          }
+        ],
+        "localPlayback": false
+      }
+    },
+    "standaloneRedistribution": "Unresolved. Snapshot attribution gives a complete join for 8/12, without original observation URLs.",
+    "inatDatasetReadmeBlobSha": "c3bac4b9a44e7d0bd8697486f8d0c46fe7e0bbbe"
+  },
+  "birdscapeAndPhraseSources": [
+    {
+      "id": "bl-w1cdr0001425-bd16",
+      "scientific": "Erithacus rubecula",
+      "recordist": "Lawrence Shove",
+      "rightsHolder": "The British Library Board",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Robin_%28Erithacus_rubecula%29_%28W1CDR0001425_BD16%29.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/a/a5/European_Robin_%28Erithacus_rubecula%29_%28W1CDR0001425_BD16%29.ogg",
+      "file": "European_Robin_(Erithacus_rubecula)_(W1CDR0001425_BD16).ogg",
+      "sha256": "bf0384a6cbcf17ec18512c2d0d52029a2b0947d52ab944f01d4ee3022c5fb8fe",
+      "review": "British Library identifies song from Culver, Devon. Positive species label; manual isolation review pending. Up to 60 seconds used in the fit.",
+      "roles": [
+        "C captured phrase source",
+        "Birdscape fitted sound used in playback"
+      ]
+    },
+    {
+      "id": "commons-blackcap-arkhipov",
+      "scientific": "Sylvia atricapilla",
+      "recordist": "Vladimir Yu. Arkhipov",
+      "rightsHolder": "Vladimir Yu. Arkhipov",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sylvia_atricapilla.ogg",
+      "file": "Sylvia_atricapilla.ogg",
+      "sha256": "0ddb71e8509faf1e80be708853143c88ace75b7e0a40fc6ee6e6c7aa3f2db7c5",
+      "review": "Commons description identifies song from Pushchino, Moscow Oblast. Source catalog label screened; manual isolation review pending.",
+      "roles": [
+        "C captured phrase source",
+        "B held-out evaluation"
+      ]
+    },
+    {
+      "id": "bl-w1cdr0001539-bd11",
+      "scientific": "Sylvia atricapilla",
+      "recordist": "Aubrey John Williams",
+      "rightsHolder": "The British Library Board",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Blackcap_%28Sylvia_atricapilla%29_%28W1CDR0001539_BD11%29.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Blackcap_%28Sylvia_atricapilla%29_%28W1CDR0001539_BD11%29.ogg",
+      "file": "Blackcap_(Sylvia_atricapilla)_(W1CDR0001539_BD11).ogg",
+      "sha256": "5f95f749155c366c367b0243917c973c51645d49bf24769cefd344f8e1ed71a4",
+      "review": "British Library identifies male song at Camberley, Surrey. Manual isolation review pending.",
+      "roles": [
+        "Birdscape fitted sound used in playback",
+        "B controlled CPU fit"
+      ]
+    },
+    {
+      "id": "bl-w1cdr0001520-bd24",
+      "scientific": "Sitta europaea",
+      "recordist": "Aubrey John Williams",
+      "rightsHolder": "The British Library Board",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Nuthatch_%28Sitta_europaea%29_%28W1CDR0001520_BD24%29.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/4/45/Eurasian_Nuthatch_%28Sitta_europaea%29_%28W1CDR0001520_BD24%29.ogg",
+      "file": "Eurasian_Nuthatch_(Sitta_europaea)_(W1CDR0001520_BD24).ogg",
+      "sha256": "a1ec02d26aae90360a43720850af537ee9ebc94f9ba183bdbb77b4c59847165d",
+      "review": "British Library identifies song at Frensham Great Pond, Surrey. Manual isolation review pending.",
+      "roles": [
+        "C captured phrase source",
+        "Birdscape fitted sound used in playback"
+      ]
+    },
+    {
+      "id": "bl-w1cdr0001497-bd9",
+      "scientific": "Phylloscopus collybita",
+      "recordist": "Aubrey John Williams",
+      "rightsHolder": "The British Library Board",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiffchaff_%28Phylloscopus_collybita%29_%28W1CDR0001497_BD9%29.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/2/25/Chiffchaff_%28Phylloscopus_collybita%29_%28W1CDR0001497_BD9%29.ogg",
+      "file": "Chiffchaff_(Phylloscopus_collybita)_(W1CDR0001497_BD9).ogg",
+      "sha256": "e0ddbd3c131dd0bb61f85a36d8c3977326e2b55fd3b4bde866638fe6becf056e",
+      "review": "British Library identifies song from Frensham Great Pond, Surrey. Source catalog label screened; manual isolation review pending.",
+      "roles": [
+        "C captured phrase source",
+        "Birdscape fitted sound used in playback",
+        "B controlled CPU fit"
+      ]
+    },
+    {
+      "id": "commons-spotted-dove-ianbu",
+      "scientific": "Spilopelia chinensis",
+      "recordist": "Ianbu",
+      "rightsHolder": "Ianbu",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%96%91%E9%B4%BF%E5%92%A7%E5%8F%AB%E7%9A%84%E8%81%B2.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/1/11/%E6%96%91%E9%B4%BF%E5%92%A7%E5%8F%AB%E7%9A%84%E8%81%B2.ogg",
+      "file": "斑鴿咧叫的聲.ogg",
+      "sha256": "9d1c7e7760de0513d8d45aa07d31d517b0fcbabefb24601d3721541d2e82d0c3",
+      "review": "The recordist identifies a perched Spilopelia chinensis chinensis at the window in Muzha, Taipei. Perch coo, distinct from the earlier Australian display take.",
+      "roles": [
+        "C captured phrase source",
+        "A/B independent cross-context comparison"
+      ]
+    },
+    {
+      "id": "xc497557",
+      "scientific": "Spilopelia chinensis",
+      "recordist": "Peter Russell",
+      "rightsHolder": "Peter Russell",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Spilopelia_chinensis_-_Spotted_Dove_XC497557.mp3",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Spilopelia_chinensis_-_Spotted_Dove_XC497557.mp3",
+      "file": "Spilopelia_chinensis_-_Spotted_Dove_XC497557.mp3",
+      "sha256": "89c64f47cf9242a0999d58892cad447c35e66074a0609b5373d61597bfe3c7e4",
+      "review": "Male displaying to a female, recorded in Western Australia. Recording does not establish regional dialect for mainland Asia.",
+      "roles": [
+        "Birdscape fitted sound used in playback"
+      ]
+    },
+    {
+      "id": "xc125415",
+      "scientific": "Phylloscopus collybita",
+      "recordist": "Dan Stowell",
+      "rightsHolder": "Dan Stowell",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Phylloscopus_collybita_-_Common_Chiffchaff_XC125415.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Phylloscopus_collybita_-_Common_Chiffchaff_XC125415.ogg",
+      "file": "Phylloscopus_collybita_-_Common_Chiffchaff_XC125415.ogg",
+      "sha256": "dd97c50f6a0db0f142957d22fd1fad916a7a4413b976790bda1084815df0e29e",
+      "review": "Recording identified as song at a forest edge; described as moderately distant, no playback. Manual isolation review pending.",
+      "roles": [
+        "B held-out evaluation"
+      ]
+    }
+  ],
+  "phraseOperations": [
+    {
+      "species": "Erithacus rubecula",
+      "recording": "bl-w1cdr0001425-bd16",
+      "transforms": [
+        "timestamp crop",
+        "48 kHz mono PCM",
+        "10 ms playback edge ramp"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:European_Robin_%28Erithacus_rubecula%29_%28W1CDR0001425_BD16%29.ogg",
+      "recordist": "Lawrence Shove",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "bf0384a6cbcf17ec18512c2d0d52029a2b0947d52ab944f01d4ee3022c5fb8fe",
+      "spans": [
+        [
+          1.38,
+          4.34
+        ],
+        [
+          9.36,
+          11.6
+        ],
+        [
+          20.17,
+          23.13
+        ],
+        [
+          26.42,
+          28.15
+        ]
+      ]
+    },
+    {
+      "species": "Sylvia atricapilla",
+      "recording": "commons-blackcap-arkhipov",
+      "transforms": [
+        "timestamp crop",
+        "48 kHz mono PCM",
+        "10 ms playback edge ramp"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla.ogg",
+      "recordist": "Vladimir Yu. Arkhipov",
+      "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "0ddb71e8509faf1e80be708853143c88ace75b7e0a40fc6ee6e6c7aa3f2db7c5",
+      "spans": [
+        [
+          0.96,
+          3
+        ],
+        [
+          8.17,
+          10.36
+        ],
+        [
+          14.6,
+          16.17
+        ]
+      ]
+    },
+    {
+      "species": "Sitta europaea",
+      "recording": "bl-w1cdr0001520-bd24",
+      "transforms": [
+        "timestamp crop",
+        "48 kHz mono PCM",
+        "10 ms playback edge ramp"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Nuthatch_%28Sitta_europaea%29_%28W1CDR0001520_BD24%29.ogg",
+      "recordist": "Aubrey John Williams",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "a1ec02d26aae90360a43720850af537ee9ebc94f9ba183bdbb77b4c59847165d",
+      "spans": [
+        [
+          8.23,
+          10.44
+        ],
+        [
+          14.61,
+          16.99
+        ],
+        [
+          20.58,
+          23.23
+        ],
+        [
+          36.12,
+          38.56
+        ]
+      ]
+    },
+    {
+      "species": "Phylloscopus collybita",
+      "recording": "bl-w1cdr0001497-bd9",
+      "transforms": [
+        "timestamp crop",
+        "48 kHz mono PCM",
+        "10 ms playback edge ramp"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Chiffchaff_%28Phylloscopus_collybita%29_%28W1CDR0001497_BD9%29.ogg",
+      "recordist": "Aubrey John Williams",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "e0ddbd3c131dd0bb61f85a36d8c3977326e2b55fd3b4bde866638fe6becf056e",
+      "spans": [
+        [
+          5.28,
+          7.7
+        ],
+        [
+          17.18,
+          22.57
+        ],
+        [
+          29.17,
+          32.36
+        ],
+        [
+          37.15,
+          40.65
+        ]
+      ]
+    },
+    {
+      "species": "Spilopelia chinensis",
+      "recording": "commons-spotted-dove-ianbu",
+      "transforms": [
+        "timestamp crop",
+        "48 kHz mono PCM",
+        "10 ms playback edge ramp"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%96%91%E9%B4%BF%E5%92%A7%E5%8F%AB%E7%9A%84%E8%81%B2.ogg",
+      "recordist": "Ianbu",
+      "licence": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "9d1c7e7760de0513d8d45aa07d31d517b0fcbabefb24601d3721541d2e82d0c3",
+      "spans": [
+        [
+          0.14,
+          1.12
+        ],
+        [
+          3.71,
+          4.7
+        ],
+        [
+          7.14,
+          8.13
+        ]
+      ]
+    }
+  ],
+  "plateManifest": "plates.json",
+  "runtime": {
+    "naturalSource": "../../src/lib/natural.ts",
+    "pinnedWorkletSource": "../../vendor/lyrebird/app/src/lib/audio/worklets/syrinx-processor.js",
+    "originalSynthesisWorkletLicense": "CC-BY-NC-SA-4.0"
+  }
+}

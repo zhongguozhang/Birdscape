@@ -1,0 +1,50 @@
+{
+  "recordings": [
+    {
+      "id": "xc135728",
+      "file": "Upupa_epops_·_XC135728.ogg",
+      "scientific": "Upupa epops",
+      "english": "Eurasian Hoopoe",
+      "chinese": "戴胜",
+      "recordist": "Fernand DEROUSSEN",
+      "rightsHolder": "Fernand DEROUSSEN",
+      "license": "CC-BY-SA-3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Upupa_epops_%C2%B7_XC135728.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/8/85/Upupa_epops_%C2%B7_XC135728.ogg",
+      "sha256": "28ede83c61b04464b9554854df14eecf3a334a5b40f72ee3719821f40a25b78a",
+      "type": "song",
+      "maxSeconds": 40,
+      "review": "Independently published Xeno-canto recording, archived on Commons. Matched donor by scientific name.",
+      "role": "fit",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "commons-hoopoe-arkhipov",
+      "file": "Upupa_epops.ogg",
+      "scientific": "Upupa epops",
+      "english": "Eurasian Hoopoe",
+      "chinese": "戴胜",
+      "recordist": "Vladimir Yu. Arkhipov",
+      "rightsHolder": "Vladimir Yu. Arkhipov",
+      "license": "CC-BY-SA-3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Upupa_epops.ogg",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Upupa_epops.ogg",
+      "sha256": "a864fbde674125c77139374ba5dfc14f44ef5c498927833862b03785b5a2db14",
+      "type": "call",
+      "maxSeconds": 8,
+      "review": "Labeled as a Hoopoe call from the Volga delta. One public take.",
+      "role": "independent comparison only",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "quality": {
+    "upupa_epops": {
+      "approved": true,
+      "evidence": {
+        "path": "quality.json",
+        "sha256": "900b0525bc64736174d590c2bc2375a6649f39cef3715edbf86d0eda27f74363"
+      }
+    }
+  },
+  "changes": "Lyrebird CPU fit using XC135728 segments, screened to four syllables, grouped into two observed motifs, and volume-calibrated separately. The independent recording is used only as a quality comparison. The synth parameters in inventory.json are licensed CC BY-SA 3.0."
+}

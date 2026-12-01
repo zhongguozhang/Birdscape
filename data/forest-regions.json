@@ -1,0 +1,43 @@
+{
+  "europe": {
+    "day": [
+      "turdus_merula",
+      "troglodytes_troglodytes",
+      "luscinia_megarhynchos",
+      "cuculus_canorus"
+    ],
+    "afternoon": [
+      "turdus_merula",
+      "troglodytes_troglodytes",
+      "cuculus_canorus"
+    ],
+    "valley": [
+      "troglodytes_troglodytes",
+      "turdus_merula",
+      "cuculus_canorus"
+    ],
+    "night": [
+      "strix_aluco",
+      "luscinia_megarhynchos"
+    ]
+  },
+  "japan": {
+    "day": [
+      "parus_minor",
+      "horornis_diphone",
+      "zosterops_japonicus",
+      "cuculus_canorus"
+    ],
+    "afternoon": [
+      "parus_minor",
+      "horornis_diphone",
+      "zosterops_japonicus"
+    ],
+    "valley": [
+      "horornis_diphone",
+      "parus_minor",
+      "cuculus_canorus"
+    ],
+    "night": []
+  }
+}
