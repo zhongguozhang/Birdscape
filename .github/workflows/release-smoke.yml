@@ -26,10 +26,10 @@ jobs:
           package-manager-cache: false
       - run: npm install --global pnpm@11.25.0
       - run: pnpm install --frozen-lockfile --ignore-scripts
-      - run: python3 scripts/package-release.py --target ${{ matrix.target }}
       - name: Test Intel Mac DMG
         if: runner.os == 'macOS'
         run: |
+          python3 scripts/package-release.py --target ${{ matrix.target }}
           mount_path=$(mktemp -d "$RUNNER_TEMP/birdscape.XXXXXX")
           hdiutil attach -nobrowse -readonly -mountpoint "$mount_path" artifacts/release-1.0/dist/Birdscape-1.0.0-macos-x64.dmg
           trap 'hdiutil detach "$mount_path"' EXIT
@@ -37,6 +37,7 @@ jobs:
       - name: Test Windows x64 ZIP
         if: runner.os == 'Windows'
         run: |
+          python scripts/package-release.py --target ${{ matrix.target }}
           $distribution = Join-Path $env:RUNNER_TEMP BirdscapeRelease
           Expand-Archive -Path artifacts/release-1.0/dist/Birdscape-1.0.0-windows-x64.zip -DestinationPath $distribution
           node scripts/verify-release.mjs (Join-Path $distribution Birdscape/Birdscape.exe)
