@@ -7,14 +7,14 @@
 鸟境是 macOS 和 Windows 上的离线鸟类博物馆屏保。它将历史鸟类图谱、中英双语展签与实时合成鸟鸣放在同一场展览里。近景主角的鸣声随图谱一起切换，中景与远景的鸟鸣构成空间声景。
 
 - **可下载的 Birdscape 1.0.0** 支持 Apple Silicon Mac、Intel Mac 和 Windows x64，包含 13 个可合成鸟鸣条目和 11 幅匹配图谱。
-- **最新主分支**新增一幅与原有十姐妹合成鸟鸣匹配的公版图版，并加入本机混合试听功能，可比较纯合成、纯录音鸣句和混合森林。首批五种新录音物种已可在准备好素材的本机工作区试听，馆藏准入待听感确认。 [开发记录](HYBRID_BIRDSCAPE.md)
+- **最新主分支**包含独立 Apple Silicon 本机构建、设置迁移、可选登录启动、同鸟多屏展示及休眠停声。V0.4.2 本机个人馆藏含 40 种完整展品，可切换纯合成、真实鸣句和混合森林。个人资料和录音由本机工作区提供。 [本机说明](docs/V042_PERSONAL_MAC.md)
 
 ## English
 
 Birdscape is an offline bird museum screensaver for macOS and Windows. It pairs historical bird illustrations and bilingual exhibit labels with live birdsong synthesis. The featured bird's voice follows the plate on screen, with other birds calling from the middle and far distance.
 
 - **Birdscape 1.0.0 downloads** cover Apple Silicon Macs, Intel Macs, and Windows x64. They include 13 synthesized birdsong entries and 11 matching plates.
-- **The latest source on `main`** adds a public-domain plate for the existing Bengalese finch voice and a local preview for comparing synthesized birdsong, field-recorded phrases, and a mixed forest. Five additional species are available for audition in a workspace with the local media. They are awaiting listening review. [Hybrid preview notes](HYBRID_BIRDSCAPE.md)
+- **The latest source on `main`** adds a standalone Apple Silicon build, settings migration, optional launch at login, synchronized multi-display exhibits, and audio shutdown when the display sleeps. The V0.4.2 personal collection has 40 complete exhibits and supports synthesized birdsong, field-recorded phrases, and a mixed forest. Personal collection media lives in a prepared local workspace. [Local Mac guide](docs/V042_PERSONAL_MAC.md)
 
 ## 下载与使用 / Downloads
 
@@ -69,6 +69,18 @@ pnpm dev
 本机版的主角和背景鸟鸣使用同一套空间调度。Electron 混合森林通过 30 分钟连续测试及 30 次换展。个人馆藏和真实鸣句素材保存在独立本机工作区。 [混合试听、物种及来源](HYBRID_BIRDSCAPE.md) · [验收和性能记录](TEST_REPORT.md)
 
 The mixed forest uses one spatial scheduler for both audio sources. The Electron preview completed a 30-minute run with 30 exhibit changes. Personal collection packs and field recordings are stored in the local workspace. [Local collection audit](BATCH_COLLECTION.md)
+
+## V0.4.1 馆藏试听 / Collection audition
+
+本机版新增 24 种有对应历史图版的录音候选，经听评后达到 40 个完整本机馆藏。混合森林标为推荐。集中试听、逐种评价和录音归属见 [本机馆藏](COLLECTION_40_V041.md)。
+
+The local build reaches 40 complete exhibits after auditioning a batch of 24 additional recorded species with matching historical plates. Mixed forest is marked as the recommended mode. The [collection notes](COLLECTION_40_V041.md) list the listening workflow and recording credits.
+
+## V0.4.2 稳定性 / Stability
+
+Apple Silicon 本机版完成 5 次冷启动、20 次自动化全屏进出和 2 小时混合森林测试，保留 44/44 原始音节回归。运行期间进程合计 RSS 持续增长，应用管理的解码缓存保持有界。真实锁屏、系统休眠、物理断网、实际登录启动和外接双屏仍待现场验收。 [验收报告](TEST_REPORT.md)
+
+The local Apple Silicon build passed five cold starts, 20 automated screensaver exit cycles, a two-hour mixed-forest run, and all 44 original syllable checks. Combined process RSS continued to rise during playback, while the app-managed decode cache stayed within its limit. Physical lock, sleep, network disconnection, login launch, and multi-monitor behavior still need hands-on verification. [Test report](TEST_REPORT.md)
 
 ## 鸟鸣试制与独立数据包
 

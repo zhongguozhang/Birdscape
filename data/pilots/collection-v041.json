@@ -1,0 +1,3162 @@
+{
+  "version": "0.4.1",
+  "species": [
+    {
+      "id": "passer_montanus",
+      "scientific": "Passer montanus",
+      "order": "Passeriformes",
+      "family": "Passeridae",
+      "english": "Eurasian Tree Sparrow",
+      "chinese": "麻雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Passer montanus",
+        "order": "Passeriformes",
+        "family": "Passeridae",
+        "range": {
+          "zh": "广布欧洲与亚洲。",
+          "en": "Widespread across Europe and Asia."
+        },
+        "habitat": {
+          "zh": "农田、村落和林缘。",
+          "en": "Farmland, villages and woodland edges."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/tree-sparrow",
+          "https://historical-bird-plates.wells.ee/gould-britain/iii-33/"
+        ],
+        "plate": {
+          "folio": "“Tree-Sparrow” (Eurasian Tree Sparrow) · Gould, The Birds of Great Britain, volume III, plate 33",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/iii-33/",
+          "original": "https://www.biodiversitylibrary.org/page/53040683",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/passer_montanus.webp",
+        "sha256": "5e194f70f3ac826ee5888a92d14dfa196512e51e210f2bdd19b525d123759420"
+      },
+      "recordings": [
+        {
+          "id": "xc1104910",
+          "scientific": "Passer montanus",
+          "english": "Eurasian Tree Sparrow",
+          "recordist": "Romuald Mikusek",
+          "rightsHolder": "Romuald Mikusek",
+          "source": "https://xeno-canto.org/1104910",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call",
+          "path": "artifacts/v041/sources/xc/xc1104910.mp3",
+          "sha256": "c4cb3c36b729c793a2715110fa43bb59e61721d27a67c9b2def78afe717f1e3e",
+          "spans": [
+            [
+              2.29,
+              2.585
+            ],
+            [
+              6.97,
+              7.345
+            ],
+            [
+              12.37,
+              12.645
+            ],
+            [
+              14.73,
+              15.065
+            ],
+            [
+              33.15,
+              33.445
+            ]
+          ]
+        },
+        {
+          "id": "xc1062520",
+          "scientific": "Passer montanus",
+          "english": "Eurasian Tree Sparrow",
+          "recordist": "János Schadl",
+          "rightsHolder": "János Schadl",
+          "source": "https://xeno-canto.org/1062520",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call",
+          "path": "artifacts/v041/sources/xc/xc1062520.mp3",
+          "sha256": "2d262539350b5c1930f66a12ec2261623d5e11e7853939b5e8fabb67aa428ad1",
+          "spans": [
+            [
+              1.19,
+              2.445
+            ],
+            [
+              3.01,
+              3.405
+            ],
+            [
+              7.71,
+              8.285
+            ],
+            [
+              10.25,
+              10.545
+            ],
+            [
+              11.63,
+              11.905
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alauda_arvensis",
+      "scientific": "Alauda arvensis",
+      "order": "Passeriformes",
+      "family": "Alaudidae",
+      "english": "Eurasian Skylark",
+      "chinese": "云雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Alauda arvensis",
+        "order": "Passeriformes",
+        "family": "Alaudidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "开阔的草地、农田及荒原。",
+          "en": "Open grassland, farmland and moorland."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/skylark",
+          "https://historical-bird-plates.wells.ee/gould-britain/iii-15/"
+        ],
+        "plate": {
+          "folio": "“Sky-Lark” (Eurasian Skylark) · Gould, The Birds of Great Britain, volume III, plate 15",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/iii-15/",
+          "original": "https://www.biodiversitylibrary.org/page/53040611",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/alauda_arvensis.webp",
+        "sha256": "85c41c1a0399c1b767537123ee8ef8f309997eab66ca6eddfa89eea68c7b13ae"
+      },
+      "recordings": [
+        {
+          "id": "xc1151819",
+          "scientific": "Alauda arvensis",
+          "english": "Eurasian Skylark",
+          "recordist": "Romuald Mikusek",
+          "rightsHolder": "Romuald Mikusek",
+          "source": "https://xeno-canto.org/1151819",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1151819.mp3",
+          "sha256": "d00fedd263d703fd8e82f067a94409fddc8fdf97156410397c9146b4ea475522",
+          "spans": [
+            [
+              0.85,
+              1.305
+            ],
+            [
+              2.41,
+              4.365
+            ],
+            [
+              26.63,
+              32.325
+            ],
+            [
+              34.47,
+              34.765
+            ],
+            [
+              35.45,
+              36.205
+            ]
+          ]
+        },
+        {
+          "id": "xc1149898",
+          "scientific": "Alauda arvensis",
+          "english": "Eurasian Skylark",
+          "recordist": "Adrien Peillon",
+          "rightsHolder": "Adrien Peillon",
+          "source": "https://xeno-canto.org/1149898",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1149898.mp3",
+          "sha256": "2824aeee50f3c4da393f8bdf93e2eea29fe45e99bd66d9ba448cfd8cd8fe448b",
+          "spans": [
+            [
+              3.83,
+              6.625
+            ],
+            [
+              6.79,
+              11.985
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cyanistes_caeruleus",
+      "scientific": "Cyanistes caeruleus",
+      "order": "Passeriformes",
+      "family": "Paridae",
+      "english": "Eurasian Blue Tit",
+      "chinese": "青山雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Cyanistes caeruleus",
+        "order": "Passeriformes",
+        "family": "Paridae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "落叶林、庭园与公园。",
+          "en": "Deciduous woodland, gardens and parks."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/blue-tit",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-24/"
+        ],
+        "plate": {
+          "folio": "“Blue Tit” (Eurasian Blue Tit) · Gould, The Birds of Great Britain, volume II, plate 24",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-24/",
+          "original": "https://www.biodiversitylibrary.org/page/53020426",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/cyanistes_caeruleus.webp",
+        "sha256": "d09f463a7176653039a8ce5f48592e223c42e45e75cfdbf691889f1a19614b50"
+      },
+      "recordings": [
+        {
+          "id": "xc1152241",
+          "scientific": "Cyanistes caeruleus",
+          "english": "Eurasian Blue Tit",
+          "recordist": "Sunny Tseng",
+          "rightsHolder": "Sunny Tseng",
+          "source": "https://xeno-canto.org/1152241",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1152241.mp3",
+          "sha256": "bcd3a7d06e4469042caf8459652b34abdaf7dadf57e5827407dcc58831276d5a",
+          "spans": [
+            [
+              0.35,
+              1.565
+            ],
+            [
+              1.71,
+              2.405
+            ],
+            [
+              16.13,
+              17.865
+            ],
+            [
+              22.85,
+              24.665
+            ],
+            [
+              35.73,
+              36.565
+            ]
+          ]
+        },
+        {
+          "id": "xc1152240",
+          "scientific": "Cyanistes caeruleus",
+          "english": "Eurasian Blue Tit",
+          "recordist": "Sunny Tseng",
+          "rightsHolder": "Sunny Tseng",
+          "source": "https://xeno-canto.org/1152240",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1152240.mp3",
+          "sha256": "04252ce6642fc33fd8068a9a14481485395ddaaba103eeb6435a92084652e3d7",
+          "spans": [
+            [
+              0.49,
+              1.545
+            ],
+            [
+              3.11,
+              3.985
+            ],
+            [
+              10.59,
+              11.645
+            ],
+            [
+              18.41,
+              19.985
+            ],
+            [
+              27.01,
+              28.765
+            ]
+          ]
+        },
+        {
+          "id": "xc1089531",
+          "scientific": "Cyanistes caeruleus",
+          "english": "Eurasian Blue Tit",
+          "recordist": "Susanne Kuijpers",
+          "rightsHolder": "Susanne Kuijpers",
+          "source": "https://xeno-canto.org/1089531",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, dawn song, song",
+          "path": "artifacts/v041/sources/xc/xc1089531.mp3",
+          "sha256": "9e1eb8a7aa043abb2cf269fa5cd511e2a4eaa927413ee54889cf8d1abb0e3e11",
+          "spans": [
+            [
+              3.39,
+              4.985
+            ],
+            [
+              21.99,
+              22.625
+            ],
+            [
+              28.29,
+              29.885
+            ],
+            [
+              41.87,
+              43.305
+            ],
+            [
+              54.67,
+              58.025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dendrocopos_major",
+      "scientific": "Dendrocopos major",
+      "order": "Piciformes",
+      "family": "Picidae",
+      "english": "Great Spotted Woodpecker",
+      "chinese": "大斑啄木鸟",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Dendrocopos major",
+        "order": "Piciformes",
+        "family": "Picidae",
+        "range": {
+          "zh": "分布于欧洲及亚洲多地。",
+          "en": "Occurs across Europe and parts of Asia."
+        },
+        "habitat": {
+          "zh": "有成熟树木的林地及城市公园。",
+          "en": "Woodlands and parks with mature trees."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/great-spotted-woodpecker",
+          "https://historical-bird-plates.wells.ee/gould-britain/iii-70/"
+        ],
+        "plate": {
+          "folio": "Great Spotted Woodpecker · Gould, The Birds of Great Britain, volume III, plate 70",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/iii-70/",
+          "original": "https://www.biodiversitylibrary.org/page/53040823",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/dendrocopos_major.webp",
+        "sha256": "c1acffbc6d6a22da57198cc0dc9879849087ec90f6319bac17cfce18d2ce20c7"
+      },
+      "recordings": [
+        {
+          "id": "xc1195232",
+          "scientific": "Dendrocopos major",
+          "english": "Great Spotted Woodpecker",
+          "recordist": "Paul Kelly",
+          "rightsHolder": "Paul Kelly",
+          "source": "https://xeno-canto.org/1195232",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, song",
+          "path": "artifacts/v041/sources/xc/xc1195232.mp3",
+          "sha256": "b1119806b04ed6b2a7c3bae7c833935b1c6850089605ecc51ad35858ace80fa8",
+          "spans": [
+            [
+              12.69,
+              13.205
+            ],
+            [
+              13.75,
+              14.385
+            ],
+            [
+              38.61,
+              39.085
+            ]
+          ]
+        },
+        {
+          "id": "xc1187500",
+          "scientific": "Dendrocopos major",
+          "english": "Great Spotted Woodpecker",
+          "recordist": "Lars Edenius",
+          "rightsHolder": "Lars Edenius",
+          "source": "https://xeno-canto.org/1187500",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "excitement call",
+          "path": "artifacts/v041/sources/xc/xc1187500.mp3",
+          "sha256": "d5e30f296a36b9184f58cedd97ac1b7536eb2db9369a65403ea732727aa0b2e1",
+          "spans": [
+            [
+              0.79,
+              6.645
+            ],
+            [
+              26.67,
+              28.525
+            ],
+            [
+              38.61,
+              41.645
+            ],
+            [
+              50.41,
+              52.825
+            ],
+            [
+              54.55,
+              56.025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turdus_philomelos",
+      "scientific": "Turdus philomelos",
+      "order": "Passeriformes",
+      "family": "Turdidae",
+      "english": "Song Thrush",
+      "chinese": "欧歌鸫",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Turdus philomelos",
+        "order": "Passeriformes",
+        "family": "Turdidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "林地、树篱与庭园。",
+          "en": "Woodland, hedges and gardens."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/song-thrush",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-32/"
+        ],
+        "plate": {
+          "folio": "“Thrush” (Song Thrush) · Gould, The Birds of Great Britain, volume II, plate 32",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-32/",
+          "original": "https://www.biodiversitylibrary.org/page/53020456",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/turdus_philomelos.webp",
+        "sha256": "73da69af4d7bfc3fe5efc7ff21538da5e9585af26414d7702fb8b70b7a3b1d5a"
+      },
+      "recordings": [
+        {
+          "id": "xc1088441",
+          "scientific": "Turdus philomelos",
+          "english": "Song Thrush",
+          "recordist": "Lionel Triboulin",
+          "rightsHolder": "Lionel Triboulin",
+          "source": "https://xeno-canto.org/1088441",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1088441.mp3",
+          "sha256": "4388c3fb18f9a880b3dc6322d81af5d1392234df8c15adf70385dd459789b001",
+          "spans": [
+            [
+              0.29,
+              1.645
+            ],
+            [
+              18.21,
+              19.005
+            ],
+            [
+              21.15,
+              23.105
+            ],
+            [
+              25.83,
+              28.245
+            ],
+            [
+              39.07,
+              39.605
+            ]
+          ]
+        },
+        {
+          "id": "xc1088439",
+          "scientific": "Turdus philomelos",
+          "english": "Song Thrush",
+          "recordist": "Lionel Triboulin",
+          "rightsHolder": "Lionel Triboulin",
+          "source": "https://xeno-canto.org/1088439",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1088439.mp3",
+          "sha256": "f6c1f97550544f1baf28d722f50af2e79b6ec8277472b512ad5fe56c57acbc39",
+          "spans": [
+            [
+              4.53,
+              5.365
+            ],
+            [
+              17.45,
+              17.905
+            ],
+            [
+              19.75,
+              20.345
+            ],
+            [
+              29.39,
+              32.905
+            ],
+            [
+              35.35,
+              36.185
+            ]
+          ]
+        },
+        {
+          "id": "xc1153079",
+          "scientific": "Turdus philomelos",
+          "english": "Song Thrush",
+          "recordist": "Arjun Dutta",
+          "rightsHolder": "Arjun Dutta",
+          "source": "https://xeno-canto.org/1153079",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1153079.mp3",
+          "sha256": "4c1ebe3baeae95f75c4e1efb88207fc9359a6251e66fc979d97febf65ba5215e",
+          "spans": [
+            [
+              5.21,
+              6.065
+            ],
+            [
+              6.27,
+              7.145
+            ],
+            [
+              9.75,
+              10.305
+            ],
+            [
+              13.49,
+              14.665
+            ],
+            [
+              19.21,
+              22.705
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phoenicurus_phoenicurus",
+      "scientific": "Phoenicurus phoenicurus",
+      "order": "Passeriformes",
+      "family": "Muscicapidae",
+      "english": "Common Redstart",
+      "chinese": "欧亚红尾鸲",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Phoenicurus phoenicurus",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "疏林、林缘及成熟树木稀疏的林地。",
+          "en": "Open woodland, forest edges and scattered mature trees."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/redstart",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-51/"
+        ],
+        "plate": {
+          "folio": "“Redstart” (Common Redstart) · Gould, The Birds of Great Britain, volume II, plate 51",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-51/",
+          "original": "https://www.biodiversitylibrary.org/page/53020532",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/phoenicurus_phoenicurus.webp",
+        "sha256": "f411ae661ee9c12b306934001a2960c4f93d5972481364f8a0568281eaed040f"
+      },
+      "recordings": [
+        {
+          "id": "xc1157781",
+          "scientific": "Phoenicurus phoenicurus",
+          "english": "Common Redstart",
+          "recordist": "João Ferreira Tomás",
+          "rightsHolder": "João Ferreira Tomás",
+          "source": "https://xeno-canto.org/1157781",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, song, agressive call, short song",
+          "path": "artifacts/v041/sources/xc/xc1157781.mp3",
+          "sha256": "de31ba789464391f513f9d9e1c2b1d5fa17ef41b1e6d608bbc5b5e494e45abf3",
+          "spans": [
+            [
+              1.57,
+              1.825
+            ],
+            [
+              6.01,
+              6.785
+            ]
+          ]
+        },
+        {
+          "id": "xc1139226",
+          "scientific": "Phoenicurus phoenicurus",
+          "english": "Common Redstart",
+          "recordist": "Franek Owczarek",
+          "rightsHolder": "Franek Owczarek",
+          "source": "https://xeno-canto.org/1139226",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1139226.mp3",
+          "sha256": "4477a44fc7100957a6764086a74e04fd227a6019dab68eda1e6ef46f6b356295",
+          "spans": [
+            [
+              2.41,
+              4.085
+            ],
+            [
+              11.77,
+              13.785
+            ],
+            [
+              22.19,
+              23.805
+            ],
+            [
+              33.21,
+              34.545
+            ]
+          ]
+        },
+        {
+          "id": "xc1048966",
+          "scientific": "Phoenicurus phoenicurus",
+          "english": "Common Redstart",
+          "recordist": "Jack Berteau",
+          "rightsHolder": "Jack Berteau",
+          "source": "https://xeno-canto.org/1048966",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1048966.mp3",
+          "sha256": "fd49f28538aab278614aafb2944bc057d535e6ab6dc7b9491f14f12d12fc1547",
+          "spans": [
+            [
+              24.41,
+              26.285
+            ],
+            [
+              29.11,
+              30.625
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phylloscopus_trochilus",
+      "scientific": "Phylloscopus trochilus",
+      "order": "Passeriformes",
+      "family": "Phylloscopidae",
+      "english": "Willow Warbler",
+      "chinese": "欧柳莺",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Phylloscopus trochilus",
+        "order": "Passeriformes",
+        "family": "Phylloscopidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "幼龄林、林缘和灌丛。",
+          "en": "Young woodland, woodland edges and scrub."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/willow-warbler",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-65/"
+        ],
+        "plate": {
+          "folio": "“Willow-Wren” (Willow Warbler) · Gould, The Birds of Great Britain, volume II, plate 65",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-65/",
+          "original": "https://www.biodiversitylibrary.org/page/53020588",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/phylloscopus_trochilus.webp",
+        "sha256": "3002c2e7e8495205d9e8596bcb707dd5098b6dc1d1edce648adcd47ab7ac2723"
+      },
+      "recordings": [
+        {
+          "id": "xc989893",
+          "scientific": "Phylloscopus trochilus",
+          "english": "Willow Warbler",
+          "recordist": "Noé Ferrari",
+          "rightsHolder": "Noé Ferrari",
+          "source": "https://xeno-canto.org/989893",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc989893.mp3",
+          "sha256": "79ee7d18cfe4d7642cfeacc46a5b96d05dc62194cb061db8101cbc50281a5829",
+          "spans": [
+            [
+              7.33,
+              10.405
+            ],
+            [
+              19.79,
+              22.705
+            ],
+            [
+              30.53,
+              33.265
+            ],
+            [
+              41.87,
+              45.065
+            ]
+          ]
+        },
+        {
+          "id": "xc1168598",
+          "scientific": "Phylloscopus trochilus",
+          "english": "Willow Warbler",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1168598",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1168598.mp3",
+          "sha256": "02f36eb222d901ba83bfee6801aa6f71a68989902b5970e4049b6e4bac999a9d",
+          "spans": [
+            [
+              2.53,
+              5.765
+            ],
+            [
+              12.05,
+              14.965
+            ],
+            [
+              20.53,
+              23.405
+            ],
+            [
+              29.11,
+              32.125
+            ],
+            [
+              34.33,
+              37.845
+            ]
+          ]
+        },
+        {
+          "id": "xc1168595",
+          "scientific": "Phylloscopus trochilus",
+          "english": "Willow Warbler",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1168595",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1168595.mp3",
+          "sha256": "f166c3cbf02e108a9055e306b57b50d58486a9aca728b4e25b7f8ad9a8979b66",
+          "spans": [
+            [
+              1.95,
+              4.825
+            ],
+            [
+              9.95,
+              12.625
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carduelis_carduelis",
+      "scientific": "Carduelis carduelis",
+      "order": "Passeriformes",
+      "family": "Fringillidae",
+      "english": "European Goldfinch",
+      "chinese": "红额金翅雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Carduelis carduelis",
+        "order": "Passeriformes",
+        "family": "Fringillidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "林缘、有种子的开阔地和庭园。",
+          "en": "Woodland edges, seed-rich open land and gardens."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/goldfinch",
+          "https://historical-bird-plates.wells.ee/gould-britain/iii-36/"
+        ],
+        "plate": {
+          "folio": "“Goldfinch” (European Goldfinch) · Gould, The Birds of Great Britain, volume III, plate 36",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/iii-36/",
+          "original": "https://www.biodiversitylibrary.org/page/53040695",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/carduelis_carduelis.webp",
+        "sha256": "69318320d8345468b5cea17ac9f05f93d0e2e354c579a6d78a916aa1f76881b5"
+      },
+      "recordings": [
+        {
+          "id": "xc1156318",
+          "scientific": "Carduelis carduelis",
+          "english": "European Goldfinch",
+          "recordist": "Andrew McCafferty",
+          "rightsHolder": "Andrew McCafferty",
+          "source": "https://xeno-canto.org/1156318",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1156318.mp3",
+          "sha256": "2518d2ed043bcd54ef47ea44d6edd23cac3091497c60483d64e42dc091f455fe",
+          "spans": [
+            [
+              0,
+              2.685
+            ],
+            [
+              2.99,
+              7.005
+            ],
+            [
+              10.11,
+              12.385
+            ],
+            [
+              16.93,
+              19.405
+            ],
+            [
+              23.31,
+              23.825
+            ]
+          ]
+        },
+        {
+          "id": "xc1145458",
+          "scientific": "Carduelis carduelis",
+          "english": "European Goldfinch",
+          "recordist": "David Darrell-Lambert",
+          "rightsHolder": "David Darrell-Lambert",
+          "source": "https://xeno-canto.org/1145458",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1145458.mp3",
+          "sha256": "8c6e9afb29f2e64f72fcf61562bc811bce6c5eac654f7a1b15dde9eb8fb9df3c",
+          "spans": [
+            [
+              0.09,
+              1.125
+            ],
+            [
+              4.53,
+              7.185
+            ],
+            [
+              11.23,
+              16.465
+            ],
+            [
+              22.61,
+              24.425
+            ]
+          ]
+        },
+        {
+          "id": "xc878546",
+          "scientific": "Carduelis carduelis",
+          "english": "European Goldfinch",
+          "recordist": "Stuart Barker",
+          "rightsHolder": "Stuart Barker",
+          "source": "https://xeno-canto.org/878546",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc878546.mp3",
+          "sha256": "4ec1418d2d5c0964cbbf30e97ecd2ee2c37e92f11bc5d25b6886615149bed432",
+          "spans": [
+            [
+              3.61,
+              5.825
+            ],
+            [
+              9.33,
+              10.325
+            ],
+            [
+              10.83,
+              11.085
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chloris_chloris",
+      "scientific": "Chloris chloris",
+      "order": "Passeriformes",
+      "family": "Fringillidae",
+      "english": "European Greenfinch",
+      "chinese": "欧金翅雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Chloris chloris",
+        "order": "Passeriformes",
+        "family": "Fringillidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "庭园、树篱及疏林。",
+          "en": "Gardens, hedges and open woodland."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/greenfinch",
+          "https://historical-bird-plates.wells.ee/gould-britain/iii-39/"
+        ],
+        "plate": {
+          "folio": "“Greenfinch” (European Greenfinch) · Gould, The Birds of Great Britain, volume III, plate 39",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/iii-39/",
+          "original": "https://www.biodiversitylibrary.org/page/53040707",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/chloris_chloris.webp",
+        "sha256": "daaf0fc1d1d3f7cbd51f00e6c7f0e11cfe1b2954e7836dbc65ed2ba052e4e8b2"
+      },
+      "recordings": [
+        {
+          "id": "xc1168692",
+          "scientific": "Chloris chloris",
+          "english": "European Greenfinch",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1168692",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song, song with redpoll-like elements",
+          "path": "artifacts/v041/sources/xc/xc1168692.mp3",
+          "sha256": "4edc92687c329439e818dd6d51a0ccc5abc9ff3fd0a58ec9a442a923e2e77153",
+          "spans": [
+            [
+              1.09,
+              1.685
+            ],
+            [
+              8.85,
+              9.425
+            ],
+            [
+              12.05,
+              13.045
+            ],
+            [
+              18.65,
+              20.285
+            ],
+            [
+              26.19,
+              27.205
+            ]
+          ]
+        },
+        {
+          "id": "xc1168006",
+          "scientific": "Chloris chloris",
+          "english": "European Greenfinch",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1168006",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1168006.mp3",
+          "sha256": "e1f1ad6a46ddbc8f057b0459023dc8a8b7e0cc0d65828a9ca8579420719c8aef",
+          "spans": [
+            [
+              0.95,
+              1.765
+            ],
+            [
+              10.13,
+              10.945
+            ],
+            [
+              17.23,
+              17.925
+            ],
+            [
+              18.73,
+              19.005
+            ],
+            [
+              25.39,
+              26.145
+            ]
+          ]
+        },
+        {
+          "id": "xc937275",
+          "scientific": "Chloris chloris",
+          "english": "European Greenfinch",
+          "recordist": "Lars Edenius",
+          "rightsHolder": "Lars Edenius",
+          "source": "https://xeno-canto.org/937275",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc937275.mp3",
+          "sha256": "1a3fd7165e4df768a2edc9e992c71af7c8642c417d608da12330fb1d37b1fe45",
+          "spans": [
+            [
+              2.45,
+              3.185
+            ],
+            [
+              6.47,
+              9.285
+            ],
+            [
+              19.89,
+              21.125
+            ],
+            [
+              26.29,
+              26.905
+            ],
+            [
+              32.13,
+              33.025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emberiza_citrinella",
+      "scientific": "Emberiza citrinella",
+      "order": "Passeriformes",
+      "family": "Emberizidae",
+      "english": "Yellowhammer",
+      "chinese": "黄鹀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Emberiza citrinella",
+        "order": "Passeriformes",
+        "family": "Emberizidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "农田边缘、树篱与疏灌丛。",
+          "en": "Farmland edges, hedges and open scrub."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/yellowhammer",
+          "https://historical-bird-plates.wells.ee/gould-britain/iii-22/"
+        ],
+        "plate": {
+          "folio": "“Yellowhammer, or Yellow Bunting” (Yellowhammer) · Gould, The Birds of Great Britain, volume III, plate 22",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/iii-22/",
+          "original": "https://www.biodiversitylibrary.org/page/53040639",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/emberiza_citrinella.webp",
+        "sha256": "2c9a47e8ec6add7f52ba8934e880cf68a9968404f0eca0fee0e407ed46be657c"
+      },
+      "recordings": [
+        {
+          "id": "xc1157651",
+          "scientific": "Emberiza citrinella",
+          "english": "Yellowhammer",
+          "recordist": "João Ferreira Tomás",
+          "rightsHolder": "João Ferreira Tomás",
+          "source": "https://xeno-canto.org/1157651",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1157651.mp3",
+          "sha256": "f6814e5c4227d6760160e331a783000b85a77ddcc6085e10aa5cf529a6cb040d",
+          "spans": [
+            [
+              1.67,
+              3.945
+            ],
+            [
+              11.43,
+              13.465
+            ],
+            [
+              21.67,
+              23.685
+            ],
+            [
+              31.39,
+              33.465
+            ],
+            [
+              43.47,
+              45.505
+            ]
+          ]
+        },
+        {
+          "id": "xc1153081",
+          "scientific": "Emberiza citrinella",
+          "english": "Yellowhammer",
+          "recordist": "Arjun Dutta",
+          "rightsHolder": "Arjun Dutta",
+          "source": "https://xeno-canto.org/1153081",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1153081.mp3",
+          "sha256": "5b8c428f2b364d0ffa84a87d8c6487b722a32b2d45b16def7f762c13f459d5c3",
+          "spans": [
+            [
+              0.43,
+              2.525
+            ],
+            [
+              7.41,
+              9.485
+            ],
+            [
+              12.93,
+              14.965
+            ],
+            [
+              18.73,
+              20.545
+            ],
+            [
+              25.93,
+              28.085
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fringilla_coelebs",
+      "scientific": "Fringilla coelebs",
+      "order": "Passeriformes",
+      "family": "Fringillidae",
+      "english": "Eurasian Chaffinch",
+      "chinese": "苍头燕雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Fringilla coelebs",
+        "order": "Passeriformes",
+        "family": "Fringillidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "林地、庄园与庭园。",
+          "en": "Woodland, parkland and gardens."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/chaffinch",
+          "https://historical-bird-plates.wells.ee/gould-britain/iii-34/"
+        ],
+        "plate": {
+          "folio": "“Chaffinch” (Common Chaffinch) · Gould, The Birds of Great Britain, volume III, plate 34",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/iii-34/",
+          "original": "https://www.biodiversitylibrary.org/page/53040687",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/fringilla_coelebs.webp",
+        "sha256": "9e1ef4a5be4c9a6472f020273c2c947a90bb6acccd28eaafb9fbf3cf8dd4939f"
+      },
+      "recordings": [
+        {
+          "id": "xc1088506",
+          "scientific": "Fringilla coelebs",
+          "english": "Common Chaffinch",
+          "recordist": "Sonothèque ADVL",
+          "rightsHolder": "Sonothèque ADVL",
+          "source": "https://xeno-canto.org/1088506",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1088506.mp3",
+          "sha256": "92eb4e38ca54d92eb471a50a25197137023d42e74e22a847eea253ffd061d46d",
+          "spans": [
+            [
+              7.91,
+              10.545
+            ],
+            [
+              17.79,
+              20.005
+            ],
+            [
+              25.85,
+              28.065
+            ],
+            [
+              39.33,
+              41.785
+            ]
+          ]
+        },
+        {
+          "id": "xc1152733",
+          "scientific": "Fringilla coelebs",
+          "english": "Common Chaffinch",
+          "recordist": "Sunny Tseng",
+          "rightsHolder": "Sunny Tseng",
+          "source": "https://xeno-canto.org/1152733",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, song",
+          "path": "artifacts/v041/sources/xc/xc1152733.mp3",
+          "sha256": "4b9fa2e50227d2500695611f002262f5888de1c29dd4901792e1dd7283e0384b",
+          "spans": [
+            [
+              4.59,
+              4.865
+            ],
+            [
+              7.39,
+              9.905
+            ],
+            [
+              26.45,
+              27.005
+            ],
+            [
+              32.09,
+              32.345
+            ]
+          ]
+        },
+        {
+          "id": "xc1145042",
+          "scientific": "Fringilla coelebs",
+          "english": "Common Chaffinch",
+          "recordist": "Johan Lundgren",
+          "rightsHolder": "Johan Lundgren",
+          "source": "https://xeno-canto.org/1145042",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1145042.mp3",
+          "sha256": "c7c028bf548d77109e263de8928a41748452bdfe748bbf3581d663e41580f940",
+          "spans": [
+            [
+              1.67,
+              3.925
+            ],
+            [
+              7.19,
+              9.265
+            ],
+            [
+              17.19,
+              19.065
+            ],
+            [
+              22.07,
+              24.325
+            ],
+            [
+              31.95,
+              33.985
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parus_major",
+      "scientific": "Parus major",
+      "order": "Passeriformes",
+      "family": "Paridae",
+      "english": "Great Tit",
+      "chinese": "欧亚大山雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Parus major",
+        "order": "Passeriformes",
+        "family": "Paridae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "林地、庭园及有树木的城市绿地。",
+          "en": "Woodland, gardens and tree-lined urban green spaces."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/great-tit",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-23/"
+        ],
+        "plate": {
+          "folio": "Great Tit · Gould, The Birds of Great Britain, volume II, plate 23",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-23/",
+          "original": "https://www.biodiversitylibrary.org/page/53020422",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/parus_major.webp",
+        "sha256": "e8e06e8cf59a316a1661fcf59765a5152b7ba2275e476fb0d7131fe07c61234a"
+      },
+      "recordings": [
+        {
+          "id": "xc1167229",
+          "scientific": "Parus major",
+          "english": "Great Tit",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1167229",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, song, melodious call",
+          "path": "artifacts/v041/sources/xc/xc1167229.mp3",
+          "sha256": "a7d7db47863e1592fcf4d7d1d45205049cf30f0f548e86ce6be4706d52466588",
+          "spans": [
+            [
+              0.33,
+              1.045
+            ],
+            [
+              6.25,
+              7.065
+            ],
+            [
+              10.75,
+              11.585
+            ],
+            [
+              19.85,
+              20.665
+            ],
+            [
+              22.85,
+              23.685
+            ]
+          ]
+        },
+        {
+          "id": "xc1167218",
+          "scientific": "Parus major",
+          "english": "Great Tit",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1167218",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1167218.mp3",
+          "sha256": "7ee9cecc38f256f854188793b13d8631afc4384eba9cac3d4bc3ea5b227b8d8f",
+          "spans": [
+            [
+              0.45,
+              2.325
+            ],
+            [
+              6.55,
+              8.025
+            ],
+            [
+              14.51,
+              15.945
+            ],
+            [
+              17.37,
+              18.805
+            ]
+          ]
+        },
+        {
+          "id": "xc1167213",
+          "scientific": "Parus major",
+          "english": "Great Tit",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1167213",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, song, melodious call",
+          "path": "artifacts/v041/sources/xc/xc1167213.mp3",
+          "sha256": "4c67fd2ee82e11e4f85db4b1ca09ed2e6dee0b591ec2a5e4db3933907fd9a76f",
+          "spans": [
+            [
+              9.09,
+              10.745
+            ],
+            [
+              20.63,
+              22.185
+            ],
+            [
+              30.51,
+              33.205
+            ],
+            [
+              48.99,
+              50.885
+            ],
+            [
+              66.07,
+              67.725
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prunella_modularis",
+      "scientific": "Prunella modularis",
+      "order": "Passeriformes",
+      "family": "Prunellidae",
+      "english": "Dunnock",
+      "chinese": "林岩鹨",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Prunella modularis",
+        "order": "Passeriformes",
+        "family": "Prunellidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "有浓密灌丛或树篱的庭园与林缘。",
+          "en": "Gardens and woodland edges with dense scrub or hedges."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/dunnock",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-55/"
+        ],
+        "plate": {
+          "folio": "“Hedge-Accentor, or Hedge-Sparrow” (Dunnock) · Gould, The Birds of Great Britain, volume II, plate 55",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-55/",
+          "original": "https://www.biodiversitylibrary.org/page/53020548",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/prunella_modularis.webp",
+        "sha256": "75e550e5e4c1526ea8422203a9d4c3776f29bede1240afc6cfe960c427e1a3e8"
+      },
+      "recordings": [
+        {
+          "id": "xc1169085",
+          "scientific": "Prunella modularis",
+          "english": "Dunnock",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1169085",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1169085.mp3",
+          "sha256": "516dc0c779bd7e10e92b6eea48f37a423419bdc2db3a5d9bbf430f2677f1414c",
+          "spans": [
+            [
+              1.97,
+              4.625
+            ],
+            [
+              8.93,
+              11.365
+            ],
+            [
+              15.01,
+              15.865
+            ]
+          ]
+        },
+        {
+          "id": "xc1169052",
+          "scientific": "Prunella modularis",
+          "english": "Dunnock",
+          "recordist": "Stanislas Wroza",
+          "rightsHolder": "Stanislas Wroza",
+          "source": "https://xeno-canto.org/1169052",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1169052.mp3",
+          "sha256": "2312ad9321ca307cf5199b2e97302e25ce947661f8ea849a875f1b431c3da8df",
+          "spans": [
+            [
+              1.89,
+              5.165
+            ],
+            [
+              6.73,
+              10.125
+            ],
+            [
+              13.61,
+              15.805
+            ],
+            [
+              17.31,
+              20.145
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "certhia_familiaris",
+      "scientific": "Certhia familiaris",
+      "order": "Passeriformes",
+      "family": "Certhiidae",
+      "english": "Eurasian Treecreeper",
+      "chinese": "旋木雀",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Certhia familiaris",
+        "order": "Passeriformes",
+        "family": "Certhiidae",
+        "range": {
+          "zh": "见于欧洲多地。",
+          "en": "Found across much of Europe."
+        },
+        "habitat": {
+          "zh": "有成熟树木的林地。",
+          "en": "Woodland with mature trees."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.bto.org/learn/about-birds/birdfacts/treecreeper",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-64/"
+        ],
+        "plate": {
+          "folio": "“Tree-creeper” (Eurasian Treecreeper) · Gould, The Birds of Great Britain, volume II, plate 64",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-64/",
+          "original": "https://www.biodiversitylibrary.org/page/53020584",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/certhia_familiaris.webp",
+        "sha256": "76de8bd3d1a9b6043bb41ac94070e1e675c1470c56c15ba448e4599a324f7e13"
+      },
+      "recordings": [
+        {
+          "id": "xc1085631",
+          "scientific": "Certhia familiaris",
+          "english": "Eurasian Treecreeper",
+          "recordist": "Lars Edenius",
+          "rightsHolder": "Lars Edenius",
+          "source": "https://xeno-canto.org/1085631",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1085631.mp3",
+          "sha256": "16a2762caf7ccf0e5c6b3baacb7332223fc188759a9341bb14b3d7f0bd003b5b",
+          "spans": [
+            [
+              2.33,
+              4.905
+            ],
+            [
+              10.91,
+              12.785
+            ],
+            [
+              16.61,
+              18.365
+            ]
+          ]
+        },
+        {
+          "id": "xc893580",
+          "scientific": "Certhia familiaris",
+          "english": "Eurasian Treecreeper",
+          "recordist": "Henk Schreuders",
+          "rightsHolder": "Henk Schreuders",
+          "source": "https://xeno-canto.org/893580",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc893580.mp3",
+          "sha256": "756905383396e9736ac3fd179be53e72c036c4a6ffa725ba9f8ee20c10ed7466",
+          "spans": [
+            [
+              1.55,
+              5.005
+            ],
+            [
+              10.75,
+              14.345
+            ]
+          ]
+        },
+        {
+          "id": "xc780619",
+          "scientific": "Certhia familiaris",
+          "english": "Eurasian Treecreeper",
+          "recordist": "Lars Edenius",
+          "rightsHolder": "Lars Edenius",
+          "source": "https://xeno-canto.org/780619",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc780619.mp3",
+          "sha256": "06dfd59f26388a5fe8da127f8e014be5472316968b4a74f441dc239313d5a035",
+          "spans": [
+            [
+              1.51,
+              4.305
+            ],
+            [
+              14.11,
+              16.865
+            ],
+            [
+              30.29,
+              32.805
+            ],
+            [
+              42.61,
+              45.205
+            ],
+            [
+              45.89,
+              46.505
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monticola_solitarius",
+      "scientific": "Monticola solitarius",
+      "order": "Passeriformes",
+      "family": "Muscicapidae",
+      "english": "Blue Rock Thrush",
+      "chinese": "蓝矶鸫",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "valley"
+      ],
+      "exhibit": {
+        "scientific": "Monticola solitarius",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "range": {
+          "zh": "分布于南欧、北非和亚洲多地。",
+          "en": "Occurs in southern Europe, North Africa and parts of Asia."
+        },
+        "habitat": {
+          "zh": "岩石坡地、崖壁与山谷。",
+          "en": "Rocky slopes, cliffs and valleys."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.biodiversitylibrary.org/page/53020500",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-43/"
+        ],
+        "plate": {
+          "folio": "Blue Rock-Thrush · Gould, The Birds of Great Britain, volume II, plate 43",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-43/",
+          "original": "https://www.biodiversitylibrary.org/page/53020500",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/monticola_solitarius.webp",
+        "sha256": "6cc3701f54bd9ff5a652a8359a0c2219217d58cfb28efc54826897c5cc30b96f"
+      },
+      "recordings": [
+        {
+          "id": "xc1056306",
+          "scientific": "Monticola solitarius",
+          "english": "Blue Rock Thrush",
+          "recordist": "Lionel FREDERIC",
+          "rightsHolder": "Lionel FREDERIC",
+          "source": "https://xeno-canto.org/1056306",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1056306.mp3",
+          "sha256": "6498163f5793a64ecc7803af8b5d1080a683eabc4a5235bae388f81ec58f1144",
+          "spans": [
+            [
+              0.55,
+              3.485
+            ],
+            [
+              15.29,
+              18.825
+            ]
+          ]
+        },
+        {
+          "id": "xc994843",
+          "scientific": "Monticola solitarius",
+          "english": "Blue Rock Thrush",
+          "recordist": "Feather V",
+          "rightsHolder": "Feather V",
+          "source": "https://xeno-canto.org/994843",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "duet, song",
+          "path": "artifacts/v041/sources/xc/xc994843.mp3",
+          "sha256": "aa8e577f901cb59f5178755d5aead6453ba5398d031e3ca04bfbd53daf48c10f",
+          "spans": [
+            [
+              5.73,
+              7.585
+            ],
+            [
+              15.39,
+              16.405
+            ],
+            [
+              20.03,
+              21.145
+            ],
+            [
+              25.23,
+              25.945
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zoothera_aurea",
+      "scientific": "Zoothera aurea",
+      "order": "Passeriformes",
+      "family": "Turdidae",
+      "english": "White's Thrush",
+      "chinese": "虎斑地鸫",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "valley"
+      ],
+      "exhibit": {
+        "scientific": "Zoothera aurea",
+        "order": "Passeriformes",
+        "family": "Turdidae",
+        "range": {
+          "zh": "见于东亚多地。",
+          "en": "Occurs in parts of East Asia."
+        },
+        "habitat": {
+          "zh": "林下和林缘，常在地面活动。",
+          "en": "Woodland understory and edges, often close to the ground."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://ornithology.jp/materials/checklist/osj_checklist_4ed.pdf",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-39/"
+        ],
+        "plate": {
+          "folio": "White's Thrush · Gould, The Birds of Great Britain, volume II, plate 39",
+          "author": "John Gould & Henry Constantine Richter",
+          "year": "1862–1873",
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-39/",
+          "original": "https://www.biodiversitylibrary.org/page/53020484",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/zoothera_aurea.webp",
+        "sha256": "e4ac315fcbd2df37a6b10d5a67b38845f93969b687aaaf9c230da495f128e5d3"
+      },
+      "recordings": [
+        {
+          "id": "xc498365",
+          "scientific": "Zoothera aurea",
+          "english": "White's Thrush",
+          "recordist": "Lars Edenius",
+          "rightsHolder": "Lars Edenius",
+          "source": "https://xeno-canto.org/498365",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc498365.mp3",
+          "sha256": "ea621db2499c9ec12518ad554994291ab015ea3ef1cd57a92adc061b6118c706",
+          "spans": [
+            [
+              8.43,
+              9.825
+            ],
+            [
+              13.77,
+              15.145
+            ],
+            [
+              25.43,
+              26.825
+            ],
+            [
+              36.65,
+              37.865
+            ],
+            [
+              45.59,
+              47.085
+            ]
+          ]
+        },
+        {
+          "id": "xc364885",
+          "scientific": "Zoothera aurea",
+          "english": "White's Thrush",
+          "recordist": "R. Martin",
+          "rightsHolder": "R. Martin",
+          "source": "https://xeno-canto.org/364885",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc364885.mp3",
+          "sha256": "f3922f77dcd433532b76af55d1782aed3c938c59115aabbb25387b8ebdb95d3c",
+          "spans": [
+            [
+              4.19,
+              5.045
+            ],
+            [
+              24.83,
+              26.005
+            ],
+            [
+              37.57,
+              38.565
+            ],
+            [
+              44.09,
+              45.045
+            ],
+            [
+              65.29,
+              66.305
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alcedo_atthis",
+      "scientific": "Alcedo atthis",
+      "order": "Coraciiformes",
+      "family": "Alcedinidae",
+      "english": "Common Kingfisher",
+      "chinese": "普通翠鸟",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "valley",
+        "day"
+      ],
+      "exhibit": {
+        "scientific": "Alcedo atthis",
+        "order": "Coraciiformes",
+        "family": "Alcedinidae",
+        "range": {
+          "zh": "见于欧亚大陆及北非部分地区。",
+          "en": "Occurs across much of Eurasia and parts of North Africa."
+        },
+        "habitat": {
+          "zh": "河岸、池塘与潮间水道。",
+          "en": "Riverbanks, ponds and tidal channels."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://avifauna.hkbws.org.hk/",
+          "https://historical-bird-plates.wells.ee/gould-asia/i-53/"
+        ],
+        "plate": {
+          "folio": "“Indian Kingfisher” (Common Kingfisher) · Gould, The Birds of Asia, volume I, plate 53",
+          "author": "John Gould and contributors",
+          "year": "1850–1883",
+          "source": "https://historical-bird-plates.wells.ee/gould-asia/i-53/",
+          "original": "https://www.biodiversitylibrary.org/page/37485878",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/alcedo_atthis.webp",
+        "sha256": "b9439cbecaa59ab7a4239b9221bd017ab9cd6647867b5078df8e387a4e6ab55b"
+      },
+      "recordings": [
+        {
+          "id": "xc1196941",
+          "scientific": "Alcedo atthis",
+          "english": "Common Kingfisher",
+          "recordist": "Walter Wallner",
+          "rightsHolder": "Walter Wallner",
+          "source": "https://xeno-canto.org/1196941",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call",
+          "path": "artifacts/v041/sources/xc/xc1196941.mp3",
+          "sha256": "d1a4bb751727eb354a0b236f9235c7624b20d2cf6fc168b02e28802d5ddf5f6e",
+          "spans": [
+            [
+              2.29,
+              2.585
+            ],
+            [
+              6.11,
+              6.485
+            ],
+            [
+              9.23,
+              9.565
+            ]
+          ]
+        },
+        {
+          "id": "xc1196822",
+          "scientific": "Alcedo atthis",
+          "english": "Common Kingfisher",
+          "recordist": "Christian Bøggild",
+          "rightsHolder": "Christian Bøggild",
+          "source": "https://xeno-canto.org/1196822",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call",
+          "path": "artifacts/v041/sources/xc/xc1196822.mp3",
+          "sha256": "1fd25af0604526a79e081755d2b133573c44c4670c76139a7781ae0ea76330bd",
+          "spans": [
+            [
+              4.45,
+              8.005
+            ],
+            [
+              8.45,
+              9.945
+            ],
+            [
+              12.91,
+              13.565
+            ],
+            [
+              15.39,
+              18.665
+            ],
+            [
+              18.83,
+              19.845
+            ]
+          ]
+        },
+        {
+          "id": "xc1195803",
+          "scientific": "Alcedo atthis",
+          "english": "Common Kingfisher",
+          "recordist": "David Darrell-Lambert",
+          "rightsHolder": "David Darrell-Lambert",
+          "source": "https://xeno-canto.org/1195803",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call",
+          "path": "artifacts/v041/sources/xc/xc1195803.mp3",
+          "sha256": "195fd3e33e47b7116233dad9c6bd1bdde4049339b0d6a9bd0a1332f920ea87b9",
+          "spans": [
+            [
+              3.33,
+              3.625
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "copsychus_saularis",
+      "scientific": "Copsychus saularis",
+      "order": "Passeriformes",
+      "family": "Muscicapidae",
+      "english": "Oriental Magpie-Robin",
+      "chinese": "鹊鸲",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Copsychus saularis",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "range": {
+          "zh": "见于南亚、东南亚和东亚部分地区。",
+          "en": "Occurs in parts of South, Southeast and East Asia."
+        },
+        "habitat": {
+          "zh": "疏林、庭园、林缘与城镇绿地。",
+          "en": "Open woodland, gardens, woodland edges and urban green spaces."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://avifauna.hkbws.org.hk/",
+          "https://historical-bird-plates.wells.ee/gould-asia/iii-24/"
+        ],
+        "plate": {
+          "folio": "“Dial Bird” (Oriental Magpie-Robin) · Gould, The Birds of Asia, volume III, plate 24",
+          "author": "John Gould and contributors",
+          "year": "1850–1883",
+          "source": "https://historical-bird-plates.wells.ee/gould-asia/iii-24/",
+          "original": "https://www.biodiversitylibrary.org/page/38533757",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/copsychus_saularis.webp",
+        "sha256": "258ee0d555ca74e2f45b6d4b26f6054fc2d59f796c473a9aa7c4d7ceaee83843"
+      },
+      "recordings": [
+        {
+          "id": "xc126472",
+          "scientific": "Copsychus saularis",
+          "english": "Oriental Magpie-Robin",
+          "recordist": "Sudipto Roy",
+          "rightsHolder": "Sudipto Roy",
+          "source": "https://commons.wikimedia.org/wiki/File:Copsychus_saularis_-_Oriental_Magpie-Robin_XC126472.ogg",
+          "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "type": "song",
+          "path": "artifacts/v035/source-audio/xc126472.ogg",
+          "sha256": "e34ecc6da7c1f6707251bc32a0336de5651e26e88848ba436fac8afb493d5184",
+          "spans": [
+            [
+              20.17,
+              20.565
+            ],
+            [
+              35.05,
+              37.385
+            ],
+            [
+              42.45,
+              42.865
+            ],
+            [
+              49.37,
+              52.005
+            ],
+            [
+              59.95,
+              62.165
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urocissa_erythroryncha",
+      "scientific": "Urocissa erythroryncha",
+      "order": "Passeriformes",
+      "family": "Corvidae",
+      "english": "Red-billed Blue Magpie",
+      "chinese": "红嘴蓝鹊",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Urocissa erythroryncha",
+        "order": "Passeriformes",
+        "family": "Corvidae",
+        "range": {
+          "zh": "见于中国多地及亚洲部分邻近地区。",
+          "en": "Occurs in much of China and parts of neighboring Asia."
+        },
+        "habitat": {
+          "zh": "有树木和灌丛的山地林缘。",
+          "en": "Wooded hillsides and forest edges with scrub."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://www.fieldmuseum.org/taxonomy/389cef00-abbf-4624-a16b-c90ce0fba691",
+          "https://historical-bird-plates.wells.ee/gould-asia/v-48/"
+        ],
+        "plate": {
+          "folio": "“Chinese Blue Pie” (Red-billed Blue-Magpie) · Gould, The Birds of Asia, volume V, plate 48",
+          "author": "John Gould and contributors",
+          "year": "1850–1883",
+          "source": "https://historical-bird-plates.wells.ee/gould-asia/v-48/",
+          "original": "https://www.biodiversitylibrary.org/page/39192036",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/urocissa_erythroryncha.webp",
+        "sha256": "2ff8a4b2ed099f2cbdcf57a97e049cbea5e212c498e9d37c3ed4daff0409d4b3"
+      },
+      "recordings": [
+        {
+          "id": "xc1077299",
+          "scientific": "Urocissa erythroryncha",
+          "english": "Red-billed Blue Magpie",
+          "recordist": "Christian Kerihuel",
+          "rightsHolder": "Christian Kerihuel",
+          "source": "https://xeno-canto.org/1077299",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call",
+          "path": "artifacts/v041/sources/xc/xc1077299.mp3",
+          "sha256": "986a59c82c3bc47673ff0a753749cb32f134da6893a249f00a5e60fc91e4056d",
+          "spans": [
+            [
+              4.77,
+              5.125
+            ],
+            [
+              6.95,
+              7.465
+            ],
+            [
+              21.91,
+              22.265
+            ],
+            [
+              24.31,
+              24.805
+            ],
+            [
+              42.81,
+              43.525
+            ]
+          ]
+        },
+        {
+          "id": "xc1054707",
+          "scientific": "Urocissa erythroryncha",
+          "english": "Red-billed Blue Magpie",
+          "recordist": "Jue Lei",
+          "rightsHolder": "Jue Lei",
+          "source": "https://xeno-canto.org/1054707",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call",
+          "path": "artifacts/v041/sources/xc/xc1054707.mp3",
+          "sha256": "f1de56d4c1ebb2873b886f69c62f2add159ea5f10bf5090a4b6927caf7b30dbd",
+          "spans": [
+            [
+              1.27,
+              1.945
+            ],
+            [
+              4.37,
+              5.025
+            ],
+            [
+              7.07,
+              8.005
+            ],
+            [
+              11.19,
+              11.665
+            ],
+            [
+              14.45,
+              14.965
+            ]
+          ]
+        },
+        {
+          "id": "xc1047253",
+          "scientific": "Urocissa erythroryncha",
+          "english": "Red-billed Blue Magpie",
+          "recordist": "Dave Guo",
+          "rightsHolder": "Dave Guo",
+          "source": "https://xeno-canto.org/1047253",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, subsong",
+          "path": "artifacts/v041/sources/xc/xc1047253.mp3",
+          "sha256": "63650ee5037f4ea6dd3b3e9daaa3bc51656eff0793342208cfc4c650b14f61f7",
+          "spans": [
+            [
+              11.41,
+              12.545
+            ],
+            [
+              23.73,
+              24.705
+            ],
+            [
+              29.27,
+              33.005
+            ],
+            [
+              51.47,
+              52.725
+            ],
+            [
+              67.75,
+              69.165
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pericrocotus_divaricatus",
+      "scientific": "Pericrocotus divaricatus",
+      "order": "Passeriformes",
+      "family": "Campephagidae",
+      "english": "Ashy Minivet",
+      "chinese": "灰山椒鸟",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Pericrocotus divaricatus",
+        "order": "Passeriformes",
+        "family": "Campephagidae",
+        "range": {
+          "zh": "繁殖于东亚，部分种群迁往东南亚。",
+          "en": "Breeds in East Asia, with populations moving into Southeast Asia."
+        },
+        "habitat": {
+          "zh": "林冠、林缘及迁徙途中的疏林。",
+          "en": "Woodland canopy, edges and open woods during migration."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://ornithology.jp/materials/checklist/osj_checklist_4ed.pdf",
+          "https://historical-bird-plates.wells.ee/gould-asia/ii-11/"
+        ],
+        "plate": {
+          "folio": "“Grey Pericrocotus” (Ashy Minivet) · Gould, The Birds of Asia, volume II, plate 11",
+          "author": "John Gould and contributors",
+          "year": "1850–1883",
+          "source": "https://historical-bird-plates.wells.ee/gould-asia/ii-11/",
+          "original": "https://www.biodiversitylibrary.org/page/38534033",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/pericrocotus_divaricatus.webp",
+        "sha256": "bf0fb9d8946a017708b3197d9ecdef3ae90829db0b603daed1b1b9d3a397caf9"
+      },
+      "recordings": [
+        {
+          "id": "xc1041649",
+          "scientific": "Pericrocotus divaricatus",
+          "english": "Ashy Minivet",
+          "recordist": "wu555",
+          "rightsHolder": "wu555",
+          "source": "https://xeno-canto.org/1041649",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, song",
+          "path": "artifacts/v041/sources/xc/xc1041649.mp3",
+          "sha256": "d69918a79960621737369aedbe7c88fa770ca7935db2c86247eed52e83477816",
+          "spans": [
+            [
+              2.27,
+              2.965
+            ],
+            [
+              3.79,
+              4.445
+            ]
+          ]
+        },
+        {
+          "id": "xc842169",
+          "scientific": "Pericrocotus divaricatus",
+          "english": "Ashy Minivet",
+          "recordist": "Peter Ericsson",
+          "rightsHolder": "Peter Ericsson",
+          "source": "https://xeno-canto.org/842169",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc842169.mp3",
+          "sha256": "870b11cef356162c6c173bdbcf99b47c48d2d79350912d4730c42b65fdf30c98",
+          "spans": [
+            [
+              1.43,
+              2.945
+            ],
+            [
+              4.07,
+              5.085
+            ],
+            [
+              12.81,
+              13.805
+            ],
+            [
+              16.39,
+              17.005
+            ],
+            [
+              24.61,
+              26.065
+            ]
+          ]
+        },
+        {
+          "id": "xc842168",
+          "scientific": "Pericrocotus divaricatus",
+          "english": "Ashy Minivet",
+          "recordist": "Peter Ericsson",
+          "rightsHolder": "Peter Ericsson",
+          "source": "https://xeno-canto.org/842168",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc842168.mp3",
+          "sha256": "40b09160c4b8cb67b32a0ae033de069cb2ffe00cba2443ce3d8d02433c574f2c",
+          "spans": [
+            [
+              3.29,
+              4.765
+            ],
+            [
+              6.91,
+              7.925
+            ],
+            [
+              14.07,
+              14.745
+            ],
+            [
+              21.61,
+              22.325
+            ],
+            [
+              28.13,
+              28.905
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emberiza_elegans",
+      "scientific": "Emberiza elegans",
+      "order": "Passeriformes",
+      "family": "Emberizidae",
+      "english": "Yellow-throated Bunting",
+      "chinese": "黄喉鹀",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Emberiza elegans",
+        "order": "Passeriformes",
+        "family": "Emberizidae",
+        "range": {
+          "zh": "见于中国、朝鲜半岛、日本等东亚地区。",
+          "en": "Occurs in East Asia including China, Korea and Japan."
+        },
+        "habitat": {
+          "zh": "灌丛、林缘及开阔林地。",
+          "en": "Scrub, woodland edges and open forest."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://ornithology.jp/materials/checklist/osj_checklist_4ed.pdf",
+          "https://historical-bird-plates.wells.ee/gould-asia/v-12/"
+        ],
+        "plate": {
+          "folio": "“Elegant Bunting” (Yellow-throated Bunting) · Gould, The Birds of Asia, volume V, plate 12",
+          "author": "John Gould and contributors",
+          "year": "1850–1883",
+          "source": "https://historical-bird-plates.wells.ee/gould-asia/v-12/",
+          "original": "https://www.biodiversitylibrary.org/page/39191854",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/emberiza_elegans.webp",
+        "sha256": "d9bd5dee0422595f7d43caabfe9618f7cadc8aef48e6f575f1cffa24f609b8d6"
+      },
+      "recordings": [
+        {
+          "id": "xc1174929",
+          "scientific": "Emberiza elegans",
+          "english": "Yellow-throated Bunting",
+          "recordist": "Bo Shunqi 薄顺奇",
+          "rightsHolder": "Bo Shunqi 薄顺奇",
+          "source": "https://xeno-canto.org/1174929",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1174929.mp3",
+          "sha256": "8b72262bf0329052bdc5b9484ef1546025a234a9d3520265d658d0f506f033a1",
+          "spans": [
+            [
+              0.47,
+              0.825
+            ],
+            [
+              19.29,
+              21.785
+            ],
+            [
+              27.55,
+              27.805
+            ],
+            [
+              30.69,
+              35.645
+            ],
+            [
+              43.19,
+              45.765
+            ]
+          ]
+        },
+        {
+          "id": "xc1174928",
+          "scientific": "Emberiza elegans",
+          "english": "Yellow-throated Bunting",
+          "recordist": "Bo Shunqi 薄顺奇",
+          "rightsHolder": "Bo Shunqi 薄顺奇",
+          "source": "https://xeno-canto.org/1174928",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1174928.mp3",
+          "sha256": "17780a5ae7ffec52d9273a3071d02289dd1f672edbb6c2184e3dccbcf7d9e562",
+          "spans": [
+            [
+              0.47,
+              0.825
+            ],
+            [
+              19.29,
+              21.785
+            ],
+            [
+              27.55,
+              27.805
+            ],
+            [
+              30.69,
+              35.645
+            ],
+            [
+              43.19,
+              45.765
+            ]
+          ]
+        },
+        {
+          "id": "xc986161",
+          "scientific": "Emberiza elegans",
+          "english": "Yellow-throated Bunting",
+          "recordist": "Feather V",
+          "rightsHolder": "Feather V",
+          "source": "https://xeno-canto.org/986161",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc986161.mp3",
+          "sha256": "43dd06159c0cac2bacb86910be18f8ecb324a0cd1d3db1f7a852e15de404b0f2",
+          "spans": [
+            [
+              0.33,
+              2.725
+            ],
+            [
+              3.55,
+              5.705
+            ],
+            [
+              6.75,
+              9.625
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pycnonotus_jocosus",
+      "scientific": "Pycnonotus jocosus",
+      "order": "Passeriformes",
+      "family": "Pycnonotidae",
+      "english": "Red-whiskered Bulbul",
+      "chinese": "红耳鹎",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Pycnonotus jocosus",
+        "order": "Passeriformes",
+        "family": "Pycnonotidae",
+        "range": {
+          "zh": "原产于南亚、东南亚及华南部分地区。",
+          "en": "Native to parts of South and Southeast Asia and southern China."
+        },
+        "habitat": {
+          "zh": "庭园、开阔林地和灌丛。",
+          "en": "Gardens, open woods and scrub."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus",
+          "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus"
+        ],
+        "plate": {
+          "folio": "Red-whiskered Bulbul · McGill item 098",
+          "author": "Elizabeth Gwillim",
+          "year": "1801–1807",
+          "source": "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus",
+          "original": "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus",
+          "license": "Public Domain",
+          "licenseSource": "https://archivalcollections.library.mcgill.ca/index.php/red-whiskered-bulbul-pycnonotus-jocosus"
+        }
+      },
+      "image": {
+        "path": "artifacts/v033/cache/plates/pycnonotus_jocosus.png",
+        "sha256": "1fd7a40473d332d02f6bdbc76311f4dc57ba3db5bcb28364c21a1c47498c89d4"
+      },
+      "recordings": [
+        {
+          "id": "commons-whiskered-pune",
+          "scientific": "Pycnonotus jocosus",
+          "english": "Red-whiskered Bulbul",
+          "recordist": "Ashwin Baindur",
+          "rightsHolder": "Ashwin Baindur",
+          "source": "https://commons.wikimedia.org/wiki/File:Pycnonotus_jocosus_Pune_(27_April_2023).ogg",
+          "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v035/source-audio/commons-whiskered-pune.ogg",
+          "sha256": "375a090c78bd9420959b2538455fd4ca338cb8398d10508ce63a108771b815f4",
+          "spans": [
+            [
+              7.61,
+              9.505
+            ],
+            [
+              14.73,
+              16.025
+            ],
+            [
+              21.31,
+              24.265
+            ],
+            [
+              27.79,
+              29.345
+            ],
+            [
+              33.97,
+              36.005
+            ]
+          ]
+        },
+        {
+          "id": "xc1147095",
+          "scientific": "Pycnonotus jocosus",
+          "english": "Red-whiskered Bulbul",
+          "recordist": "Dave Guo",
+          "rightsHolder": "Dave Guo",
+          "source": "https://xeno-canto.org/1147095",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1147095.mp3",
+          "sha256": "8037178c75c8b36d761a785dd6c78226ebd0650fd6f58b996810f5a516354078",
+          "spans": [
+            [
+              4.35,
+              5.405
+            ],
+            [
+              20.43,
+              21.345
+            ],
+            [
+              31.01,
+              31.965
+            ],
+            [
+              36.77,
+              37.825
+            ],
+            [
+              65.33,
+              66.145
+            ]
+          ]
+        },
+        {
+          "id": "xc1098944",
+          "scientific": "Pycnonotus jocosus",
+          "english": "Red-whiskered Bulbul",
+          "recordist": "Bo Shunqi 薄顺奇",
+          "rightsHolder": "Bo Shunqi 薄顺奇",
+          "source": "https://xeno-canto.org/1098944",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1098944.mp3",
+          "sha256": "91bf9daf52c820d3f2d8822d49211a3f30a7986c98428bce6f5cfa60f7dea5d3",
+          "spans": [
+            [
+              4.69,
+              5.465
+            ],
+            [
+              11.57,
+              12.365
+            ],
+            [
+              22.37,
+              23.165
+            ],
+            [
+              26.55,
+              27.325
+            ],
+            [
+              30.57,
+              31.365
+            ]
+          ]
+        },
+        {
+          "id": "xc1092664",
+          "scientific": "Pycnonotus jocosus",
+          "english": "Red-whiskered Bulbul",
+          "recordist": "JJSUN",
+          "rightsHolder": "JJSUN",
+          "source": "https://xeno-canto.org/1092664",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "call, song",
+          "path": "artifacts/v041/sources/xc/xc1092664.mp3",
+          "sha256": "7977e91d44f07ec2fc4125c36ce646ecb81f8e66ce558a71d0043cd61d24d191",
+          "spans": [
+            [
+              1.03,
+              2.345
+            ],
+            [
+              8.33,
+              9.345
+            ],
+            [
+              13.41,
+              13.705
+            ],
+            [
+              19.35,
+              20.325
+            ],
+            [
+              26.99,
+              28.025
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pycnonotus_sinensis",
+      "scientific": "Pycnonotus sinensis",
+      "english": "Light-vented Bulbul",
+      "chinese": "白头鹎",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Pycnonotus sinensis",
+        "order": "Passeriformes",
+        "family": "Pycnonotidae",
+        "range": {
+          "zh": "见于中国中东部和南部、越南北部及朝鲜半岛部分地区。",
+          "en": "Central, eastern and southern China, northern Vietnam and parts of the Korean Peninsula."
+        },
+        "habitat": {
+          "zh": "林地、灌丛、农田和城市公园。",
+          "en": "Woodland, scrub, farmland and urban parks."
+        },
+        "sources": [
+          "https://avifauna.hkbws.org.hk/species/0290/035900",
+          "https://historical-bird-plates.wells.ee/gould-asia/iii-11/"
+        ],
+        "plate": {
+          "folio": "“Chinese Bulbul” (Light-vented Bulbul) · Gould, The Birds of Asia, volume III, plate 11",
+          "author": "John Gould and Henry Constantine Richter",
+          "year": "1850–1883 (folio)",
+          "source": "https://historical-bird-plates.wells.ee/gould-asia/iii-11/",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "image": {
+        "path": "artifacts/v04/samples/pycnonotus_sinensis.webp",
+        "sha256": "4634d0ebfa22110593575bc96cddfed3dddc580ad38d1960e7762652b4e17f42"
+      },
+      "replace": true,
+      "recordings": [
+        {
+          "id": "xc1180521",
+          "scientific": "Pycnonotus sinensis",
+          "english": "Light-vented Bulbul",
+          "recordist": "Bo Shunqi 薄顺奇",
+          "rightsHolder": "Bo Shunqi 薄顺奇",
+          "source": "https://xeno-canto.org/1180521",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1180521.mp3",
+          "sha256": "c1adc3eefd291e52d4e0c8528b13bc75bedbff28c4165efe8da4e1dc00530377",
+          "spans": [
+            [
+              0,
+              1.325
+            ],
+            [
+              6.23,
+              7.985
+            ],
+            [
+              21.89,
+              23.365
+            ],
+            [
+              36.51,
+              37.885
+            ],
+            [
+              44.39,
+              46.065
+            ]
+          ]
+        },
+        {
+          "id": "xc1174970",
+          "scientific": "Pycnonotus sinensis",
+          "english": "Light-vented Bulbul",
+          "recordist": "Bo Shunqi 薄顺奇",
+          "rightsHolder": "Bo Shunqi 薄顺奇",
+          "source": "https://xeno-canto.org/1174970",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1174970.mp3",
+          "sha256": "b2802b4fb8db84a12358c32016b6c9a11728b00a6d49805c178c08d629b6e261",
+          "spans": [
+            [
+              1.95,
+              4.825
+            ],
+            [
+              14.97,
+              16.465
+            ],
+            [
+              38.19,
+              38.665
+            ],
+            [
+              49.17,
+              50.345
+            ],
+            [
+              60.47,
+              62.565
+            ]
+          ]
+        },
+        {
+          "id": "xc1173171",
+          "scientific": "Pycnonotus sinensis",
+          "english": "Light-vented Bulbul",
+          "recordist": "Bo Shunqi 薄顺奇",
+          "rightsHolder": "Bo Shunqi 薄顺奇",
+          "source": "https://xeno-canto.org/1173171",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc1173171.mp3",
+          "sha256": "b7fa69e2d0b77ad8f63e5673e80e19ecf29204417a78cbcff3a30cbb0bcfacc5",
+          "spans": [
+            [
+              0.97,
+              2.525
+            ],
+            [
+              10.71,
+              11.885
+            ],
+            [
+              25.87,
+              27.545
+            ],
+            [
+              39.45,
+              41.065
+            ],
+            [
+              44.05,
+              45.605
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ficedula_narcissina",
+      "scientific": "Ficedula narcissina",
+      "chinese": "黄眉姬鹟",
+      "english": "Narcissus Flycatcher",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Ficedula narcissina",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "range": {
+          "zh": "在日本多地繁殖，向南迁徙越冬。",
+          "en": "Breeds in much of Japan and migrates south for winter."
+        },
+        "habitat": {
+          "zh": "繁殖季多见于日本的山地林地。",
+          "en": "During the breeding season, found in wooded areas in the Japanese mountains."
+        },
+        "sources": [
+          "https://repository.naturalis.nl/pub/214679/TB06_001-143.pdf#page=66",
+          "https://ornithology.jp/materials/checklist/osj_checklist_4ed.pdf",
+          "https://commons.wikimedia.org/wiki/File:Fauna_japonica,_sive,_Descriptio_animalium,_quae_in_itinere_per_Japoniam,_jussu_et_auspiciis,_superiorum,_qui_summum_in_India_Batava_imperium_tenent,_suscepto,_annis_1823-1830_(IA_faunajaponicasi4sieb).pdf"
+        ],
+        "plate": {
+          "folio": "Fauna Japonica · Aves, pl. XVII C · Muscicapa narcissina",
+          "author": "C. J. Temminck & H. Schlegel (volume authors)",
+          "year": 1850,
+          "source": "https://commons.wikimedia.org/wiki/File:Fauna_japonica,_sive,_Descriptio_animalium,_quae_in_itinere_per_Japoniam,_jussu_et_auspiciis,_superiorum,_qui_summum_in_India_Batava_imperium_tenent,_suscepto,_annis_1823-1830_(IA_faunajaponicasi4sieb).pdf",
+          "original": "https://archive.org/details/faunajaponicasi4sieb/page/n198",
+          "license": "Public Domain",
+          "licenseSource": "https://commons.wikimedia.org/wiki/File:Fauna_japonica,_sive,_Descriptio_animalium,_quae_in_itinere_per_Japoniam,_jussu_et_auspiciis,_superiorum,_qui_summum_in_India_Batava_imperium_tenent,_suscepto,_annis_1823-1830_(IA_faunajaponicasi4sieb).pdf"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/ficedula_narcissina.jpg",
+        "sha256": "6d1cd8640a92f55a922836f065c328305690537b08b169b48241b5a982d44c39"
+      },
+      "recordings": [
+        {
+          "id": "xc528849",
+          "scientific": "Ficedula narcissina",
+          "english": "Narcissus Flycatcher",
+          "recordist": "Okamoto Keita Sin",
+          "rightsHolder": "Okamoto Keita Sin",
+          "source": "https://xeno-canto.org/528849",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc528849.mp3",
+          "sha256": "64d652ef5a2e103517ac563f0218f19dd5c4fcad4dda9171406cd768705abb87",
+          "spans": [
+            [
+              0.45,
+              0.905
+            ],
+            [
+              7.27,
+              7.905
+            ],
+            [
+              14.01,
+              14.685
+            ],
+            [
+              21.91,
+              23.545
+            ],
+            [
+              34.29,
+              34.945
+            ]
+          ]
+        },
+        {
+          "id": "xc528848",
+          "scientific": "Ficedula narcissina",
+          "english": "Narcissus Flycatcher",
+          "recordist": "Okamoto Keita Sin",
+          "rightsHolder": "Okamoto Keita Sin",
+          "source": "https://xeno-canto.org/528848",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc528848.mp3",
+          "sha256": "22dd95da05cd54f89aa88eb526edc94f53f0543cb2653d2424d39ae1a4f3b434",
+          "spans": [
+            [
+              1.09,
+              1.785
+            ],
+            [
+              15.33,
+              16.025
+            ],
+            [
+              31.21,
+              32.045
+            ],
+            [
+              32.33,
+              33.005
+            ],
+            [
+              36.61,
+              37.105
+            ]
+          ]
+        },
+        {
+          "id": "xc485571",
+          "scientific": "Ficedula narcissina",
+          "english": "Narcissus Flycatcher",
+          "recordist": "Amar-Singh HSS",
+          "rightsHolder": "Amar-Singh HSS",
+          "source": "https://xeno-canto.org/485571",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc485571.mp3",
+          "sha256": "e587ff28192889a688eae58c6fec4d20fdd8de55c8293066c7759836cae0955a",
+          "spans": [
+            [
+              21.31,
+              22.985
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "larvivora_akahige",
+      "scientific": "Larvivora akahige",
+      "chinese": "日本歌鸲",
+      "english": "Japanese Robin",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Larvivora akahige",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "range": {
+          "zh": "繁殖于日本列岛及附近岛屿，迁徙个体偶见于华南。",
+          "en": "Breeds in the Japanese archipelago and nearby islands, occasionally reaching southern China on migration."
+        },
+        "habitat": {
+          "zh": "常见于有林下植被的林地，迁徙期也可见于闭冠森林。",
+          "en": "Occurs in woodland with undergrowth and in closed-canopy woodland during migration."
+        },
+        "sources": [
+          "https://avifauna.hkbws.org.hk/species/0400/049200",
+          "https://ornithology.jp/materials/checklist/osj_checklist_4ed.pdf",
+          "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.424_-_Erithacus_akahige_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg"
+        ],
+        "plate": {
+          "folio": "Naturalis RMNH.ART.424 · Erithacus akahige",
+          "author": "Yūshi Ishizaki",
+          "year": "1817–1823",
+          "source": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.424_-_Erithacus_akahige_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
+          "original": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.424_-_Erithacus_akahige_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
+          "license": "Public Domain",
+          "licenseSource": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.424_-_Erithacus_akahige_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg"
+        }
+      },
+      "image": {
+        "path": "artifacts/v041/sources/plates/larvivora_akahige.jpg",
+        "sha256": "8b8f9c3df9571f8dab1c9400ac1d1b764aa4a9aae4e317c7cbafcc88d1c0243a"
+      },
+      "recordings": [
+        {
+          "id": "xc794336",
+          "scientific": "Larvivora akahige",
+          "english": "Japanese Robin",
+          "recordist": "Zhou Zhe 周哲",
+          "rightsHolder": "Zhou Zhe 周哲",
+          "source": "https://xeno-canto.org/794336",
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "type": "song",
+          "path": "artifacts/v041/sources/xc/xc794336.mp3",
+          "sha256": "5fc5ac611b8295e769154eacade531686fc821837d8e0949d3184e9961ab388e",
+          "spans": [
+            [
+              0.27,
+              1.665
+            ],
+            [
+              4.83,
+              5.985
+            ],
+            [
+              11.75,
+              12.885
+            ],
+            [
+              14.73,
+              16.165
+            ],
+            [
+              18.43,
+              19.485
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

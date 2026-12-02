@@ -5,9 +5,10 @@
   import { museumDeck, museumWords, nextExhibit, type Exhibit } from './museum';
   import type { Desktop, Settings } from './settings';
 
-  let { settings, clock, complete, desktop }: {
+  let { settings, clock, complete, desktop, mirror = false }: {
     settings: Settings; clock: string; complete: () => void;
-    desktop?: Pick<Desktop, 'lastMuseumExhibit' | 'rememberMuseumExhibit'>;
+    desktop?: Pick<Desktop, 'lastMuseumExhibit' | 'rememberMuseumExhibit' | 'currentMirrorExhibit' | 'onMirrorExhibit'>;
+    mirror?: boolean;
   } = $props();
   const transitionMs = 1500;
   let exhibit = $state.raw<Exhibit>();
@@ -18,34 +19,63 @@
   let audio: ForestAudio | undefined;
   let starting: Promise<ForestAudio> | undefined;
   const lifetime = new AbortController();
+  let pendingImages = 0;
+  let pendingTimers = 0;
   let primary: 'en' | 'zh' = $derived(settings.museumLanguage === 'en' ? 'en' : 'zh');
   let t = $derived(museumWords[primary]);
   let bilingual = $derived(settings.museumLanguage === 'both');
   let voice = $derived(exhibit && voiceSource(birds.find(({ id }) => id === exhibit?.synthesisId)!, settings.forestVoice, settings.museumCollection));
-  let facts = $derived(exhibit ? [
-    { key: 'range' as const, ...exhibit.range },
-    { key: 'habitat' as const, ...exhibit.habitat },
-    { key: 'activity' as const, ...exhibit.activity },
-    { key: 'voice' as const, ...exhibit.voice }
-  ].filter((fact) => fact[primary] || (bilingual && fact.en)) : []);
+  let facts = $derived.by(() => {
+    const fields: { key: 'range' | 'habitat' | 'activity' | 'voice'; zh?: string | null; en?: string | null }[] = exhibit ? [
+      { key: 'range', ...exhibit.range },
+      { key: 'habitat', ...exhibit.habitat },
+      { key: 'activity', ...exhibit.activity },
+      { key: 'voice', ...exhibit.voice }
+    ] : [];
+    return fields.filter((fact) => fact[primary] || (bilingual && fact.en));
+  });
 
   function pause(ms: number) {
     return new Promise<boolean>((resolve) => {
       if (lifetime.signal.aborted) { resolve(false); return; }
-      const cancel = () => { clearTimeout(timer); resolve(false); };
-      const timer = setTimeout(() => {
+      const finish = (elapsed: boolean) => {
+        clearTimeout(timer);
+        pendingTimers--;
         lifetime.signal.removeEventListener('abort', cancel);
-        resolve(true);
-      }, ms);
+        resolve(elapsed);
+      };
+      const cancel = () => finish(false);
+      const timer = setTimeout(() => finish(true), ms);
+      pendingTimers++;
       lifetime.signal.addEventListener('abort', cancel, { once: true });
     });
   }
 
-  async function decode(item: Exhibit) {
-    const image = new Image();
-    image.src = item.plate.file;
-    const decoded = await Promise.race([image.decode().then(() => true, () => false), pause(8000).then(() => false)]);
-    return decoded ? image : undefined;
+  function decode(item: Exhibit) {
+    return new Promise<boolean>((resolve) => {
+      if (lifetime.signal.aborted) { resolve(false); return; }
+      const image = new Image();
+      let settled = false;
+      const finish = (success: boolean) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        lifetime.signal.removeEventListener('abort', cancel);
+        pendingImages--;
+        if (!success) image.removeAttribute('src');
+        resolve(success);
+      };
+      const cancel = () => finish(false);
+      const timer = setTimeout(cancel, 8000);
+      pendingImages++;
+      lifetime.signal.addEventListener('abort', cancel, { once: true });
+      image.src = item.plate.file;
+      void image.decode().then(() => finish(true), cancel);
+    });
+  }
+
+  export function metrics() {
+    return { images: { visible: Number(Boolean(exhibit)), preload: pendingImages, timers: pendingTimers }, audio: audio?.metrics() };
   }
 
   export async function stop() {
@@ -156,6 +186,23 @@
   }
 
   onMount(() => {
+    if (mirror) {
+      const deck = museumDeck(settings);
+      let generation = 0;
+      const follow = (id: string) => {
+        const item = deck.find((candidate) => candidate.id === id);
+        if (!item) return;
+        const previous = ++generation;
+        void decode(item).then((loaded) => {
+          if (generation !== previous || lifetime.signal.aborted) return;
+          if (loaded) { exhibit = item; edition++; failure = ''; }
+          else failure = 'unavailable';
+        });
+      };
+      const unsubscribe = desktop?.onMirrorExhibit?.(follow);
+      void desktop?.currentMirrorExhibit?.().then((id) => { if (!generation && id) follow(id); }).catch(console.warn);
+      return () => { unsubscribe?.(); void stop(); };
+    }
     void rotate().catch((error) => { console.error('Museum rotation:', error); failure = 'unavailable'; void stop(); });
     let frame = 0;
     let last = 0;
@@ -216,7 +263,7 @@
           <cite>{exhibit.plate.folio}</cite>
           <span>{exhibit.plate.author} · {exhibit.plate.year}</span>
         </footer>
-        {#if settings.museumWave}<canvas bind:this={wave} width="420" height="34" aria-label={t.wave}></canvas>{/if}
+        {#if settings.museumWave && !mirror}<canvas bind:this={wave} width="420" height="34" aria-label={t.wave}></canvas>{/if}
       </section>
     </article>
   {/if}
@@ -244,9 +291,9 @@
   figure { margin: 0; min-width: 0; width: 100%; display: grid; place-items: center; }
   figure img { display: block; width: 100%; height: min(48vh, 580px); object-fit: contain; mix-blend-mode: multiply }
   .wide figure img { height: min(78vh, 1000px); }
-  .label { width: min(100%, 470px); text-align: center; }
+  .label { width: min(100%, 470px); min-width: 0; overflow-wrap: anywhere; text-align: center; }
   .wide .label { text-align: left; justify-self: start }
-  .classification { display: flex; justify-content: center; gap: 14px; color: #6d4d36; text-transform: uppercase; font-size: clamp(9px, 1.1vw, 12px); letter-spacing: .16em; }
+  .classification { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; color: #6d4d36; text-transform: uppercase; font-size: clamp(9px, 1.1vw, 12px); letter-spacing: .16em; }
   .wide .classification { justify-content: start }
   h1 { font-size: clamp(32px, 4.3vw, 67px); line-height: 1.08; font-weight: 500; margin: .27em 0 .05em; letter-spacing: -.015em; text-wrap: balance }
   .english { font-size: clamp(19px, 2.1vw, 31px); margin: 0 0 .35em; color: #5d4936 }

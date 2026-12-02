@@ -1,5 +1,5 @@
-const { app, BrowserWindow, dialog, ipcMain, Menu, nativeImage, net, powerMonitor, protocol, screen, session, Tray } = require('electron');
-const { readFileSync, writeFileSync, renameSync, existsSync } = require('node:fs');
+const { app, BrowserWindow, dialog, ipcMain, Menu, nativeImage, net, powerMonitor, protocol, screen, session, systemPreferences, Tray } = require('electron');
+const { readFileSync, writeFileSync, renameSync, existsSync, mkdirSync } = require('node:fs');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 
@@ -9,24 +9,42 @@ const words = require('../data/i18n.json');
 const forestDefaults = require('../data/forest-defaults.json');
 const museumDefaults = require('../data/museum-defaults.json');
 const { birds, exhibits, personalMuseum, recordings } = require('../data/catalog.generated.json');
+const personalMetadata = path.join(__dirname, '../data/personal-app.json');
+const personal = app.isPackaged && personalMuseum && existsSync(personalMetadata);
+const personalMac = personal && process.platform === 'darwin';
+if (personalMac) {
+  app.setName('Birdscape');
+  if (!app.commandLine.hasSwitch('user-data-dir')) {
+    const directory = path.join(app.getPath('appData'), 'Birdscape Personal');
+    mkdirSync(directory, { recursive: true, mode: 0o700 });
+    app.setPath('userData', directory);
+  }
+}
 const exhibitIds = new Set(exhibits.map((item) => item.id));
 const birdIds = new Set(birds.map((bird) => bird.id));
 const origin = 'birdscape://local';
 const build = path.resolve(__dirname, '../build');
-const defaults = { ...museumDefaults, ...forestDefaults, idleMinutes: 5, volume: 0.18, muted: false, density: 1, maxVoices: 2, clock: true, auto: true, language: "system", mode: "forest", minutes: 0, interval: 1, loudness: "enhanced", birdIds: [], soloBird: "parus_minor" };
+const defaults = { ...museumDefaults, ...forestDefaults, idleMinutes: 5, volume: 0.18, muted: false, density: 1, maxVoices: 2, clock: true, auto: true, language: "system", mode: "forest", minutes: 0, interval: 1, loudness: "enhanced", birdIds: [], soloBird: "parus_minor", saverDisplays: 'primary' };
 let settings = { ...defaults };
 let settingsPath;
 let settingsWindow;
 let saver;
+const mirrors = new Set();
+let currentExhibit;
 let lastMuseumExhibit;
 let tray;
 let locked = false;
 let sleeping = false;
+let displaysAsleep = false;
 let stopping = false;
+let quitting = false;
+let openSettingsAfterSaver = false;
+let menuOnly = false;
 let armedAt = Date.now();
 let inputTimer;
 let idleTimer;
 let saverArmed = false;
+const displaySubscriptions = [];
 const windowReadiness = new WeakMap();
 const trace = (...details) => { if (process.env.BIRDSCAPE_TRACE === "1") console.info(...details); };
 
@@ -50,6 +68,7 @@ function normalize(values) {
     maxVoices: Math.round(number('maxVoices', 1, 4)),
     clock: boolean('clock'),
     auto: boolean('auto'),
+    saverDisplays: values?.saverDisplays === 'all' ? 'all' : 'primary',
     language: ['system', 'zh', 'en'].includes(values?.language) ? values.language : defaults.language,
     mode: ['single', 'forest', 'dawn', 'quiet'].includes(values?.mode) ? values.mode : defaults.mode,
     minutes: [0, 15, 30, 60].includes(values?.minutes) ? values.minutes : defaults.minutes,
@@ -67,7 +86,7 @@ function normalize(values) {
     museumFavorites: Array.isArray(values?.museumFavorites) ? [...new Set(values.museumFavorites.filter((id) => exhibitIds.has(id)))] : [],
     museumInfo: boolean('museumInfo'),
     museumWave: boolean('museumWave'),
-    museumBrightness: number('museumBrightness', 0.55, 1),
+    museumBrightness: number('museumBrightness', 0.25, 1),
     forestScene: ['dawn', 'afternoon', 'valley', 'night', 'solo'].includes(values?.forestScene) ? values.forestScene : defaults.forestScene,
     forestVoice: Object.keys(recordings ?? {}).length && ['physical', 'sample', 'mixed'].includes(values?.forestVoice) ? values.forestVoice : defaults.forestVoice,
     forestActivity: ['hushed', 'natural', 'lively'].includes(values?.forestActivity) ? values.forestActivity : defaults.forestActivity,
@@ -121,7 +140,8 @@ function updateMenu() {
 }
 
 function loadWindow(window, kind, show) {
-  const url = origin + (kind === 'saver' ? '/?saver' : '/');
+  const mode = kind === 'mirror' ? '/?saver&mirror' : kind === 'saver' ? '/?saver' : '/';
+  const url = origin + mode + (kind === 'saver' && process.argv.includes('--birdscape-metrics') ? '&metrics' : '');
   const contents = window.webContents;
   let painted = false;
   let hydrated = false;
@@ -130,10 +150,10 @@ function loadWindow(window, kind, show) {
   function fail(reason) {
     if (window.isDestroyed()) return;
     console.error(`[${kind}] ${url}: ${reason}`);
-    saverArmed = false;
+    if (kind !== 'mirror') saverArmed = false;
     if (!contents.isDestroyed()) contents.setAudioMuted(true);
     window.destroy();
-    if (!locked && !sleeping) dialog.showErrorBox(labels().title, labels().startupError);
+    if (kind !== 'mirror' && !sessionBlocked()) dialog.showErrorBox(labels().title, labels().startupError);
   }
   function showWhenReady() {
     if (shown || !painted || !hydrated || window.isDestroyed()) return;
@@ -167,6 +187,16 @@ function loadWindow(window, kind, show) {
 }
 
 function showSettings() {
+  if (sessionBlocked()) return;
+  if (saver) {
+    openSettingsAfterSaver = true;
+    stopSaver();
+    return;
+  }
+  if (menuOnly) {
+    menuOnly = false;
+    void app.dock?.show().catch(console.warn);
+  }
   if (settingsWindow) {
     if (settingsWindow.isMinimized()) settingsWindow.restore();
     settingsWindow.focus();
@@ -187,10 +217,20 @@ function showSettings() {
   });
 }
 
+function sessionBlocked() {
+  return quitting || locked || sleeping || displaysAsleep || powerMonitor.getSystemIdleState(60) === 'locked';
+}
+
+function destroyMirrors() {
+  for (const window of mirrors) window.destroy();
+  mirrors.clear();
+}
+
 function stopSaver(immediate = false) {
   if (!saver) return;
   const window = saver;
   if (immediate) {
+    destroyMirrors();
     window.webContents.setAudioMuted(true);
     if (process.platform === 'darwin' && window.isSimpleFullScreen()) window.setSimpleFullScreen(false);
     window.destroy();
@@ -205,6 +245,7 @@ function stopSaver(immediate = false) {
 
 function finishSaver(window) {
   if (window.isDestroyed() || window.exitingFullscreen) return;
+  destroyMirrors();
   window.webContents.setAudioMuted(true);
   if (process.platform === 'darwin' && window.isSimpleFullScreen()) {
     window.setSimpleFullScreen(false);
@@ -220,26 +261,46 @@ function finishSaver(window) {
   window.setFullScreen(false);
 }
 
+function watchSaverInput(window) {
+  window.webContents.on('before-input-event', (event, input) => {
+    if (input.type !== 'keyDown') return;
+    event.preventDefault();
+    trace('Saver keyboard input', input.key);
+    stopSaver();
+  });
+}
+
+function coveringWindow(display) {
+  const window = createWindow({ ...display.bounds, frame: false, skipTaskbar: true,
+    enableLargerThanScreen: true, fullscreenable: false, resizable: false, movable: false });
+  window.setAlwaysOnTop(true, 'screen-saver');
+  return window;
+}
+
 function showSaver() {
-  if (!saverArmed || saver || locked || sleeping || powerMonitor.getSystemIdleState(60) === 'locked') return;
-  const bounds = screen.getDisplayNearestPoint(screen.getCursorScreenPoint()).bounds;
-  const window = createWindow({ ...bounds, frame: false, skipTaskbar: true });
+  if (!saverArmed || saver || sessionBlocked()) return;
+  const display = screen.getPrimaryDisplay();
+  const otherDisplays = settings.museum && settings.saverDisplays === 'all' ?
+    screen.getAllDisplays().filter((item) => item.id !== display.id) : [];
+  settingsWindow?.destroy();
+  currentExhibit = undefined;
+  const window = otherDisplays.length > 0 ? coveringWindow(display) :
+    createWindow({ ...display.bounds, frame: false, skipTaskbar: true });
   saver = window;
   window.on('closed', () => {
+    destroyMirrors();
     saver = undefined;
     stopping = false;
     clearInterval(inputTimer);
     inputTimer = undefined;
     armedAt = Date.now();
+    if (openSettingsAfterSaver) {
+      openSettingsAfterSaver = false;
+      showSettings();
+    }
   });
-  window.webContents.on('before-input-event', (event, input) => {
-    if (input.type !== 'keyDown') return;
-    event.preventDefault();
-    trace("Saver keyboard input", input.key);
-    stopSaver();
-  });
+  watchSaverInput(window);
   loadWindow(window, 'saver', () => {
-    settingsWindow?.close();
     const watchPointer = () => {
       if (inputTimer) return;
       const initial = screen.getCursorScreenPoint();
@@ -251,6 +312,18 @@ function showSaver() {
         }
       }, 100);
     };
+    if (otherDisplays.length) {
+      for (const screen of otherDisplays) {
+        const mirror = coveringWindow(screen);
+        mirrors.add(mirror);
+        mirror.once('closed', () => mirrors.delete(mirror));
+        watchSaverInput(mirror);
+        loadWindow(mirror, 'mirror', () => { if (!stopping) mirror.showInactive(); });
+      }
+      window.show();
+      watchPointer();
+      return;
+    }
     const fallback = process.platform === 'darwin' ? setTimeout(() => {
       if (window.isDestroyed() || stopping || window.isFullScreen()) return;
       // Some macOS sessions decline the Spaces transition for a newly opened saver.
@@ -267,6 +340,7 @@ function showSaver() {
 
 function stopForPower() {
   trace("Saver power or quit event");
+  openSettingsAfterSaver = false;
   stopSaver(true);
   if (settingsWindow) settingsWindow.destroy();
 }
@@ -277,6 +351,16 @@ function trusted(event, window) {
     event.senderFrame?.url.startsWith(origin + '/');
 }
 
+function mirrorSender(event) {
+  return [...mirrors].find((window) => trusted(event, window));
+}
+
+function loginState() {
+  if (!personalMac) return 'unavailable';
+  const { status, openAtLogin } = app.getLoginItemSettings();
+  return status === 'requires-approval' ? 'approval' : openAtLogin ? 'on' : 'off';
+}
+
 if (!app.requestSingleInstanceLock()) app.quit();
 else app.whenReady().then(() => {
   if (!existsSync(path.join(build, 'index.html'))) throw new Error('Run pnpm build before launching Birdscape.');
@@ -284,6 +368,13 @@ else app.whenReady().then(() => {
   if (existsSync(settingsPath)) {
     try { settings = normalize(JSON.parse(readFileSync(settingsPath, 'utf8'))); }
     catch (error) { console.error('Settings could not be read:', error); }
+  } else if (personalMac) {
+    try {
+      const { scope, settings: seed } = JSON.parse(readFileSync(personalMetadata, 'utf8'));
+      if (scope !== 'personal-local-only') throw new Error('Invalid personal settings scope');
+      settings = normalize({ ...defaults, museumCollection: 'all', forestVoice: 'mixed', museumDuration: 60, ...seed });
+      persistSettings(settings);
+    } catch (error) { console.error('Could not initialize personal settings:', error); }
   }
   function localAsset(request) {
     const url = new URL(request.url);
@@ -299,27 +390,34 @@ else app.whenReady().then(() => {
   session.defaultSession.webRequest.onBeforeRequest({ urls: ['http://*/*', 'https://*/*'] }, (_details, callback) => callback({ cancel: true }));
 
   ipcMain.handle('settings:language', (event) => {
-    if (!trusted(event, settingsWindow) && !trusted(event, saver)) throw new Error('Untrusted language request');
+    if (!trusted(event, settingsWindow) && !trusted(event, saver) && !mirrorSender(event)) throw new Error('Untrusted language request');
     return systemLanguage();
   });
   ipcMain.on('window:ready', (event, kind) => {
-    const window = kind === 'settings' ? settingsWindow : kind === 'saver' ? saver : undefined;
+    const window = kind === 'settings' ? settingsWindow : kind === 'saver' ? saver : kind === 'mirror' ? mirrorSender(event) : undefined;
     if (trusted(event, window)) windowReadiness.get(window)?.(kind);
   });
   ipcMain.handle('settings:load', (event) => {
-    if (!trusted(event, settingsWindow) && !trusted(event, saver)) throw new Error('Untrusted settings request');
+    if (!trusted(event, settingsWindow) && !trusted(event, saver) && !mirrorSender(event)) throw new Error('Untrusted settings request');
     return settings;
   });
   ipcMain.handle('settings:save', (event, values) => {
     if (!trusted(event, settingsWindow)) throw new Error('Untrusted settings change');
     const next = normalize(values);
-    writeFileSync(settingsPath + '.tmp', JSON.stringify(next, null, 2), { mode: 0o600 });
-    renameSync(settingsPath + '.tmp', settingsPath);
+    persistSettings(next);
     const languageChanged = next.language !== settings.language;
     settings = next;
     if (languageChanged) updateMenu();
     armedAt = Date.now();
     return settings;
+  });
+  ipcMain.handle('login:state', (event) => {
+    return trusted(event, settingsWindow) ? loginState() : 'unavailable';
+  });
+  ipcMain.handle('login:set', (event, open) => {
+    if (!personalMac || !trusted(event, settingsWindow) || typeof open !== 'boolean') throw new Error('Untrusted login item change');
+    app.setLoginItemSettings({ openAtLogin: open });
+    return loginState();
   });
   ipcMain.handle('saver:preview', (event) => {
     if (!trusted(event, settingsWindow)) throw new Error('Untrusted preview request');
@@ -331,13 +429,19 @@ else app.whenReady().then(() => {
     return lastMuseumExhibit;
   });
   ipcMain.on('museum:shown', (event, id) => {
-    if (trusted(event, saver) && exhibitIds.has(id)) lastMuseumExhibit = id;
+    if (!trusted(event, saver) || !exhibitIds.has(id)) return;
+    lastMuseumExhibit = currentExhibit = id;
+    for (const mirror of mirrors) mirror.webContents.send('museum:mirror', id);
+  });
+  ipcMain.handle('museum:mirror-current', (event) => {
+    if (!mirrorSender(event)) throw new Error('Untrusted mirror request');
+    return currentExhibit;
   });
   ipcMain.on('saver:dismiss', (event) => {
     if (trusted(event, saver)) {
       if (stopping) finishSaver(saver);
       else { trace("Saver pointer event"); stopSaver(); }
-    }
+    } else if (mirrorSender(event)) stopSaver();
   });
 
   const icon = nativeImage.createFromPath(path.join(__dirname, 'tray.png'));
@@ -352,8 +456,25 @@ else app.whenReady().then(() => {
   powerMonitor.on('unlock-screen', () => { locked = false; armedAt = Date.now(); });
   powerMonitor.on('suspend', () => { sleeping = true; stopForPower(); });
   powerMonitor.on('resume', () => { sleeping = false; armedAt = Date.now(); });
+  if (process.platform === 'darwin') {
+    displaySubscriptions.push(systemPreferences.subscribeWorkspaceNotification('NSWorkspaceScreensDidSleepNotification', () => {
+      displaysAsleep = true;
+      trace('[power] displays asleep');
+      stopForPower();
+    }), systemPreferences.subscribeWorkspaceNotification('NSWorkspaceScreensDidWakeNotification', () => {
+      displaysAsleep = false;
+      armedAt = Date.now();
+      trace('[power] displays awake');
+    }));
+  }
+  const displaysChanged = () => { if (saver) stopSaver(); };
+  screen.on('display-added', displaysChanged);
+  screen.on('display-removed', displaysChanged);
+  screen.on('display-metrics-changed', (_event, _display, changes) => {
+    if (changes.some((change) => ['bounds', 'scaleFactor', 'rotation'].includes(change))) displaysChanged();
+  });
   idleTimer = setInterval(() => {
-    if (powerMonitor.getSystemIdleState(60) === 'locked') { stopForPower(); return; }
+    if (sessionBlocked()) { if (saver || settingsWindow) stopForPower(); return; }
     const threshold = settings.idleMinutes * 60;
     if (!saverArmed || !settings.auto || saver || Date.now() - armedAt < threshold * 1000) return;
     const idleSeconds = powerMonitor.getSystemIdleTime();
@@ -362,10 +483,25 @@ else app.whenReady().then(() => {
       showSaver();
     }
   }, 1000);
-  app.on('activate', () => { if (!saver) showSettings(); });
-  app.on('second-instance', () => { if (!saver) showSettings(); });
-  showSettings();
+  menuOnly = personalMac && (app.commandLine.hasSwitch('menu-only') || app.getLoginItemSettings().wasOpenedAtLogin);
+  app.on('activate', () => { if (!menuOnly && !saver) showSettings(); });
+  app.on('second-instance', showSettings);
+  if (menuOnly) {
+    app.dock?.hide();
+    saverArmed = true;
+    armedAt = Date.now();
+  } else showSettings();
 }).catch((error) => { console.error(error); app.exit(1); });
 
+function persistSettings(value) {
+  writeFileSync(settingsPath + '.tmp', JSON.stringify(value, null, 2), { mode: 0o600 });
+  renameSync(settingsPath + '.tmp', settingsPath);
+}
+
 app.on('window-all-closed', () => {});
-app.on('before-quit', () => { clearInterval(idleTimer); stopForPower(); });
+app.on('before-quit', () => {
+  quitting = true;
+  clearInterval(idleTimer);
+  for (const id of displaySubscriptions) systemPreferences.unsubscribeWorkspaceNotification(id);
+  stopForPower();
+});

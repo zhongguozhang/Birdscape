@@ -79,7 +79,7 @@
     <label>{t.layout}<select bind:value={settings.museumLayout} onchange={save}>
       {#each layouts as layout}<option value={layout}>{t[layout]}</option>{/each}
     </select></label>
-    <label>{t.brightness}<input type="range" min="0.55" max="1" step="0.05" bind:value={settings.museumBrightness} oninput={save} /></label>
+    <label>{t.brightness}<input type="range" min="0.25" max="1" step="0.05" bind:value={settings.museumBrightness} oninput={save} /></label>
     <div class="checks">
       <label><input type="checkbox" bind:checked={settings.museumInfo} onchange={save} /> {t.detail}</label>
       <label><input type="checkbox" bind:checked={settings.museumWave} onchange={save} /> {t.wave}</label>

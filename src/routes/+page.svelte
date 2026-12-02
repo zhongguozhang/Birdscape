@@ -5,7 +5,7 @@
   import type { BirdscapeAudio } from '$lib/audio';
   import type { ForestAudio } from '$lib/forest';
   import forestWords from '../../data/forest-i18n.json';
-  import { defaults, words, type Desktop, type Language } from '$lib/settings';
+  import { defaults, words, type Desktop, type Language, type LoginState } from '$lib/settings';
   import { inCollection, type Bird } from '$lib/catalog';
   import { modes, type Mode } from '$lib/natural';
   import { loudness } from '$lib/output';
@@ -13,6 +13,10 @@
   let settings = $state({ ...defaults });
   let desktop = $state.raw<Desktop>();
   let saver = $state(false);
+  let mirror = $state(false);
+  let login = $state<LoginState>('unavailable');
+  let changingLogin = $state(false);
+  let loginFailed = $state(false);
   let running = $state(false);
   let busy = $state(false);
   let ready = $state(false);
@@ -151,10 +155,32 @@
     }
   }
 
+  async function loadLoginStatus() {
+    if (ready && !disposed && !saver && desktop?.loginStatus && !changingLogin) {
+      try { login = await desktop.loginStatus(); }
+      catch (cause) { console.warn('Login status:', cause); }
+    }
+  }
+
+  async function changeLogin(open: boolean) {
+    if (!desktop?.setLogin || changingLogin) return;
+    changingLogin = true;
+    loginFailed = false;
+    try {
+      login = await desktop.setLogin(open);
+      loginFailed = open ? login === 'off' : login === 'on' || login === 'approval';
+    } catch (cause) { console.error('Login setting:', cause); loginFailed = true; }
+    finally { changingLogin = false; }
+  }
+
   onMount(() => {
     deviceLanguage = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
     desktop = (window as Window & { birdscape?: Desktop }).birdscape;
-    saver = new URLSearchParams(location.search).has('saver');
+    const route = new URLSearchParams(location.search);
+    saver = route.has('saver');
+    mirror = saver && route.has('mirror');
+    const diagnosticWindow = window as Window & { birdscapeMetrics?: () => unknown };
+    if (saver && route.has('metrics')) diagnosticWindow.birdscapeMetrics = () => museum?.metrics();
     desktop?.onStop(() => {
       disposed = true;
       if (museum) void museum.stop().finally(() => desktop?.dismiss());
@@ -183,7 +209,8 @@
       if (desktop) {
         await new Promise<number>((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
         if (disposed) return;
-        desktop.ready(saver ? 'saver' : 'settings');
+        desktop.ready(mirror ? 'mirror' : saver ? 'saver' : 'settings');
+        void loadLoginStatus();
       }
 
       try {
@@ -198,14 +225,22 @@
         error = 'birdError';
         return;
       }
-      if (saver && !settings.museum) {
+      if (saver && !mirror && !settings.museum) {
         frame = requestAnimationFrame(draw);
         await start(true);
       }
     })();
 
     const samples = new Float32Array(512);
-    const updateClock = () => { clock = new Intl.DateTimeFormat(language, { hour: '2-digit', minute: '2-digit' }).format(new Date()); };
+    let clockLanguage = language;
+    let clockFormat = new Intl.DateTimeFormat(clockLanguage, { hour: '2-digit', minute: '2-digit' });
+    const updateClock = () => {
+      if (clockLanguage !== language) {
+        clockLanguage = language;
+        clockFormat = new Intl.DateTimeFormat(clockLanguage, { hour: '2-digit', minute: '2-digit' });
+      }
+      clock = clockFormat.format(new Date());
+    };
     updateClock();
     const clockTimer = setInterval(updateClock, 1000);
     let previous = '';
@@ -219,7 +254,10 @@
       if (!ctx) return;
       const width = canvas.width;
       const height = canvas.height;
-      const names = [...new Set(audio?.activeBirdIds ?? [])].map((id) => birdLabel(birds.find((bird) => bird.id === id)!, language));
+      const names = [...new Set(audio?.activeBirdIds ?? [])].flatMap((id) => {
+        const bird = catalogBirds.find((item) => item.id === id);
+        return bird ? [birdLabel(bird, language)] : [];
+      });
       const namesKey = names.join('|');
       if (previous !== namesKey) { previous = namesKey; singing = names; }
       if (paintedIdle && !names.length) return;
@@ -251,18 +289,19 @@
       disposed = true;
       clearInterval(clockTimer);
       cancelAnimationFrame(frame);
+      delete diagnosticWindow.birdscapeMetrics;
       void audio?.close().catch(console.error);
     };
   });
 </script>
 
-<svelte:window onkeydown={() => { if (saver) desktop?.dismiss(); }} onpointerdown={() => { if (saver) desktop?.dismiss(); }} onwheel={() => { if (saver) desktop?.dismiss(); }} />
+<svelte:window onfocus={loadLoginStatus} onkeydown={() => { if (saver) desktop?.dismiss(); }} onpointerdown={() => { if (saver) desktop?.dismiss(); }} onwheel={() => { if (saver) desktop?.dismiss(); }} />
 
 <svelte:head><title>{t.title}</title></svelte:head>
 
 <main class:saver class:museum-saver={saver && settings.museum}>
   {#if saver && settings.museum}
-    {#if ready}<Museum bind:this={museum} {settings} {clock} {desktop} complete={() => desktop?.dismiss()} />{/if}
+    {#if ready}<Museum bind:this={museum} {settings} {clock} {desktop} {mirror} complete={() => desktop?.dismiss()} />{/if}
   {:else}
   <div class="sound" class:hidden={!running && !saver && !error}>
     {#if saver && settings.clock}<time>{clock}</time>{/if}
@@ -289,6 +328,17 @@
       <div class="controls">
         <label>{t.language} <select bind:value={settings.language} onchange={save} disabled={!ready}><option value="system">{t.system}</option><option value="zh">{t.chinese}</option><option value="en">{t.english}</option></select></label>
         <label>{t.idle} <input type="number" min="1" max="120" bind:value={settings.idleMinutes} onchange={save} /></label>
+        {#if desktop && settings.museum}
+          <label>{t.displays} <select aria-label={t.displays} bind:value={settings.saverDisplays} onchange={save}>
+            <option value="primary">{t.primaryDisplay}</option><option value="all">{t.allDisplays}</option>
+          </select></label>
+        {/if}
+        {#if login !== 'unavailable'}
+          <label><input type="checkbox" checked={login === 'on' || login === 'approval'} disabled={changingLogin}
+            onchange={(event) => changeLogin(event.currentTarget.checked)} /> {t.loginAtLaunch}</label>
+          {#if login === 'approval'}<small role="status">{t.loginApproval}</small>{/if}
+          {#if loginFailed}<small role="status">{t.loginFailed}</small>{/if}
+        {/if}
         <label>{t.volume} <input type="range" min="0" max="1" step="0.01" bind:value={settings.volume} oninput={save} /></label>
         <label>{t.gain} <select bind:value={settings.loudness} onchange={save}>{#each loudness as option}<option value={option}>{t[option]}</option>{/each}</select></label>
         <label>{t.density} <input type="range" min="0.25" max="2.5" step="0.25" bind:value={settings.density} onchange={save} /></label>

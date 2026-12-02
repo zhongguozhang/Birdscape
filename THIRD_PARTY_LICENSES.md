@@ -1,5 +1,16 @@
 # 第三方许可审查
 
+## V0.4.2 本机应用及图标
+
+- macOS 图标采用 John Gould、Henry Constantine Richter 的《The Birds of Great Britain》卷二第 48 幅欧亚鸲（历史学名 `Erythaca rubecula`）。原图为公有领域。封装仅改变取景及图标边框。 [图标出处及制作记录](docs/BIRD_ICON.md)
+- 本机应用封装已审核的 21 个录音版，191 个 Opus 鸣句及对应的 44 条录音来源。`Contents/Resources/app/licenses/recordings.json` 附每条署名、许可证、裁剪及哈希。随应用保存 8 份个人合成包的来源文件和固定 Lyrebird 许可。Electron 与 Chromium 许可位于 `Contents/Resources`。
+- `scripts/package-personal.py` 仅接受已审核资源及其哈希，与公开 `scripts/package-release.py` 采用各自的资源白名单。公开打包仅接受 Distribution 数据。
+
+## V0.4.1 本机馆藏录音
+
+- 新版试听清单含 67 条原始录音及 281 段鸣句，正式本机包含 21 个录音版、44 条原始录音及 191 段鸣句，覆盖 CC0、CC BY、CC BY-SA 及 CC BY-NC-SA。保留每条源许可、署名和衍生边界。公开发行构建继续隔离录音与个人馆藏。 [逐种许可](COLLECTION_40_V041.md) · [候选来源和哈希](data/pilots/collection-v041.json)
+- 新图版来自已确认物种的历史馆藏，采用公版扫描。各图版的原作、档案与许可链接随候选计划保存。
+
 ## V0.4 本机录音及图版
 
 - 首批本机试听保留六条原始录音的录音者、权利人、原始链接、许可、原音哈希和每条鸣句裁切时间与哈希。三条英国图书馆录音为 CC BY-SA 4.0，黑顶林莺和珠颈斑鸠录音为 CC BY-SA 3.0，白头鹎录音为 CC0 1.0。剪辑保持相应源许可，独立本机使用。 [逐项归属](HYBRID_BIRDSCAPE.md) · 本机片段清单（`artifacts/v04/samples/manifest.json`）

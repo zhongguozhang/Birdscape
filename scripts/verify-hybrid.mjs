@@ -10,10 +10,13 @@ const duration = Number(process.argv[3] ?? 1800);
 const native = process.argv.includes('--native');
 const hero = process.argv.find((arg) => arg.startsWith('--hero='))?.slice('--hero='.length);
 const solo = process.argv.includes('--solo');
-const { stage } = JSON.parse(await readFile(join(output, 'hybrid-app.json')));
+const bundle = process.env.BIRDSCAPE_APP ? resolve(process.env.BIRDSCAPE_APP) : undefined;
+const stage = bundle ? join(bundle, 'Contents/Resources/app') : JSON.parse(await readFile(join(output, 'hybrid-app.json'))).stage;
+const { version } = JSON.parse(await readFile(join(stage, 'package.json')));
 const catalog = JSON.parse(await readFile(join(stage, 'data/catalog.generated.json')));
-const stays = mode === 'physical' ? ['turdus_merula', 'spilopelia_chinensis'] : mode === 'sample' ?
-  ['erithacus_rubecula', 'sitta_europaea'] : ['erithacus_rubecula', 'sitta_europaea', 'turdus_merula', 'spilopelia_chinensis'];
+const cycle = process.argv.find((arg) => arg.startsWith('--cycle='))?.slice('--cycle='.length).split(',');
+const stays = cycle ?? (mode === 'physical' ? ['turdus_merula', 'spilopelia_chinensis'] : mode === 'sample' ?
+  ['erithacus_rubecula', 'sitta_europaea'] : ['erithacus_rubecula', 'sitta_europaea', 'turdus_merula', 'spilopelia_chinensis']);
 const settings = { language: 'en', museumLanguage: 'both', auto: false, museum: true, museumCollection: 'all',
   museumOrder: native || hero ? 'fixed' : 'favorites', museumBird: hero ?? stays[0], museumFavorites: stays,
   museumDuration: 60, forestScene: solo ? 'solo' : 'dawn', forestVoice: mode, forestActivity: 'lively',
@@ -27,7 +30,7 @@ function instrument({ phrases, voices, settings, native }) {
   const audit = window.hybridAudit = { readings: 0, pcmNonfinite: 0, clipped: 0, peak: 0, signals: 0, recorded: 0, physical: 0,
     overlap: 0, mismatch: 0, maxLead: 0, maxSampleNodes: 0, liveSampleNodes: 0, decoded: {}, layers: [0, 0, 0],
     lastTime: 0, decodedMs: [], perSpecies: {}, panning: [0, 0], released: 0, closed: 0, contexts: 0,
-    activeSquares: 0, activeFrames: 0 };
+    activeSquares: 0, activeFrames: 0, decoding: 0, maxDecoding: 0 };
   if (!native && location.protocol === 'birdscape:') {
     window.birdscape = { ready() {}, async load() { return settings; }, async systemLanguage() { return 'en'; }, dismiss() {},
       async lastMuseumExhibit() {}, rememberMuseumExhibit() {}, onStop(callback) { window.stopHybridTest = callback; } };
@@ -54,7 +57,10 @@ function instrument({ phrases, voices, settings, native }) {
   AudioContext.prototype.decodeAudioData = async function (bytes) {
     const clip = encoded.get(bytes);
     const start = performance.now();
-    const audio = await decode.call(this, bytes);
+    if (clip) audit.maxDecoding = Math.max(audit.maxDecoding, ++audit.decoding);
+    let audio;
+    try { audio = await decode.call(this, bytes); }
+    finally { if (clip) audit.decoding--; }
     if (clip) {
       decoded.set(audio, clip);
       audit.decoded[`${clip.species}/${clip.id}`] = audio.length * audio.numberOfChannels * 4;
@@ -160,15 +166,15 @@ function instrument({ phrases, voices, settings, native }) {
 let app;
 try {
   await writeFile(join(userData, 'settings.json'), JSON.stringify(settings));
-  app = await _electron.launch({ executablePath: process.env.BIRDSCAPE_ELECTRON,
-    args: [stage, '--user-data-dir=' + userData] });
+  app = await _electron.launch({ executablePath: bundle ? join(bundle, 'Contents/MacOS/Birdscape') : process.env.BIRDSCAPE_ELECTRON,
+    args: [...(bundle ? ['--birdscape-metrics'] : [stage]), '--user-data-dir=' + userData] });
   app.process().stderr.on('data', (chunk) => process.stderr.write(chunk));
   await app.evaluate(({ app, session }, hidden) => {
     if (hidden) app.dock?.hide();
     app.on('browser-window-created', (_event, window) => window.webContents.setAudioMuted(true));
     session.defaultSession.enableNetworkEmulation({ offline: true });
   }, !native);
-  assert.equal(await app.evaluate(({ app }) => app.getVersion()), '0.4.0');
+  assert.equal(await app.evaluate(({ app }) => app.getVersion()), version);
   const first = await app.firstWindow();
   await first.getByRole('heading', { name: 'Birdscape', exact: true }).waitFor();
   await first.getByLabel('Birdsong source').waitFor();
@@ -186,13 +192,13 @@ try {
     void window.loadURL('about:blank');
   });
   const page = await opened;
-  if (!native) { await page.goto('birdscape://local/?saver'); await first.close(); }
+  if (!native) { await page.goto('birdscape://local/?saver' + (bundle ? '&metrics' : '')); await first.close(); }
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await page.waitForFunction(() => window.hybridAudit?.signals > 0, undefined, { timeout: 30_000 });
   if (native) {
     const full = await app.evaluate(async ({ BrowserWindow, screen }) => {
-      const window = BrowserWindow.getAllWindows().find((item) => item.webContents.getURL().endsWith('?saver'));
+      const window = BrowserWindow.getAllWindows().find((item) => item.webContents.getURL().startsWith('birdscape://local/?saver'));
       if (!window) return false;
       const isFull = () => !window.isDestroyed() && (window.isFullScreen() || window.isSimpleFullScreen());
       for (let i = 0; i < 40 && !isFull() && !window.isDestroyed(); i++) await new Promise((done) => setTimeout(done, 100));
@@ -203,6 +209,7 @@ try {
   }
   const cdp = await page.context().newCDPSession(page);
   const started = await page.evaluate(() => window.hybridAudit.lastTime);
+  const wallStart = Date.now();
   const seen = new Set();
   let latest;
   do {
@@ -210,19 +217,28 @@ try {
       const panel = document.querySelector('[data-exhibit]');
       const image = panel?.querySelector('img');
       return { ...window.hybridAudit, id: panel?.dataset.exhibit, voice: panel?.dataset.voiceSource,
-        label: panel?.querySelector('.latin').textContent, image: image?.getAttribute('src'), width: image?.naturalWidth };
+        label: panel?.querySelector('.latin').textContent, image: image?.getAttribute('src'), width: image?.naturalWidth,
+        owned: window.birdscapeMetrics?.() };
     });
     const exhibit = catalog.exhibits.find(({ id }) => id === latest.id);
     assert.ok(exhibit && latest.width > 0 && latest.image === exhibit.plate.file && latest.label === exhibit.scientific);
     assert.equal(latest.clipped + latest.pcmNonfinite + latest.mismatch, 0);
     assert.ok(latest.maxSampleNodes <= 8 && latest.maxLead <= 0.19);
+    assert.ok(latest.maxDecoding <= 3);
+    if (bundle) {
+      assert.equal(latest.owned?.images.visible, 1);
+      assert.ok(latest.owned.images.preload <= 1 && latest.owned.images.timers <= 1);
+      assert.ok(latest.owned.audio.voices <= 8 && latest.owned.audio.scheduled <= 128);
+      assert.ok((latest.owned.audio.cache?.bytes ?? 0) <= 12 * 1024 * 1024);
+    }
     assert.deepEqual(errors, []);
     seen.add(latest.id);
-    const metrics = await app.evaluate(({ app }) => app.getAppMetrics().map(({ type, memory, cpu }) => ({
-      type, rssKiB: memory.workingSetSize, cpu: cpu.percentCPUUsage
+    const metrics = await app.evaluate(({ app }) => app.getAppMetrics().map(({ pid, type, memory, cpu }) => ({
+      pid, type, rssKiB: memory.workingSetSize, cpu: cpu.percentCPUUsage
     })));
+    const memory = bundle ? await app.evaluate(() => process.getProcessMemoryInfo()) : undefined;
     const heap = await cdp.send('Runtime.getHeapUsage');
-    console.log(JSON.stringify({ seconds: latest.lastTime - started, latest, metrics, heap: heap.usedSize }));
+    console.log(JSON.stringify({ seconds: latest.lastTime - started, latest, metrics, memory, heap: heap.usedSize }));
     if (latest.lastTime - started >= duration) break;
     await new Promise((done) => setTimeout(done, duration >= 300 ? 12000 : 1000));
   } while (true);
@@ -233,6 +249,8 @@ try {
   if (mode === 'mixed' && !solo) assert.ok(latest.overlap > 0 && latest.panning[0] < 0 && latest.panning[1] > 0 && latest.layers.every((count) => count > 0));
   if (hero) assert.deepEqual([...seen], [hero]);
   else if (duration >= 300) assert.ok(stays.every((id) => seen.has(id)));
+  const wallSeconds = (Date.now() - wallStart) / 1000;
+  assert.ok(Math.abs(wallSeconds - (latest.lastTime - started)) < 20, 'Uninterrupted audio and wall clocks diverged');
   if (native) {
     const ended = page.waitForEvent('close');
     const fullscreen = await app.evaluate(({ BrowserWindow }) => {
@@ -247,9 +265,15 @@ try {
     await page.waitForFunction(() => window.hybridAudit.closed === 1 && window.hybridAudit.liveSampleNodes === 0);
     const final = await page.evaluate(() => window.hybridAudit);
     assert.equal(final.released, final.recorded);
+    if (bundle) {
+      const released = await page.evaluate(() => window.birdscapeMetrics());
+      assert.equal(released.audio.state, 'closed');
+      assert.equal(released.audio.nodes + released.audio.scheduled + released.images.preload + released.images.timers, 0);
+      assert.equal(released.audio.cache?.bytes ?? 0, 0);
+    }
     await app.evaluate(() => globalThis.hybridTestWindow.close());
   }
-  console.log(JSON.stringify({ result: 'PASS', mode, audioSeconds: latest.lastTime - started, seen: [...seen], native }));
+  console.log(JSON.stringify({ result: 'PASS', mode, audioSeconds: latest.lastTime - started, wallSeconds, seen: [...seen], native }));
 } finally {
   await app?.close();
   await rm(userData, { recursive: true, force: true });

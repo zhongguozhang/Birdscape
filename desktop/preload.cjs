@@ -5,9 +5,17 @@ contextBridge.exposeInMainWorld('birdscape', {
   systemLanguage: () => ipcRenderer.invoke('settings:language'),
   load: () => ipcRenderer.invoke('settings:load'),
   save: (settings) => ipcRenderer.invoke('settings:save', settings),
+  loginStatus: () => ipcRenderer.invoke('login:state'),
+  setLogin: (on) => ipcRenderer.invoke('login:set', on),
   preview: () => ipcRenderer.invoke('saver:preview'),
   lastMuseumExhibit: () => ipcRenderer.invoke('museum:last-exhibit'),
   rememberMuseumExhibit: (id) => ipcRenderer.send('museum:shown', id),
+  currentMirrorExhibit: () => ipcRenderer.invoke('museum:mirror-current'),
+  onMirrorExhibit: (callback) => {
+    const listener = (_event, id) => callback(id);
+    ipcRenderer.on('museum:mirror', listener);
+    return () => ipcRenderer.removeListener('museum:mirror', listener);
+  },
   dismiss: () => ipcRenderer.send('saver:dismiss'),
   onStop: (callback) => ipcRenderer.once('saver:stop', () => callback())
 });

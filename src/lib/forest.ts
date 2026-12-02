@@ -54,6 +54,7 @@ export class ForestAudio {
   private alternateBackground = false;
   private readonly regions: Regions;
   private readonly mode: VoiceMode;
+  private readonly activityPhase?: number;
   private readonly sampleBank?: SampleBank;
 
   private constructor(private readonly settings: Settings) {
@@ -61,6 +62,7 @@ export class ForestAudio {
     this.regions = settings.museumCollection === 'distribution' ? catalog.distributionRegions : catalog.regions;
     this.mode = settings.museumCollection === 'distribution' ? 'physical' : settings.forestVoice;
     if (this.mode !== 'physical') this.sampleBank = new SampleBank(this.context);
+    if (this.mode === 'mixed') this.activityPhase = Math.random() * Math.PI * 2;
   }
 
   static async create(settings: Settings) {
@@ -214,7 +216,8 @@ export class ForestAudio {
       const roster = Array.from({ length: profile.counts[i] }, (_, index) => pool[(index + offset) % pool.length]);
       layer.scene = new Soundscape(roster, { ...this.settings, mode: profile.mode, minutes: 0,
         density: this.settings.density * profile.density * activityDensity[activity] * (i ? 0.87 : 1),
-        maxVoices: caps[i], spatial: { pan: i ? 1.1 : 0.94, initialDelay: i ? 3.2 : 1.2, responseChance: responseChance[activity] } }, now, Math.random, this.voiceFor);
+        maxVoices: caps[i], spatial: { pan: i ? 1.1 : 0.94, initialDelay: i ? 3.2 : 1.2,
+          responseChance: responseChance[activity], activityPhase: this.activityPhase } }, now, Math.random, this.voiceFor);
       this.ramp(layer.envelope.gain, 1, 0.6);
     });
   }
@@ -267,6 +270,19 @@ export class ForestAudio {
     const now = this.context.currentTime;
     return this.layers.flatMap(({ active }) =>
       active.filter(({ start, end }) => start <= now && end > now).map(({ bird }) => bird));
+  }
+
+  metrics() {
+    const samples = this.layers.reduce((sum, layer) => sum + (layer.samples?.active ?? 0), 0);
+    const worklets = this.layers.reduce((sum, layer) => sum + (layer.synth?.activeNodes ?? 0), 0);
+    const running = this.context.state !== 'closed';
+    return {
+      state: this.context.state, cache: this.sampleBank?.metrics(), samples, worklets,
+      nodes: running ? 4 + Number(Boolean(this.room)) + this.layers.length * 4 + worklets + samples * 3 : 0,
+      voices: this.activeBirdIds.length,
+      scheduled: this.layers.reduce((sum, layer) => sum + layer.pending.length, 0),
+      scheduling: running && !this.closing
+    };
   }
 
   close() {

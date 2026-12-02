@@ -11,6 +11,10 @@ export class SampleBank {
 
   constructor(private readonly context: AudioContext) {}
 
+  metrics() {
+    return { buffers: this.cache.size, bytes: this.bytes, loading: this.loading.size };
+  }
+
   get(clip: SampleClip): AudioBuffer | 'unavailable' | undefined {
     const key = clip.path;
     if (this.lifetime.signal.aborted || this.failed.has(key)) return 'unavailable';
@@ -65,6 +69,8 @@ export class SampleBank {
 export class SamplePlayer {
   private readonly playing = new Map<AudioBufferSourceNode, () => void>();
   constructor(private readonly context: AudioContext, private readonly destination: AudioNode) {}
+
+  get active() { return this.playing.size; }
 
   play(buffer: AudioBuffer, start: number, level: number, pan: number) {
     const source = this.context.createBufferSource();

@@ -7,11 +7,12 @@ import { readCollections } from '../collections.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const output = resolve(root, process.env.BIRDSCAPE_DATA_OUTPUT ?? 'artifacts/v032');
+const source = resolve(root, process.env.BIRDSCAPE_DATA_SOURCE ?? output);
 const personal = process.argv.includes('--personal');
 const hybrid = process.argv.includes('--hybrid');
 assert.ok(!hybrid || personal, 'Use --personal --hybrid for the isolated recording collection');
-const options = personal ? { personalDirectory: join(output, 'personal-packs') } : { previewDirectory: join(output, 'private-packs') };
-if (hybrid) options.sampleManifest = join(output, 'samples/manifest.json');
+const options = personal ? { personalDirectory: join(source, 'personal-packs') } : { previewDirectory: join(source, 'private-packs') };
+if (hybrid) options.sampleManifest = join(source, 'samples/manifest.json');
 const preview = readCollections(undefined, undefined, options);
 assert.ok(personal || preview.birds.length > readCollections().birds.length, 'No validated experimental pack');
 mkdirSync(output, { recursive: true });
@@ -26,7 +27,8 @@ symlinkSync(join(root, 'node_modules'), join(stage, 'node_modules'));
 if (hybrid) {
   const packagePath = join(stage, 'package.json');
   const metadata = JSON.parse(readFileSync(packagePath, 'utf8'));
-  metadata.version = JSON.parse(readFileSync(options.sampleManifest, 'utf8')).version;
+  metadata.version = process.env.BIRDSCAPE_LOCAL_VERSION ?? JSON.parse(readFileSync(options.sampleManifest, 'utf8')).version;
+  assert.match(metadata.version, /^\d+\.\d+\.\d+$/);
   writeFileSync(packagePath, JSON.stringify(metadata, null, 2) + '\n');
 }
 const generator = await import(pathToFileURL(join(stage, 'scripts/collections.mjs')));

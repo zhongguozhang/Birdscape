@@ -20,6 +20,7 @@ export function createSyrinx(context: AudioContext, output: AudioNode) {
   let calibrated: AudioWorkletNode | undefined;
 
   return {
+    get activeNodes() { return calibrated ? 2 : 1; },
     note(message: NoteMessage) {
       if (!message.syllable.calibrated) {
         regular.port.postMessage(message);

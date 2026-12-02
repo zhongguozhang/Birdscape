@@ -72,21 +72,26 @@ def copy_asset(relative, destination):
     shutil.copyfile(ROOT / relative, target)
 
 
-def app_payload(destination, package):
+def app_files(destination, package, source=ROOT):
     destination.mkdir(parents=True)
     keys = ("name", "productName", "description", "version", "main", "license")
     (destination / "package.json").write_text(json.dumps({key: package[key] for key in keys}) + "\n", encoding="utf-8")
-    for name in ("main.cjs", "preload.cjs", "tray.png"):
-        copy_asset(f"desktop/{name}", destination)
-    for name in DATA_FILES:
-        copy_asset(f"data/{name}", destination)
+    files = [*(f"desktop/{name}" for name in ("main.cjs", "preload.cjs", "tray.png")),
+             *(f"data/{name}" for name in DATA_FILES),
+             *(f"vendor/lyrebird/{name}" for name in ("LICENSE", "NOTICE.md", "CITATION.cff"))]
+    for relative in files:
+        target = destination / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / relative, target)
     for name in PUBLIC_DOCS:
         copy_asset(name, destination)
-    for name in ("LICENSE", "NOTICE.md", "CITATION.cff"):
-        copy_asset(f"vendor/lyrebird/{name}", destination)
+    shutil.copytree(source / "build", destination / "build", ignore=shutil.ignore_patterns(".DS_Store", "*.map"))
+
+
+def app_payload(destination, package):
+    app_files(destination, package)
     for credits in (ROOT / "data/collections").glob("**/*credits.json"):
         copy_asset(credits.relative_to(ROOT), destination)
-    shutil.copytree(ROOT / "build", destination / "build", ignore=shutil.ignore_patterns(".DS_Store", "*.map"))
     for path in destination.rglob("*"):
         if path.name.startswith(".env") or path.suffix.lower() in MEDIA_SUFFIXES:
             raise ValueError(f"Unexpected release asset: {path.relative_to(destination)}")
@@ -99,11 +104,8 @@ def public_catalog():
     return len(catalog["birds"]), len(catalog["exhibits"])
 
 
-def package_mac(work, archive, output, package, arch):
+def mac_app(work, archive, app, package, arch, payload=app_payload, bundle_id=BUNDLE_ID, icon=None):
     run("ditto", "-x", "-k", str(archive), str(work))
-    volume = work / "image"
-    volume.mkdir()
-    app = volume / "Birdscape.app"
     (work / "Electron.app").rename(app)
     contents = app / "Contents"
     plist = contents / "Info.plist"
@@ -111,32 +113,42 @@ def package_mac(work, archive, output, package, arch):
     electron_binary = contents / "MacOS" / info["CFBundleExecutable"]
     executable = electron_binary.with_name("Birdscape")
     electron_binary.rename(executable)
-    info.update(CFBundleIdentifier=BUNDLE_ID, CFBundleDisplayName="Birdscape",
+    info.update(CFBundleIdentifier=bundle_id, CFBundleDisplayName="Birdscape",
                 CFBundleName="Birdscape", CFBundleExecutable=executable.name,
                 CFBundleShortVersionString=package["version"], CFBundleVersion=package["version"],
                 LSApplicationCategoryType="public.app-category.education")
     info.pop("ElectronAsarIntegrity", None)  # Applies to the replaced default_app.asar.
+    if icon:
+        info["CFBundleIconFile"] = "Birdscape.icns"
+        shutil.copyfile(icon, contents / "Resources/Birdscape.icns")
     plist.write_bytes(plistlib.dumps(info))
     for helper in (contents / "Frameworks").glob("Electron Helper*.app/Contents/Info.plist"):
         metadata = plistlib.loads(helper.read_bytes())
         metadata["CFBundleName"] = metadata["CFBundleName"].replace("Electron", "Birdscape", 1)
         metadata["CFBundleDisplayName"] = metadata["CFBundleName"]
-        metadata["CFBundleIdentifier"] = metadata["CFBundleIdentifier"].replace("com.github.Electron", BUNDLE_ID, 1)
+        metadata["CFBundleIdentifier"] = metadata["CFBundleIdentifier"].replace("com.github.Electron", bundle_id, 1)
         helper.write_bytes(plistlib.dumps(metadata))
     bundle_arch = subprocess.check_output(("lipo", "-archs", str(executable)), text=True).strip()
     if bundle_arch != {"arm64": "arm64", "x64": "x86_64"}[arch]:
         raise ValueError(f"Unexpected macOS architecture: {bundle_arch}")
     resources = contents / "Resources"
     (resources / "default_app.asar").unlink(missing_ok=True)
-    app_payload(resources / "app", package)
+    payload(resources / "app", package)
     for name in ("LICENSE", "LICENSES.chromium.html"):
         shutil.copyfile(work / name, resources / f"Electron-{name}")
     run("codesign", "--force", "--deep", "--sign", "-", str(app))
     run("codesign", "--verify", "--deep", "--strict", str(app))
+    return info["LSMinimumSystemVersion"]
+
+
+def package_mac(work, archive, output, package, arch):
+    volume = work / "image"
+    volume.mkdir()
+    minimum = mac_app(work, archive, volume / "Birdscape.app", package, arch)
     (volume / "Applications").symlink_to("/Applications", target_is_directory=True)
     run("hdiutil", "create", "-volname", f"Birdscape {package['version']}", "-format", "UDZO", "-srcfolder", str(volume), str(output))
     run("hdiutil", "verify", str(output))
-    return info["LSMinimumSystemVersion"]
+    return minimum
 
 
 def package_windows(work, archive, output, package):

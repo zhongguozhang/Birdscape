@@ -6,7 +6,7 @@ export { phraseFor, type Phrase } from './voice.ts';
 export const modes = ['single', 'forest', 'dawn', 'quiet'] as const;
 export type Mode = typeof modes[number];
 export type Phase = 'Resting' | 'Singing' | 'InterPhrasePause' | 'Listening' | 'InterBoutPause';
-export type Scene = { mode: Mode; density: number; interval: number; maxVoices: number; minutes: number; spatial?: { pan: number; initialDelay: number; responseChance?: number } };
+export type Scene = { mode: Mode; density: number; interval: number; maxVoices: number; minutes: number; spatial?: { pan: number; initialDelay: number; responseChance?: number; activityPhase?: number } };
 type Individual = {
   bird: Bird; voice: BirdVoice; phase: Phase; due: number; remaining: number;
   last?: string; pan: number; distance: number; harmonicScale: number;
@@ -66,7 +66,9 @@ export class Soundscape {
   tick(now: number, emit: (entry: Entry) => void, capacity = this.scene.maxVoices) {
     if (this.finished(now)) return;
     const profile = profiles[this.scene.mode];
-    const spacing = this.scene.interval / this.scene.density;
+    const phase = this.scene.spatial?.activityPhase;
+    const activity = phase === undefined ? 1 : 1 + 0.10 * Math.sin(now * Math.PI * 2 / 118 + phase);
+    const spacing = this.scene.interval / (this.scene.density * activity);
     for (const voice of this.individuals) {
       if (voice.phase !== 'Singing' || voice.due > now) continue;
       voice.phase = voice.remaining ? 'InterPhrasePause' : 'InterBoutPause';

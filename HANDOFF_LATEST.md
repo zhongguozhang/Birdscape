@@ -1,5 +1,17 @@
 # 最新交接
 
+## V0.4.2 本机独立 Mac 版
+
+双击 `artifacts/v042/Birdscape.app`。本机签名身份为 `org.birdscape.personal`，采用 ad-hoc 签名。原 V0.4.1 应用、个人配置和候选评价均保留。回退至 `561c204` 或双击 `artifacts/v041/打开V0.4.1鸟类博物馆.command`。 [本机使用及现场验收](docs/V042_PERSONAL_MAC.md)
+
+重建时先使用 `scripts/bird-data/stage.mjs --personal --hybrid`，指定 `BIRDSCAPE_DATA_SOURCE=artifacts/v041/approved`、`BIRDSCAPE_DATA_OUTPUT=artifacts/v042/staging` 与 `BIRDSCAPE_LOCAL_VERSION=0.4.2`。然后用 `python3 scripts/package-personal.py --settings artifacts/v041/personal-profile/settings.json --output /path/to/fresh/Birdscape.app` 打包至新的目的地。原始运行时和校验表由既有 Electron 缓存提供。测试原始采样位于 `artifacts/v042/`，测试脚本列于 [测试报告](TEST_REPORT.md)。
+
+最终签名版两小时报告为 `artifacts/v042/final-2h-summary.json`。音频缓存、调度及窗口退出验证通过。调试渲染进程内存时可对照 `memory-visual.ndjson`、`memory-physical.ndjson`、`memory-mixed.ndjson` 和 `native-footprint.ndjson`。真实锁屏、休眠唤醒、物理断网、注销登录和外接双屏仍按现场清单验收。
+
+## V0.4.1 Collection 40
+
+使用 `artifacts/v041/打开V0.4.1鸟类博物馆.command` 启动。本机集中试听页位于 `artifacts/v041/listening/index.html`。批量核入后正式馆藏有 41 个条目、40 幅图版。另有 9 种保留在试听页。逐种听评保存在 `artifacts/v041/hearing-all.json`。V0.4 回退点为 `956427b`，V0.3.5 为 `f110635`。 [逐种信息、许可及复跑](COLLECTION_40_V041.md)
+
 ## V0.4 混合鸟鸣博物馆
 
 本机从 `artifacts/v04/打开混合鸟鸣博物馆.command` 启动，运行配置独立。用户可在 `artifacts/v04/listening/index.html` 集中试听并导出评价。已有的 V0.3.5 个人精选包保留在原目录，源码回退点为 `f110635`。

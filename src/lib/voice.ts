@@ -59,6 +59,7 @@ export class SampleVoice implements BirdVoice {
   readonly speciesId: string;
   private pending?: SampleClip;
   private readonly unavailable = new Set<string>();
+  private readonly recent: string[] = [];
   private readonly clips: SampleClip[];
   private readonly decode: (clip: SampleClip) => AudioBuffer | 'unavailable' | undefined;
   constructor(speciesId: string, clips: SampleClip[], decode: (clip: SampleClip) => AudioBuffer | 'unavailable' | undefined) {
@@ -67,9 +68,11 @@ export class SampleVoice implements BirdVoice {
     this.decode = decode;
   }
 
-  phrase(last: string | undefined, random: Random): Phrase | undefined {
+  phrase(_last: string | undefined, random: Random): Phrase | undefined {
     const available = this.clips.filter((clip) => !this.unavailable.has(clip.id));
-    const pool = available.length > 1 ? available.filter((clip) => clip.id !== last) : available;
+    const recentCount = Math.min(3, Math.max(0, available.length - 1));
+    const recent = recentCount ? this.recent.slice(-recentCount) : [];
+    const pool = available.filter((clip) => !recent.includes(clip.id));
     if (!pool.length) return;
     this.pending ??= pool[Math.floor(random() * pool.length)];
     const clip = this.pending;
@@ -77,6 +80,8 @@ export class SampleVoice implements BirdVoice {
     if (buffer === undefined) return;
     this.pending = undefined;
     if (buffer === 'unavailable') { this.unavailable.add(clip.id); return; }
+    this.recent.push(clip.id);
+    if (this.recent.length > 3) this.recent.shift();
     return { song: { id: clip.id }, notes: [], duration: buffer.duration, sample: { clip, buffer } };
   }
 }
