@@ -8,7 +8,7 @@ if (process.platform === 'win32') app.setAppUserModelId('org.birdscape.desktop')
 const words = require('../data/i18n.json');
 const forestDefaults = require('../data/forest-defaults.json');
 const museumDefaults = require('../data/museum-defaults.json');
-const { birds, exhibits, personalMuseum } = require('../data/catalog.generated.json');
+const { birds, exhibits, personalMuseum, recordings } = require('../data/catalog.generated.json');
 const exhibitIds = new Set(exhibits.map((item) => item.id));
 const birdIds = new Set(birds.map((bird) => bird.id));
 const origin = 'birdscape://local';
@@ -69,6 +69,7 @@ function normalize(values) {
     museumWave: boolean('museumWave'),
     museumBrightness: number('museumBrightness', 0.55, 1),
     forestScene: ['dawn', 'afternoon', 'valley', 'night', 'solo'].includes(values?.forestScene) ? values.forestScene : defaults.forestScene,
+    forestVoice: Object.keys(recordings ?? {}).length && ['physical', 'sample', 'mixed'].includes(values?.forestVoice) ? values.forestVoice : defaults.forestVoice,
     forestActivity: ['hushed', 'natural', 'lively'].includes(values?.forestActivity) ? values.forestActivity : defaults.forestActivity,
     forestHero: number('forestHero', 0, 1),
     forestBackground: number('forestBackground', 0, 1),
@@ -191,6 +192,7 @@ function stopSaver(immediate = false) {
   const window = saver;
   if (immediate) {
     window.webContents.setAudioMuted(true);
+    if (process.platform === 'darwin' && window.isSimpleFullScreen()) window.setSimpleFullScreen(false);
     window.destroy();
     return;
   }
@@ -204,6 +206,11 @@ function stopSaver(immediate = false) {
 function finishSaver(window) {
   if (window.isDestroyed() || window.exitingFullscreen) return;
   window.webContents.setAudioMuted(true);
+  if (process.platform === 'darwin' && window.isSimpleFullScreen()) {
+    window.setSimpleFullScreen(false);
+    window.destroy();
+    return;
+  }
   if (!window.isFullScreen()) { window.destroy(); return; }
   window.exitingFullscreen = true;
   const close = () => { if (!window.isDestroyed()) window.destroy(); };
@@ -222,6 +229,7 @@ function showSaver() {
     saver = undefined;
     stopping = false;
     clearInterval(inputTimer);
+    inputTimer = undefined;
     armedAt = Date.now();
   });
   window.webContents.on('before-input-event', (event, input) => {
@@ -232,7 +240,8 @@ function showSaver() {
   });
   loadWindow(window, 'saver', () => {
     settingsWindow?.close();
-    window.once('enter-full-screen', () => {
+    const watchPointer = () => {
+      if (inputTimer) return;
       const initial = screen.getCursorScreenPoint();
       inputTimer = setInterval(() => {
         const cursor = screen.getCursorScreenPoint();
@@ -241,7 +250,16 @@ function showSaver() {
           stopSaver();
         }
       }, 100);
-    });
+    };
+    const fallback = process.platform === 'darwin' ? setTimeout(() => {
+      if (window.isDestroyed() || stopping || window.isFullScreen()) return;
+      // Some macOS sessions decline the Spaces transition for a newly opened saver.
+      window.setFullScreen(false);
+      window.setSimpleFullScreen(true);
+      if (window.isSimpleFullScreen()) watchPointer();
+    }, 1800) : undefined;
+    window.once('closed', () => clearTimeout(fallback));
+    window.once('enter-full-screen', () => { clearTimeout(fallback); watchPointer(); });
     window.show();
     window.setFullScreen(true);
   });

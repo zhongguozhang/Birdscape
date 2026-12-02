@@ -10,7 +10,7 @@ const collected = readCollections();
 const baselineIds = collected.manifests[0].species;
 assert.equal(baselineIds.length, 12);
 assert.equal(collected.birds.filter((bird) => baselineIds.includes(bird.id)).flatMap((bird) => bird.syllables).length, 44);
-assert.equal(collected.exhibits.filter((bird) => baselineIds.includes(bird.id)).length, 10);
+assert.equal(collected.exhibits.filter((bird) => baselineIds.includes(bird.id)).length, 11);
 assert.equal(collected.exhibits.filter((exhibit) => exhibit.id === exhibit.synthesisId).length, collected.exhibits.length);
 
 // An isolated fixture exercises the installer without making test birds available to the app.
@@ -48,7 +48,7 @@ try {
   writeManifest();
   const pack = readCollections(basePath, directory);
   assert.equal(pack.birds.length, 13);
-  assert.equal(pack.exhibits.length, 11);
+  assert.equal(pack.exhibits.length, 12);
   assert.deepEqual(pack.regions.test_region.night, [id]);
   assert.match(pack.exhibits.at(-1).plate.file, /^\/collection-assets\/test-pack-test_species-[a-f0-9]{12}\.webp$/);
   assert.equal(pack.copies.length, 1);

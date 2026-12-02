@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte';
   import type { ForestAudio } from './forest';
+  import { birds, recordings, voiceSource } from './catalog';
   import { museumDeck, museumWords, nextExhibit, type Exhibit } from './museum';
   import type { Desktop, Settings } from './settings';
 
@@ -20,6 +21,7 @@
   let primary: 'en' | 'zh' = $derived(settings.museumLanguage === 'en' ? 'en' : 'zh');
   let t = $derived(museumWords[primary]);
   let bilingual = $derived(settings.museumLanguage === 'both');
+  let voice = $derived(exhibit && voiceSource(birds.find(({ id }) => id === exhibit?.synthesisId)!, settings.forestVoice, settings.museumCollection));
   let facts = $derived(exhibit ? [
     { key: 'range' as const, ...exhibit.range },
     { key: 'habitat' as const, ...exhibit.habitat },
@@ -53,10 +55,10 @@
 
   async function play(item: Exhibit) {
     try {
-      const [{ ForestAudio }, { birds }] = await Promise.all([import('./forest'), import('./catalog')]);
+      const { ForestAudio } = await import('./forest');
       if (lifetime.signal.aborted) return;
       const bird = birds.find((candidate) => candidate.id === item.synthesisId && candidate.scientific === item.scientific);
-      if (!bird) throw new Error(`Missing synthesis voice for ${item.id}`);
+      if (!bird) throw new Error(`Missing catalog voice for ${item.id}`);
       if (!audio) {
         starting = ForestAudio.create(settings);
         const instance = await starting;
@@ -191,7 +193,7 @@
     {#if settings.clock}<time>{clock}</time>{/if}
   </header>
   {#if exhibit}
-    <article class:fading data-exhibit={exhibit.id} style:--drift={edition % 2 ? '0px' : '5px'}>
+    <article class:fading data-exhibit={exhibit.id} data-voice-source={voice} style:--drift={edition % 2 ? '0px' : '5px'}>
       <figure>
         <img src={exhibit.plate.file} alt={primary === 'zh' ? exhibit.chinese : exhibit.english} draggable="false" />
       </figure>
@@ -200,6 +202,7 @@
         <h1 lang={primary === 'zh' ? 'zh-CN' : 'en'}>{primary === 'zh' ? exhibit.chinese : exhibit.english}</h1>
         {#if bilingual}<p class="english" lang="en">{exhibit.english}</p>{/if}
         <p class="latin"><i>{exhibit.scientific}</i></p>
+        {#if voice}<p class="voice-source">{voice === 'sample' ? t.sampleVoice : t.physicalVoice}{#if voice === 'sample' && recordings[exhibit.id]?.trial} · {t.auditionVoice}{/if}</p>{/if}
         {#if settings.museumInfo && facts.length}
           <dl>
             {#each facts as fact (fact.key)}
@@ -248,6 +251,7 @@
   h1 { font-size: clamp(32px, 4.3vw, 67px); line-height: 1.08; font-weight: 500; margin: .27em 0 .05em; letter-spacing: -.015em; text-wrap: balance }
   .english { font-size: clamp(19px, 2.1vw, 31px); margin: 0 0 .35em; color: #5d4936 }
   .latin { font-size: clamp(16px, 1.7vw, 25px); color: #604b36; margin: .35em 0 .65em }
+  .voice-source { margin: -.3em 0 .8em; color: #675342; font-size: clamp(11px, 1.05vw, 14px) }
   dl { margin: 12px 0; text-align: left; display: grid; gap: 7px; }
   dl div { display: grid; grid-template-columns: minmax(64px, .27fr) 1fr; gap: 7px; }
   dt { font-size: clamp(11px, 1.25vw, 14px); color: #6d4d36; font-weight: 600; }

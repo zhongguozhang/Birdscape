@@ -1,29 +1,15 @@
 import type { Bird } from './catalog.ts';
+import { PhysicalVoice, type BirdVoice, type Phrase } from './voice.ts';
+
+export { phraseFor, type Phrase } from './voice.ts';
 
 export const modes = ['single', 'forest', 'dawn', 'quiet'] as const;
 export type Mode = typeof modes[number];
 export type Phase = 'Resting' | 'Singing' | 'InterPhrasePause' | 'Listening' | 'InterBoutPause';
-type Song = Bird['songs'][number];
-type Syllable = Bird['syllables'][number];
-export type Phrase = { song: Song; notes: { syllable: Syllable; offset: number }[]; duration: number };
-
-export function phraseFor(bird: Bird, song: Song, pace = 1, harmonicScale = 1): Phrase {
-  let duration = 0;
-  const notes = song.sequence.map((id, index) => {
-    const syllable = bird.syllables.find((item) => item.id === id)!;
-    const offset = duration;
-    duration += syllable.dur;
-    if (index < song.sequence.length - 1) duration += (song.gaps[index] ?? 0.06) * pace;
-    return { syllable: harmonicScale === 1 || syllable.harmonic === undefined ? syllable :
-      { ...syllable, harmonic: Math.min(1, syllable.harmonic * harmonicScale) }, offset };
-  });
-  return { song, notes, duration };
-}
-
 export type Scene = { mode: Mode; density: number; interval: number; maxVoices: number; minutes: number; spatial?: { pan: number; initialDelay: number; responseChance?: number } };
 type Individual = {
-  bird: Bird; phase: Phase; due: number; remaining: number;
-  last?: Song; pan: number; distance: number; harmonicScale: number;
+  bird: Bird; voice: BirdVoice; phase: Phase; due: number; remaining: number;
+  last?: string; pan: number; distance: number; harmonicScale: number;
   rhythm?: { phase: number; period: number; pace: number };
 };
 export type Entry = { bird: Bird; phrase: Phrase; start: number; gain: number; pan: number; boutStart: boolean };
@@ -41,7 +27,7 @@ export class Soundscape {
   private readonly random: () => number;
   private readonly start: number;
 
-  constructor(birds: Bird[], scene: Scene, start: number, random = Math.random) {
+  constructor(birds: Bird[], scene: Scene, start: number, random = Math.random, voiceFor = (bird: Bird): BirdVoice => new PhysicalVoice(bird)) {
     const clamp = (value: number, min: number, max: number, fallback: number) =>
       Number.isFinite(value) ? Math.max(min, Math.min(max, value)) : fallback;
     this.scene = { ...scene,
@@ -53,7 +39,7 @@ export class Soundscape {
     this.start = start;
     this.end = scene.minutes ? start + scene.minutes * 60 : Infinity;
     this.individuals = birds.map((bird, index) => ({
-      bird, phase: 'Resting', due: start + (scene.spatial?.initialDelay ?? 0) + (index === 0 ? 0 : this.between([1, scene.spatial ? 10 : 8])), remaining: 0,
+      bird, voice: voiceFor(bird), phase: 'Resting', due: start + (scene.spatial?.initialDelay ?? 0) + (index === 0 ? 0 : this.between([1, scene.spatial ? 10 : 8])), remaining: 0,
       pan: this.between([-0.75, 0.75]) * (scene.spatial?.pan ?? 1),
       harmonicScale: this.between([0.94, 1.06]),
       distance: Math.min(1, profiles[scene.mode].distance + this.between([-0.2, 0.2])),
@@ -94,30 +80,13 @@ export class Soundscape {
     for (const voice of ready) {
       if (singing >= Math.min(this.scene.maxVoices, capacity)) break;
       const boutStart = voice.remaining === 0;
-      if (boutStart) voice.remaining = Math.floor(this.between([profile.count[0], profile.count[1] + 1]));
-      const songs = voice.bird.songs.length > 1 ? voice.bird.songs.filter((song) => song !== voice.last) : voice.bird.songs;
-      const song = songs[Math.floor(this.random() * songs.length)];
-      const grammar = voice.bird.grammar;
-      let rendition = song;
-      if (grammar && this.random() < 0.4) {
-        const transitions: Record<string, Record<string, number>> = grammar.transitions;
-        const sequence = [grammar.start[Math.floor(this.random() * grammar.start.length)]];
-        while (sequence.length < song.sequence.length + 2) {
-          let roll = this.random();
-          const options = Object.entries(transitions[sequence.at(-1)!] ?? {});
-          const next = options.find(([, weight]) => (roll -= weight) <= 0)?.[0];
-          if (!next || next === 'end') break;
-          sequence.push(next);
-        }
-        if (sequence.length >= 4) rendition = { ...song, sequence,
-          gaps: sequence.slice(1).map((next, index) =>
-            grammar.gaps?.[`${sequence[index]}>${next}`] ?? song.gaps[index % song.gaps.length] ?? 0.06) };
-      }
-      const phrase = phraseFor(voice.bird, rendition, this.between([0.88, 1.16]), voice.harmonicScale);
+      const remaining = boutStart ? Math.floor(this.between([profile.count[0], profile.count[1] + 1])) : voice.remaining;
+      const phrase = voice.voice.phrase(voice.last, this.random, voice.harmonicScale);
+      if (!phrase) { voice.due = now + 0.12; continue; }
       const start = now + 0.045;
       if (start + phrase.duration > this.end) continue;
-      voice.last = song;
-      voice.remaining--;
+      voice.last = phrase.song.id;
+      voice.remaining = remaining - 1;
       voice.phase = 'Singing';
       voice.due = start + phrase.duration;
       singing++;

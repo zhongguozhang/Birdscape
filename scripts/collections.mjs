@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { addRecordedCollection } from './recorded-collection.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const basePath = resolve(root, 'data/collections/base.json');
@@ -129,8 +130,9 @@ function checkCuratedEvidence(bird, audit, fitted, typing, sources) {
   }
 }
 
-export function readCollections(base = basePath, directory = resolve(root, 'data/collections'), { previewDirectory, previewManifest, personalDirectory } = {}) {
+export function readCollections(base = basePath, directory = resolve(root, 'data/collections'), { previewDirectory, previewManifest, personalDirectory, sampleManifest } = {}) {
   assert.ok(!personalDirectory || !(previewDirectory || previewManifest), 'Choose personal playback or experimental preview');
+  assert.ok(!sampleManifest || personalDirectory, 'Recorded audition packs require an isolated Personal build');
   const previews = new Set(previewDirectory ? manifestsIn(previewDirectory) : []);
   if (previewManifest) previews.add(previewManifest);
   const personalPacks = new Set(personalDirectory && existsSync(personalDirectory) ? manifestsIn(personalDirectory) : []);
@@ -260,11 +262,12 @@ export function readCollections(base = basePath, directory = resolve(root, 'data
     }
     manifests.push(pack);
   }
-  return { birds, exhibits, copies, manifests, regions, distributionRegions, syrinxCalibration, personalSpecies };
+  const recordings = addRecordedCollection(sampleManifest, { birds, exhibits, copies, regions, personalSpecies }, localAsset);
+  return { birds, exhibits, copies, manifests, regions, distributionRegions, syrinxCalibration, personalSpecies, recordings };
 }
 
 export function buildCollections(options) {
-  const { birds, exhibits, copies, regions, distributionRegions, syrinxCalibration, personalSpecies } = readCollections(undefined, undefined, options);
+  const { birds, exhibits, copies, regions, distributionRegions, syrinxCalibration, personalSpecies, recordings } = readCollections(undefined, undefined, options);
   const assets = resolve(root, 'static/collection-assets');
   mkdirSync(assets, { recursive: true });
   const current = new Set(copies.map(({ name }) => name));
@@ -277,12 +280,12 @@ export function buildCollections(options) {
   const catalog = resolve(root, 'data/catalog.generated.json');
   const temporary = `${catalog}.${process.pid}.tmp`;
   const personalMuseum = Boolean(options?.personalDirectory);
-  writeFileSync(temporary, JSON.stringify({ birds, exhibits, regions, distributionRegions, syrinxCalibration, personalMuseum, personalSpecies }) + '\n');
+  writeFileSync(temporary, JSON.stringify({ birds, exhibits, regions, distributionRegions, syrinxCalibration, personalMuseum, personalSpecies, recordings }) + '\n');
   renameSync(temporary, catalog);
   for (const file of readdirSync(assets)) {
-    if (!current.has(file) && /-[a-f0-9]{12}\.(webp|jpe?g|png)$/.test(file)) rmSync(resolve(assets, file), { force: true });
+    if (!current.has(file) && /-[a-f0-9]{12}\.(webp|jpe?g|png|ogg)$/.test(file)) rmSync(resolve(assets, file), { force: true });
   }
-  console.log(`Verified offline collection: ${birds.length} synthesizable entries, ${exhibits.length} exhibits`);
+  console.log(`Verified offline collection: ${birds.filter((bird) => bird.songs.length).length} synthesizable entries, ${Object.keys(recordings).length} recorded voices, ${exhibits.length} exhibits`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) buildCollections();

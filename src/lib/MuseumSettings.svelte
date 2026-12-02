@@ -1,5 +1,6 @@
 <script lang="ts">
   import { collectionExhibits, museumWords, personalMuseum, type MuseumPreferences } from './museum';
+  import { hasRecordings } from './catalog';
   import type { Language } from './settings';
   import type { ForestPreferences } from './forest';
   import forestWords from '../../data/forest-i18n.json';
@@ -11,7 +12,7 @@
   const orders = ['sequence', 'random', 'favorites', 'fixed'] as const;
   const layouts = ['auto', 'center', 'wide'] as const;
   let t = $derived(museumWords[language]);
-  let exhibits = $derived(collectionExhibits(settings.museumCollection));
+  let exhibits = $derived(collectionExhibits(settings.museumCollection, settings.forestVoice));
 </script>
 
 <fieldset>
@@ -27,6 +28,16 @@
         </select>
       </label>
       {#if !exhibits.length}<small class="wide">{t.empty}</small>{/if}
+    {/if}
+    {#if hasRecordings && settings.museumCollection !== 'distribution'}
+      <label class="wide">{forest.voiceMode}
+        <select aria-label={forest.voiceMode} bind:value={settings.forestVoice} onchange={save}>
+          <option value="physical">{forest.physicalMode}</option>
+          <option value="sample">{forest.sampleMode}</option>
+          <option value="mixed">{forest.mixedMode}</option>
+        </select>
+      </label>
+      <small class="wide">{forest.voiceNote}</small>
     {/if}
     <label>{forest.scene}
       <select bind:value={settings.forestScene} onchange={save}>

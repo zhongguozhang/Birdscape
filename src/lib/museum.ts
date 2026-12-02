@@ -1,5 +1,5 @@
 import catalog from '../../data/catalog.generated.json';
-import { personalSpecies } from './catalog';
+import { birds, inCollection, type VoiceMode } from './catalog';
 
 export const exhibits = catalog.exhibits;
 export const personalMuseum = catalog.personalMuseum;
@@ -28,7 +28,8 @@ export const museumWords = {
   auto: '自动适配', center: '居中', wide: '左右', detail: '显示科普信息', wave: '实时声波',
   brightness: '图谱亮度', seconds: '秒', minutes: '分钟', favoritesHint: '收藏为空时按顺序展示全部。',
   range: '分布', habitat: '栖息环境', activity: '活动', voice: '鸣叫', archive: '馆藏图谱',
-  unavailable: '本地图谱无法加载。', audioError: '鸟鸣音频无法启动。'
+  unavailable: '本地图谱无法加载。', audioError: '鸟鸣音频无法启动。',
+  physicalVoice: '实时合成鸟鸣', sampleVoice: '真实鸟鸣录音', auditionVoice: '本机试听'
  },
  en: {
   title: 'Bird Museum', enable: 'Use the museum screensaver', bird: 'Fixed species', favorites: 'Favorites',
@@ -38,17 +39,18 @@ export const museumWords = {
   auto: 'Automatic', center: 'Centered', wide: 'Side by side', detail: 'Show species notes', wave: 'Live waveform',
   brightness: 'Plate brightness', seconds: 'sec', minutes: 'min', favoritesHint: 'An empty favorites list shows the full collection in order.',
   range: 'Range', habitat: 'Habitat', activity: 'Activity', voice: 'Voice', archive: 'Plate archive',
-  unavailable: 'The local plates could not load.', audioError: 'Birdsong audio could not start.'
+  unavailable: 'The local plates could not load.', audioError: 'Birdsong audio could not start.',
+  physicalVoice: 'Live synthesized birdsong', sampleVoice: 'Field-recorded birdsong', auditionVoice: 'Local audition'
  }
 } as const;
 
-export function collectionExhibits(collection: MuseumPreferences['museumCollection']) {
-  if (collection === 'all' && personalMuseum) return exhibits;
-  return exhibits.filter(({ id }) => personalSpecies.has(id) === (collection === 'personal'));
+export function collectionExhibits(collection: MuseumPreferences['museumCollection'], mode: VoiceMode = 'physical') {
+  const allowed = new Set(birds.filter((bird) => inCollection(bird, collection, mode)).map(({ id }) => id));
+  return exhibits.filter(({ id }) => allowed.has(id));
 }
 
-export function museumDeck(settings: MuseumPreferences) {
-  const available = collectionExhibits(settings.museumCollection);
+export function museumDeck(settings: MuseumPreferences & { forestVoice?: VoiceMode }) {
+  const available = collectionExhibits(settings.museumCollection, settings.forestVoice);
   if (!available.length) return available;
   if (settings.museumOrder === 'fixed') {
     return [available.find((item) => item.id === settings.museumBird) ?? available[0]];

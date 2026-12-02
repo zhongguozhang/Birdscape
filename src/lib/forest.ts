@@ -1,14 +1,17 @@
 import catalog from '../../data/catalog.generated.json';
-import { birds, type Bird } from './catalog';
+import { birds, recordings, voiceSource, type Bird, type VoiceMode } from './catalog';
 import { Soundscape, type Entry, type Mode } from './natural';
 import { limiterCurve, type Loudness } from './output';
 import type { Settings } from './settings';
 import { createSyrinx, loadSyrinx } from './syrinx';
+import { SampleBank, SamplePlayer } from './samples';
+import { PhysicalVoice, SampleVoice } from './voice';
 
 export const forestScenes = ['dawn', 'afternoon', 'valley', 'night', 'solo'] as const;
 export type ForestPreferences = {
   forestScene: typeof forestScenes[number]; forestHero: number; forestBackground: number;
   forestDepth: number; forestVoices: number; forestActivity: 'hushed' | 'natural' | 'lively';
+  forestVoice: VoiceMode;
 };
 type MixSettings = Pick<Settings, 'volume' | 'muted' | 'loudness' | 'forestHero' | 'forestBackground' | 'forestDepth'>;
 type Note = { when: number; syllable: Bird['syllables'][number]; gain: number; pan: number };
@@ -50,16 +53,21 @@ export class ForestAudio {
   private foreground = false;
   private alternateBackground = false;
   private readonly regions: Regions;
+  private readonly mode: VoiceMode;
+  private readonly sampleBank?: SampleBank;
 
   private constructor(private readonly settings: Settings) {
     this.mixing = settings;
     this.regions = settings.museumCollection === 'distribution' ? catalog.distributionRegions : catalog.regions;
+    this.mode = settings.museumCollection === 'distribution' ? 'physical' : settings.forestVoice;
+    if (this.mode !== 'physical') this.sampleBank = new SampleBank(this.context);
   }
 
   static async create(settings: Settings) {
     const audio = new ForestAudio(settings);
     try {
-      await loadSyrinx(audio.context);
+      if (audio.mode === 'sample') await audio.context.resume();
+      else await loadSyrinx(audio.context);
       audio.connect();
       return audio;
     } catch (error) {
@@ -99,7 +107,8 @@ export class ForestAudio {
 
   private layer() {
     const filter = this.context.createBiquadFilter();
-    const synth = createSyrinx(this.context, filter);
+    const synth = this.mode === 'sample' ? undefined : createSyrinx(this.context, filter);
+    const samples = this.sampleBank ? new SamplePlayer(this.context, filter) : undefined;
     filter.type = 'lowpass';
     filter.Q.value = 0.707;
     const dry = this.context.createGain();
@@ -108,7 +117,7 @@ export class ForestAudio {
     envelope.gain.value = 0;
     filter.connect(envelope).connect(dry).connect(this.master);
     if (this.room) envelope.connect(send).connect(this.room);
-    return { synth, filter, dry, send, envelope, pending: [] as Note[], scene: undefined as Soundscape | undefined,
+    return { synth, samples, filter, dry, send, envelope, pending: [] as Note[], scene: undefined as Soundscape | undefined,
       active: [] as { bird: string; start: number; end: number }[] };
   }
 
@@ -132,7 +141,7 @@ export class ForestAudio {
     this.layers.forEach((layer, i) => {
       this.ramp(layer.dry.gain, dry[i], 0.18);
       this.ramp(layer.filter.frequency, cutoffs[i], 0.18);
-      this.ramp(layer.send.gain, dry[i] * wet[i] * depth, 0.18);
+      this.ramp(layer.send.gain, dry[i] * wet[i] * depth * (this.mode === 'physical' ? 1 : 0.35), 0.18);
     });
   }
 
@@ -153,10 +162,11 @@ export class ForestAudio {
 
   setHero(bird: Bird) {
     if (this.closing) return;
+    if (!voiceSource(bird, this.mode, this.settings.museumCollection)) throw new Error(`Voice unavailable for ${bird.id}`);
     const now = this.context.currentTime;
     this.reset(this.layers[0]);
     this.layers[0].scene = new Soundscape([bird], { ...this.settings, mode: 'single', minutes: 0,
-      maxVoices: 1, spatial: { pan: 0.26, initialDelay: 0.15 } }, now);
+      maxVoices: 1, spatial: { pan: 0.26, initialDelay: 0.15 } }, now, Math.random, this.voiceFor);
     this.ramp(this.layers[0].envelope.gain, 1, this.foreground ? 0.65 : 0.25);
     this.foreground = true;
     if (this.settings.forestScene === 'solo') return;
@@ -177,8 +187,12 @@ export class ForestAudio {
     layer.scene = undefined;
     layer.pending = [];
     layer.active = [];
-    layer.synth.reset();
+    layer.synth?.reset();
+    layer.samples?.stop();
   }
+
+  private voiceFor = (bird: Bird) => voiceSource(bird, this.mode, this.settings.museumCollection) === 'sample'
+    ? new SampleVoice(bird.id, recordings[bird.id].clips, (clip) => this.sampleBank!.get(clip)) : new PhysicalVoice(bird);
 
   private populate(region: string | undefined, now: number) {
     this.region = region;
@@ -189,17 +203,18 @@ export class ForestAudio {
     const activity = this.settings.forestActivity;
     const caps = activity === 'lively' ? [3, 4] : activity === 'hushed' ? [1, 1] : [middleCap, this.settings.forestVoices - 1 - middleCap];
     const group = region ? this.regions[region] : undefined;
-    const pool = group?.[scene === 'dawn' ? 'day' : scene] ?? [];
+    const pool = (group?.[scene === 'dawn' ? 'day' : scene] ?? []).flatMap((id) => {
+      const bird = birds.find((candidate) => candidate.id === id);
+      return bird && voiceSource(bird, this.mode, this.settings.museumCollection) ? [bird] : [];
+    });
     this.layers.slice(1).forEach((layer, i) => {
       this.reset(layer);
       if (!pool.length) return;
       const offset = Math.floor(Math.random() * pool.length);
-      const roster = Array.from({ length: profile.counts[i] }, (_, index) =>
-        birds.find((candidate) => candidate.id === pool[(index + offset) % pool.length])!
-      );
+      const roster = Array.from({ length: profile.counts[i] }, (_, index) => pool[(index + offset) % pool.length]);
       layer.scene = new Soundscape(roster, { ...this.settings, mode: profile.mode, minutes: 0,
         density: this.settings.density * profile.density * activityDensity[activity] * (i ? 0.87 : 1),
-        maxVoices: caps[i], spatial: { pan: i ? 1.1 : 0.94, initialDelay: i ? 3.2 : 1.2, responseChance: responseChance[activity] } }, now);
+        maxVoices: caps[i], spatial: { pan: i ? 1.1 : 0.94, initialDelay: i ? 3.2 : 1.2, responseChance: responseChance[activity] } }, now, Math.random, this.voiceFor);
       this.ramp(layer.envelope.gain, 1, 0.6);
     });
   }
@@ -231,13 +246,16 @@ export class ForestAudio {
       }, companion?.active.length ? 0 : undefined);
       layer.pending = layer.pending.filter((note) => {
         if (note.when > now + 0.18) return true;
-        if (note.when >= now - 0.05) layer.synth.note({ ...note, type: 'note' });
+        if (note.when >= now - 0.05) layer.synth?.note({ ...note, type: 'note' });
         return false;
       });
     }
   }
 
   private enqueue(layer: Layer, { bird, phrase, gain, pan, start }: Entry) {
+    if (phrase.sample) {
+      layer.samples!.play(phrase.sample.buffer, start, phrase.sample.clip.gain * gain, pan);
+    }
     const correction = bird.gainCorrection;
     for (const { syllable, offset } of phrase.notes) {
       layer.pending.push({ when: start + offset, syllable, gain: 0.65 * correction * gain, pan });
@@ -270,8 +288,10 @@ export class ForestAudio {
     }
     for (const layer of this.layers) {
       layer.active = [];
-      layer.synth.close();
+      layer.synth?.close();
+      layer.samples?.stop();
     }
+    this.sampleBank?.close();
     this.layers.length = 0;
     await this.context.close();
   }

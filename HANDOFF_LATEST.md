@@ -1,5 +1,11 @@
 # 最新交接
 
+## V0.4 混合鸟鸣博物馆
+
+本机从 `artifacts/v04/打开混合鸟鸣博物馆.command` 启动，运行配置独立。用户可在 `artifacts/v04/listening/index.html` 集中试听并导出评价。已有的 V0.3.5 个人精选包保留在原目录，源码回退点为 `f110635`。
+
+后续以 `artifacts/v04/samples/manifest.json` 里已试听的版本指纹与用户回复核对入库。五种新录音和珠颈斑鸠录音版待核入。运行与来源见 [V0.4 说明](HYBRID_BIRDSCAPE.md)。
+
 ## V0.3.5 批量个人馆藏
 
 在已准备个人馆藏的本机工作区，双击 `artifacts/v035/打开个人馆藏.command`。含珠颈斑鸠，共 8 个 Personal 包。默认个人配置为「全部馆藏」、随机、60 秒。全部 23 个候选可从本机 `artifacts/v035/listening/index.html` 访问。完整听审存档保存在本机 `artifacts/v035/user-hearing.json`。导入和核查方式见 [批量馆藏](BATCH_COLLECTION.md)。

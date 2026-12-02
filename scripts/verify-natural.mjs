@@ -5,6 +5,7 @@ import inventory from '../vendor/lyrebird/data/inventory.json' with { type: 'jso
 import { readCollections } from './collections.mjs';
 import words from '../data/i18n.json' with { type: 'json' };
 import { Soundscape, modes } from '../src/lib/natural.ts';
+import { PhysicalVoice, SampleVoice } from '../src/lib/voice.ts';
 import { softLimit } from '../src/lib/output.ts';
 
 assert.deepEqual(Object.keys(words.zh).sort(), Object.keys(words.en).sort());
@@ -78,6 +79,33 @@ assert.ok(run('forest', 19, 2).length < forest.length);
 assert.ok(run('quiet', 19).length < forest.length);
 assert.ok(new Set(run('single', 19).map((event) => event.motif)).size > 1);
 run('dawn', 21, 0.5, 4);
+
+const recorded = { ...official[0], id: 'recorded_voice_fixture', songs: [], syllables: [] };
+const takes = ['a', 'b', 'c'].map((id) => ({ id, path: `/${id}.ogg`, duration: 0.6, gain: 1, callType: 'call' }));
+for (const maxVoices of [1, 2, 4]) {
+  const scene = { mode: 'dawn', density: 2.5, interval: 0.5, maxVoices, minutes: 2,
+    spatial: { initialDelay: 0, pan: 1 } };
+  const engine = new Soundscape([recorded, ...official.slice(0, 4)], scene, 0, seeded(19), (bird) =>
+    bird.id === recorded.id ? new SampleVoice(bird.id, takes, ({ duration }) => ({ duration })) : new PhysicalVoice(bird));
+  let active = [];
+  let lastTake;
+  let overlap = false;
+  for (let frame = 0; frame < 2_400; frame++) {
+    engine.tick(frame / 20, ({ phrase, start }) => {
+      active = active.filter(({ end }) => end > start);
+      const sample = !!phrase.sample;
+      active.push({ end: start + phrase.duration, sample });
+      assert.ok(active.length <= maxVoices);
+      overlap ||= active.some((voice) => voice.sample) && active.some((voice) => !voice.sample);
+      if (sample) {
+        assert.notEqual(phrase.sample.clip.id, lastTake);
+        lastTake = phrase.sample.clip.id;
+      }
+    });
+  }
+  assert.ok(lastTake);
+  assert.equal(overlap, maxVoices > 1);
+}
 for (const sample of [-4, -1, -0.5, 0, 0.5, 1, 4]) {
   const limited = softLimit(sample);
   assert.ok(Math.abs(limited) < 0.95);

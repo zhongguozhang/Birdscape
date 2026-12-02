@@ -1,5 +1,10 @@
 {
   "zh": {
+    "voiceMode": "鸟鸣来源",
+    "physicalMode": "纯物理合成",
+    "sampleMode": "纯真实鸣句",
+    "mixedMode": "混合自然森林",
+    "voiceNote": "本机试听。录音版只展示有真实鸣句的鸟；混合版优先保留已有的实时合成主角。",
     "scene": "森林声景",
     "dawn": "清晨森林",
     "afternoon": "林间午后",
@@ -20,6 +25,11 @@
     "lively": "热闹森林"
   },
   "en": {
+    "voiceMode": "Birdsong source",
+    "physicalMode": "Physical synthesis",
+    "sampleMode": "Recorded phrases",
+    "mixedMode": "Mixed forest",
+    "voiceNote": "Local audition. Recorded mode shows species with field phrases. Mixed mode keeps the existing synthesized lead where available.",
     "scene": "Forest soundscape",
     "dawn": "Dawn forest",
     "afternoon": "Woodland afternoon",

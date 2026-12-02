@@ -1,4 +1,5 @@
 import catalog from '../../data/catalog.generated.json';
+import type { SampleClip } from './voice';
 
 type Grammar = { start: string[]; transitions: Record<string, Record<string, number>>; gaps?: Record<string, number> };
 type Note = { id: string; dur: number; level: number; contour: number[][]; harmonic?: number; calibrated?: boolean };
@@ -10,6 +11,26 @@ export type Bird = {
 // Collection generation checks the manifest and every note before emitting this file.
 export const birds = catalog.birds as Bird[];
 export const personalSpecies = new Set<string>(catalog.personalSpecies);
+export const recordings: Record<string, { clips: SampleClip[]; trial: boolean }> = catalog.recordings;
+export const hasRecordings = Object.keys(recordings).length > 0;
+export type VoiceMode = 'physical' | 'sample' | 'mixed';
+
+export function voiceSource(bird: Bird, mode: VoiceMode, collection: 'distribution' | 'personal' | 'all') {
+  const physical = bird.songs.length > 0;
+  if (collection === 'distribution') return physical ? 'physical' : undefined;
+  const recording = recordings[bird.id];
+  const sample = !!recording && (collection === 'all' || !recording.trial);
+  if (mode === 'sample') return sample ? 'sample' : undefined;
+  if (physical) return 'physical';
+  if (mode === 'mixed' && sample) return 'sample';
+}
+
+export function inCollection(bird: Bird, collection: 'distribution' | 'personal' | 'all', mode: VoiceMode) {
+  const source = voiceSource(bird, mode, collection);
+  if (!source) return false;
+  const local = personalSpecies.has(bird.id) || !bird.songs.length;
+  return collection === 'all' || local === (collection === 'personal');
+}
 
 export function birdLabel(bird: Bird, language: 'zh' | 'en') {
   const english = bird.names?.english || bird.common;

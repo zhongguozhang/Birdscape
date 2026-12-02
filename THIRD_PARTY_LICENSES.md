@@ -1,5 +1,11 @@
 # 第三方许可审查
 
+## V0.4 本机录音及图版
+
+- 首批本机试听保留六条原始录音的录音者、权利人、原始链接、许可、原音哈希和每条鸣句裁切时间与哈希。三条英国图书馆录音为 CC BY-SA 4.0，黑顶林莺和珠颈斑鸠录音为 CC BY-SA 3.0，白头鹎录音为 CC0 1.0。剪辑保持相应源许可，独立本机使用。 [逐项归属](HYBRID_BIRDSCAPE.md) · 本机片段清单（`artifacts/v04/samples/manifest.json`）
+- 五幅首批录音图版使用已核对的 Gould 公版画。十姐妹采用 Kuwagata Keisai 的 1789 年木版画原图，藏品号 JP534，Public Domain。物种映射由原藏品标题和 MAK 同题作品的学名支持。 [The Met 许可及藏品](https://www.metmuseum.org/art/collection/search/36985) · [MAK 学名记录](https://sammlung.mak.at/en/collect/bengalese-finch-and-peony_196005)
+- 常规构建没有真实鸣句数据。录音和 Personal 产物有独立本机构建入口，公开发行脚本会拒绝带这些资源的构建。
+
 ## V0.3.5 本机精选包
 
 新增七个个人使用包采用逐条核实的直接录音。白胸翡翠原件为 CC BY 4.0，其余六个均为 CC BY-NC 4.0。保留对应录音作者、原件地址、许可证和改编记录。原录音存于本机试听目录。黑枕黄鹂及杂色山雀配公有领域图谱。红耳鹎和鹊鸲新增独立试制素材分别为 CC BY-SA 4.0 和 CC BY-SA 3.0，范围为本机试验。公开分发仍按独立流程核查。 [逐项来源](data/pilots/personal-review-v035.json) · [补充录音归属](data/pilots/batch-source-review-v035.json) · [CC BY 4.0 法律文本](https://creativecommons.org/licenses/by/4.0/legalcode.en) · [CC BY-NC 4.0 法律文本](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en)

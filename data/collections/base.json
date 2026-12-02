@@ -28,11 +28,11 @@
     },
     "names": {
       "path": "data/bird-names.json",
-      "sha256": "1a65c29a9f6a0eef0fea1df91d5f2cff898f27cbbb023c3f6f52b91e0d34823e"
+      "sha256": "69d02da23b2429e5454b2a69b395d43cb6bdc6e7189ab0c01dc90a80b3689dca"
     },
     "exhibits": {
       "path": "data/museum.json",
-      "sha256": "992e6eded02d6ea9b636ce62d2fa15a0c9ff12b276d2da663e263e10e961dd67"
+      "sha256": "9f3ebf6bfbaff43902ebf5f5e2610ca449ad686bae455a12cd6adf634e74f2cf"
     },
     "calibration": {
       "path": "data/calibration.json",
@@ -87,6 +87,10 @@
     "zosterops_japonicus": {
       "path": "static/museum/zosterops_japonicus.jpg",
       "sha256": "d34ec195bebe0c7b617e7229aa621f286e6da103a858a68b236e4613d834cb84"
+    },
+    "lonchura_striata": {
+      "path": "static/museum/lonchura_striata.jpg",
+      "sha256": "5dbe7da075705c140458fa2b9e4356b31fc612c7fbaf82f383afee4d6afb4f58"
     }
   }
 }

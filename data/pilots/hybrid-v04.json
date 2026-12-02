@@ -1,0 +1,44 @@
+{
+  "version": "0.4.0",
+  "species": {
+    "erithacus_rubecula": {
+      "region": "europe", "scenes": ["day", "afternoon", "valley"], "family": "Muscicapidae",
+      "range": {"zh": "广布于欧洲，在英国和爱尔兰很常见。", "en": "Widespread in Europe, including Britain and Ireland."},
+      "habitat": {"zh": "常见于落叶林、灌丛和庭园。", "en": "Deciduous woodland, scrub and gardens."},
+      "source": "https://www.bto.org/learn/about-birds/birdfacts/robin"
+    },
+    "sylvia_atricapilla": {
+      "region": "europe", "scenes": ["day", "afternoon"], "family": "Sylviidae",
+      "range": {"zh": "见于欧洲多地，在不列颠的繁殖范围已向北扩展。", "en": "Occurs across much of Europe, with a northward breeding expansion in Britain."},
+      "habitat": {"zh": "多见于有浓密林下植被的落叶林及灌丛。", "en": "Deciduous woodland and scrub with dense undergrowth."},
+      "source": "https://www.bto.org/learn/about-birds/birdfacts/blackcap"
+    },
+    "sitta_europaea": {
+      "region": "europe", "scenes": ["day", "afternoon"], "family": "Sittidae",
+      "range": {"zh": "广布欧亚，在英国主要见于英格兰和威尔士等地。", "en": "Widespread across Eurasia. The British range includes England and Wales."},
+      "habitat": {"zh": "常见于有成熟树木的落叶林。", "en": "Deciduous woodland with mature trees."},
+      "source": "https://www.bto.org/learn/about-birds/birdfacts/nuthatch"
+    },
+    "phylloscopus_collybita": {
+      "region": "europe", "scenes": ["day", "afternoon", "valley"], "family": "Phylloscopidae",
+      "range": {"zh": "在欧洲多地繁殖，英国的繁殖范围已扩展至苏格兰部分地区。", "en": "Breeds across much of Europe, including parts of Scotland in the expanded British range."},
+      "habitat": {"zh": "偏好落叶林和灌丛，也见于公园和庭园。", "en": "Deciduous woodland and scrub, also parks and gardens."},
+      "source": "https://www.bto.org/learn/about-birds/birdfacts/chiffchaff"
+    },
+    "pycnonotus_sinensis": {
+      "region": "east_asia_gardens", "scenes": ["day", "afternoon"], "family": "Pycnonotidae",
+      "range": {"zh": "见于中国中东部和南部、越南北部及朝鲜半岛部分地区。", "en": "Central, eastern and southern China, northern Vietnam and parts of the Korean Peninsula."},
+      "habitat": {"zh": "林地、灌丛、农田和城市公园。", "en": "Woodland, scrub, farmland and urban parks."},
+      "source": "https://avifauna.hkbws.org.hk/species/0290/035900",
+      "recording": {
+        "id": "commons-light-vented-kaohsiung", "scientific": "Pycnonotus sinensis", "english": "Light-vented Bulbul", "recordist": "The Nature Box", "rightsHolder": "The Nature Box",
+        "source": "https://commons.wikimedia.org/wiki/File:Pycnonotus_sinensis_call.ogg", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "type": "call",
+        "path": "artifacts/v033/references/light-vented-bulbul.ogg", "spans": [[0.05,1.18],[1.52,2.03],[2.55,3.54],[8.42,9.40]]
+      },
+      "chinese": "白头鹎"
+    },
+    "spilopelia_chinensis": {
+      "region": "east_asia_gardens", "scenes": ["day", "afternoon"]
+    }
+  }
+}

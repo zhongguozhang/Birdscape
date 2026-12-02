@@ -457,5 +457,46 @@
         "en": "Plate XXII and page 57 identify Zosterops japonicus from Japan."
       }
     }
+  },
+  {
+    "id": "lonchura_striata",
+    "synthesisId": "lonchura_striata",
+    "scientific": "Lonchura striata domestica",
+    "english": "Bengalese finch",
+    "chinese": "十姐妹",
+    "historical": "Jūshimatsu",
+    "order": "Passeriformes",
+    "family": "Estrildidae",
+    "range": {
+      "zh": "家养型。此馆藏采用日本江户时期的记载。",
+      "en": "Domesticated form. This print documents an Edo-period Japanese example."
+    },
+    "habitat": {
+      "zh": "家养鸟舍。",
+      "en": "Captive aviaries."
+    },
+    "sources": [
+      "https://www.metmuseum.org/art/collection/search/36985",
+      "https://sammlung.mak.at/en/collect/bengalese-finch-and-peony_196005",
+      "https://escholarship.org/content/qt6n46h63h/qt6n46h63h.pdf"
+    ],
+    "plate": {
+      "title": "Jūshimatsu (Begalee or a society finch)",
+      "author": "Kuwagata Keisai",
+      "year": 1789,
+      "folio": "Jūshimatsu · The Metropolitan Museum of Art",
+      "plate": "JP534",
+      "source": "https://www.metmuseum.org/art/collection/search/36985",
+      "scan": "https://www.metmuseum.org/art/collection/search/36985",
+      "original": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/36985/133950/main-image",
+      "download": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/36985/133950/main-image",
+      "file": "/museum/lonchura_striata.jpg",
+      "license": "Public Domain",
+      "licenseSource": "https://www.metmuseum.org/art/collection/search/36985",
+      "mapping": {
+        "zh": "大都会艺术博物馆将刻本题名 Jūshimatsu 识别为十姐妹。维也纳应用艺术博物馆另有同名原作，标注学名 Lonchura striata domestica。",
+        "en": "The Met identifies Jūshimatsu as the Bengalese finch. MAK identifies the same Japanese bird name as Lonchura striata domestica in another historical work."
+      }
+    }
   }
 ]

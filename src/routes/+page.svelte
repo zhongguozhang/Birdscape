@@ -6,7 +6,7 @@
   import type { ForestAudio } from '$lib/forest';
   import forestWords from '../../data/forest-i18n.json';
   import { defaults, words, type Desktop, type Language } from '$lib/settings';
-  import type { Bird } from '$lib/catalog';
+  import { inCollection, type Bird } from '$lib/catalog';
   import { modes, type Mode } from '$lib/natural';
   import { loudness } from '$lib/output';
 
@@ -20,13 +20,17 @@
   let error = $state<'' | 'error' | 'settingsError' | 'birdError' | 'audioError'>('');
   let catalogBirds = $state.raw<Bird[]>([]);
   let personalBirdIds = $state.raw<Set<string>>(new Set());
-  let birds = $derived(catalogBirds.filter(({ id }) => settings.museumCollection !== 'distribution' || !personalBirdIds.has(id)));
+  let birds = $derived(catalogBirds.filter(({ id, songs }) => songs.length && (settings.museumCollection !== 'distribution' || !personalBirdIds.has(id))));
   let birdLabel = $state<typeof import('$lib/catalog').birdLabel>((bird) => bird.common);
   let deviceLanguage = $state<Language>('zh');
   let language = $derived(settings.language === 'system' ? deviceLanguage : settings.language);
   let t = $derived(words[language]);
   const comparisons = ['museumOld', 'livingSolo', 'livingForest', 'original', 'boosted', 'solo', 'scene'] as const;
   let comparison = $state<typeof comparisons[number]>('livingForest');
+  let forestComparison = $derived(comparison === 'livingSolo' || comparison === 'livingForest');
+  let auditionBirds = $derived(forestComparison ? catalogBirds.filter((bird) =>
+    inCollection(bird, settings.museumCollection, settings.forestVoice)) : birds);
+  let auditionBird = $derived(auditionBirds.find(({ id }) => id === settings.soloBird) ?? auditionBirds[0]);
   let listening = $derived({ ...t, ...forestWords[language] });
   $effect(() => { document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en'; });
   let clock = $state('');
@@ -38,19 +42,20 @@
   let auditionOutput: 'original' | 'boosted' | 'natural' = 'boosted';
 
   async function start(ambient: boolean) {
-    if (busy || disposed || !birds.length) return;
+    if (busy || disposed || (ambient ? !birds.length : !auditionBird)) return;
     busy = true;
     error = '';
     try {
       await audio?.close();
-      if (!ambient && (comparison === 'livingSolo' || comparison === 'livingForest')) {
+      if (!ambient && forestComparison) {
+        const bird = auditionBird;
         const { ForestAudio } = await import('$lib/forest');
         if (disposed) return;
         const instance = await ForestAudio.create({ ...settings, forestScene: comparison === 'livingSolo' ? 'solo' :
           settings.forestScene === 'solo' ? 'dawn' : settings.forestScene });
         audio = instance;
         if (disposed) { await instance.close(); return; }
-        instance.setHero(birds.find((bird) => bird.id === settings.soloBird) ?? birds[0]);
+        instance.setHero(bird);
         instance.finishAfter(settings.minutes, () => {
           if (audio === instance) {
             audio = undefined;
@@ -89,7 +94,7 @@
             if (saver) desktop?.dismiss();
           }
         });
-      } else instance.playBird(settings.soloBird, settings.maxVoices, true);
+      } else instance.playBird(auditionBird.id, settings.maxVoices, true);
       running = true;
     } catch (cause) {
       console.error('Birdsong audio:', cause instanceof Error ? cause.name + ': ' + cause.message : String(cause));
@@ -300,14 +305,14 @@
       </div>
       <div class="actions audition">
         <label>{t.bird}
-          <select bind:value={settings.soloBird} onchange={save}>
-            {#each birds as bird (bird.id)}<option value={bird.id}>{birdLabel(bird, language)}</option>{/each}
+          <select value={auditionBird?.id} onchange={(event) => { settings.soloBird = event.currentTarget.value; void save(); }}>
+            {#each auditionBirds as bird (bird.id)}<option value={bird.id}>{birdLabel(bird, language)}</option>{/each}
           </select>
         </label>
         <label>{t.compare}
           <select bind:value={comparison}>{#each comparisons as option}<option value={option}>{listening[option]}</option>{/each}</select>
         </label>
-        <button onclick={() => start(false)} disabled={!ready || busy || !birds.length}>{t.play}</button>
+        <button onclick={() => start(false)} disabled={!ready || busy || !auditionBird}>{t.play}</button>
         {#if running}<button onclick={stop} disabled={busy}>{t.stop}</button>{/if}
       </div>
     </section>

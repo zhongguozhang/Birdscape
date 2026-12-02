@@ -94,7 +94,7 @@ def app_payload(destination, package):
 
 def public_catalog():
     catalog = json.loads((ROOT / "data/catalog.generated.json").read_text())
-    if catalog["personalMuseum"] or catalog["personalSpecies"]:
+    if catalog["personalMuseum"] or catalog["personalSpecies"] or catalog.get("recordings"):
         raise ValueError("Only the public Distribution catalog can be packaged")
     return len(catalog["birds"]), len(catalog["exhibits"])
 

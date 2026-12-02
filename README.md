@@ -1,22 +1,34 @@
 # Birdscape · 鸟境
 
-Birdscape 1.0 是一款离线鸟类博物馆屏保，结合历史科学图谱、双语展签和实时合成鸟鸣。正式版有 13 个可合成鸟鸣条目和 11 幅匹配图谱。
+[简体中文](#简体中文) · [English](#english) · [下载 / Downloads](#下载与使用--downloads)
 
-Birdscape is an offline birdsong museum screensaver for macOS and Windows. It pairs historical scientific illustrations and bilingual exhibit labels with live birdsong synthesis.
+## 简体中文
 
-## 下载与使用
+鸟境是 macOS 和 Windows 上的离线鸟类博物馆屏保。它将历史鸟类图谱、中英双语展签与实时合成鸟鸣放在同一场展览里。近景主角的鸣声随图谱一起切换，中景与远景的鸟鸣构成空间声景。
 
-在 GitHub Releases 下载对应文件，并按使用说明安装和设置。 [下载 Birdscape 1.0](https://github.com/zhongguozhang/Birdscape/releases/tag/v1.0.0) · [使用说明](docs/USER_GUIDE.md)
+- **可下载的 Birdscape 1.0.0** 支持 Apple Silicon Mac、Intel Mac 和 Windows x64，包含 13 个可合成鸟鸣条目和 11 幅匹配图谱。
+- **最新主分支**新增一幅与原有十姐妹合成鸟鸣匹配的公版图版，并加入本机混合试听功能，可比较纯合成、纯录音鸣句和混合森林。首批五种新录音物种已可在准备好素材的本机工作区试听，馆藏准入待听感确认。 [开发记录](HYBRID_BIRDSCAPE.md)
 
-| 系统 | 文件 |
+## English
+
+Birdscape is an offline bird museum screensaver for macOS and Windows. It pairs historical bird illustrations and bilingual exhibit labels with live birdsong synthesis. The featured bird's voice follows the plate on screen, with other birds calling from the middle and far distance.
+
+- **Birdscape 1.0.0 downloads** cover Apple Silicon Macs, Intel Macs, and Windows x64. They include 13 synthesized birdsong entries and 11 matching plates.
+- **The latest source on `main`** adds a public-domain plate for the existing Bengalese finch voice and a local preview for comparing synthesized birdsong, field-recorded phrases, and a mixed forest. Five additional species are available for audition in a workspace with the local media. They are awaiting listening review. [Hybrid preview notes](HYBRID_BIRDSCAPE.md)
+
+## 下载与使用 / Downloads
+
+在 GitHub Releases 下载对应安装包。 Download the package for your system from GitHub Releases. [Birdscape 1.0.0](https://github.com/zhongguozhang/Birdscape/releases/tag/v1.0.0) · [中文使用说明](docs/USER_GUIDE.md)
+
+| 系统 / System | 文件 / Package |
 | --- | --- |
-| macOS Monterey 12+（Intel） | `Birdscape-1.0.0-macos-x64.dmg` |
-| macOS Monterey 12+（Apple Silicon） | `Birdscape-1.0.0-macos-arm64.dmg` |
-| Windows 10／11 x64 | `Birdscape-1.0.0-windows-x64.zip`（便携版） |
+| macOS Monterey 12+ (Intel) | `Birdscape-1.0.0-macos-x64.dmg` |
+| macOS Monterey 12+ (Apple Silicon) | `Birdscape-1.0.0-macos-arm64.dmg` |
+| Windows 10 / 11 x64 | `Birdscape-1.0.0-windows-x64.zip` |
 
 打开应用后可「预览屏保」或「设为屏保」。在「鸟类博物馆」选择「随机」和「60 秒」，图谱与近景主角的鸣声就会随展品一起更新。系统锁屏和休眠由系统独立管理。
 
-本机个人馆藏已完成新一批鸟种筛选与验收。审核、录音署名和测试摘要可在源码仓库查看。 [批量馆藏记录](BATCH_COLLECTION.md)
+On macOS, open the DMG and drag Birdscape into Applications. On Windows, extract the entire ZIP and launch `Birdscape.exe`. Choose **Preview screensaver** to try it or **Set as screensaver** to enable idle start while Birdscape is running. For one-minute changes, set the museum rotation to **Random** and the time per plate to **60 sec**.
 
 ## 构建与运行
 
@@ -40,7 +52,7 @@ python3 scripts/package-release.py --target win32-x64
 
 ## 浏览器试听与测试
 
-在本工作区可离线打开 [24 种候选试听](artifacts/v034/listening/index.html)，其中有实际 Worklet 渲染的代表鸣句和连续样本、匹配图谱、原录音对照及听感评价。正式屏保沿用正式库，需使用独立个人构建才能选择个人馆藏。
+在本工作区可离线打开 24 种候选试听（`artifacts/v034/listening/index.html`），其中有实际 Worklet 渲染的代表鸣句和连续样本、匹配图谱、原录音对照及听感评价。正式屏保沿用正式库，需使用独立个人构建才能选择个人馆藏。
 
 ```sh
 pnpm dev
@@ -52,15 +64,21 @@ pnpm dev
 
 默认「清晨森林」用实时合成的主角鸟鸣和近、中、远三个声场展示馆藏。设置中也有「林间午后」「山林溪谷」「夜间森林」和「单鸟纯净试听」。森林活跃度可选「静谧森林」（最多 2 声部）、「自然森林」（4–6 声部，默认 5）和「热闹森林」（最多 8 声部）。可独立调整总音量、主角与背景音量和空间纵深。相同地区换展时伴唱继续，跨地区时平滑换入新鸟群。主题属于生态风格演绎。
 
+## V0.4 本机混合试听
+
+本机版的主角和背景鸟鸣使用同一套空间调度。Electron 混合森林通过 30 分钟连续测试及 30 次换展。个人馆藏和真实鸣句素材保存在独立本机工作区。 [混合试听、物种及来源](HYBRID_BIRDSCAPE.md) · [验收和性能记录](TEST_REPORT.md)
+
+The mixed forest uses one spatial scheduler for both audio sources. The Electron preview completed a 30-minute run with 30 exhibit changes. Personal collection packs and field recordings are stored in the local workspace. [Local collection audit](BATCH_COLLECTION.md)
+
 ## 鸟鸣试制与独立数据包
 
-在浏览器打开[欧洲林地试听](artifacts/v031/refit/index.html)和[欧亚林地与庭园试听](artifacts/v031/gardens/index.html)和[戴胜正式版对照](artifacts/v031/hoopoe/index.html)，可比较带归属的原始录音、合成音节、鸣句和自然连续鸣唱样本。试制试听及其录音保存在本地 `artifacts/v031/`。复跑步骤、质量结果与收录限制见 [TEST_REPORT.md](TEST_REPORT.md) 和 [UPSTREAM_PROVENANCE.md](UPSTREAM_PROVENANCE.md)。
+在浏览器打开欧洲林地试听（`artifacts/v031/refit/index.html`）和欧亚林地与庭园试听（`artifacts/v031/gardens/index.html`）和戴胜正式版对照（`artifacts/v031/hoopoe/index.html`），可比较带归属的原始录音、合成音节、鸣句和自然连续鸣唱样本。试制试听及其录音保存在本地 `artifacts/v031/`。复跑步骤、质量结果与收录限制见 [TEST_REPORT.md](TEST_REPORT.md) 和 [UPSTREAM_PROVENANCE.md](UPSTREAM_PROVENANCE.md)。
 
 将审核通过的数据包放到 `data/collections/<pack-id>/`，再本地执行 `pnpm build`。包清单声明版本、物种、合成格式、归属与各文件 SHA-256。构建将素材转入应用的离线资源，添加数据包无需修改核心应用代码。结构和收录条件见 [数据包规范](data/collections/README.md)。
 
 对照时，在「试听鸟类」选欧乌鸫，固定 macOS 输出设备、系统音量和 Birdscape 音量。依次试听「V0.2 博物馆单鸟」「V0.3 单鸟纯净试听」「V0.3 森林声景」。切换试听档后按「播放鸟鸣」，每档留出时间听完整鸣句及停顿。
 
-珠颈斑鸠研究包可在独立 Electron 构建中听审，也可直接打开本机试听页比较 24 种候选。 [实验范围及操作说明](COLLECTION_40.md) · [本机试听](artifacts/v033/listening/index.html)
+珠颈斑鸠研究包可在独立 Electron 构建中听审，也可直接打开本机试听页比较 24 种候选。 [实验范围及操作说明](COLLECTION_40.md) · 本机试听（`artifacts/v033/listening/index.html`）
 
 ## 鸟类清单
 
