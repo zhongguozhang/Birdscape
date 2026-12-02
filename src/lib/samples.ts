@@ -1,6 +1,8 @@
 import type { SampleClip } from './voice';
 
-export const sampleCacheLimit = 12 * 1024 * 1024;
+// The current 48 kHz collection needs about 53 MiB of decoded mono audio.
+// Keep the alternating forest regions warm while still decoding on demand.
+export const sampleCacheLimit = 64 * 1024 * 1024;
 
 export class SampleBank {
   private readonly cache = new Map<string, { audio: AudioBuffer; bytes: number }>();

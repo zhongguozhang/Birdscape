@@ -1,5 +1,9 @@
 # 第三方许可审查
 
+## V0.4.2.1 本机诊断包
+
+沿用 V0.4.2 已审的本机馆藏、191 段 Opus 鸣句、欧亚鸲应用图标和固定 Lyrebird Worklet。打包时再次逐文件核对批准清单的 SHA-256。 [V0.4.2.1 本机使用说明](docs/V0421_MEMORY.md)
+
 ## V0.4.2 本机应用及图标
 
 - macOS 图标采用 John Gould、Henry Constantine Richter 的《The Birds of Great Britain》卷二第 48 幅欧亚鸲（历史学名 `Erythaca rubecula`）。原图为公有领域。封装仅改变取景及图标边框。 [图标出处及制作记录](docs/BIRD_ICON.md)

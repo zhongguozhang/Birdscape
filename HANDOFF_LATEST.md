@@ -1,5 +1,15 @@
 # 最新交接
 
+## V0.4.2.1 本机内存与可靠性
+
+双击 `artifacts/v0421/Birdscape.app`。本机签名身份 `org.birdscape.personal` 和首选项目录保持相同。旧包仍在 `artifacts/v042/Birdscape.app`，对应 `e44126a`。 [启动、回退和现场检查](docs/V0421_MEMORY.md)
+
+原始日志、CSV 和趋势图在 `artifacts/v0421/`。四组 30 分钟文件以 `before-` 开头，配对 20 分钟文件以 `cache-` 开头，最小解码复现以 `primitive-` 开头。用 `scripts/verify-memory.mjs` 和 `scripts/summarize-memory.py` 复跑。实际测试见 [验收报告](TEST_REPORT.md)。
+
+最终签名版的两小时数据为 `final-2h.ndjson`，趋势汇总为 `endurance-2h-summary.json`。暂存签名包与交付副本使用相同的资源签名。下一次长测可对照 `worklet-*.ndjson` 细分持续合成的原生分配。8 小时及真实系统验收保持待测。
+
+重建时仍从 `artifacts/v041/approved` 加载本机批准资源，使用 `BIRDSCAPE_LOCAL_VERSION=0.4.2.1` 和 `scripts/bird-data/stage.mjs --personal --hybrid` 构建独立暂存目录。向 `scripts/package-personal.py` 提供该暂存目录及新的 `Birdscape.app` 输出路径。现有实例退出后再启动另一版，可沿用原设置和收藏。
+
 ## V0.4.2 本机独立 Mac 版
 
 双击 `artifacts/v042/Birdscape.app`。本机签名身份为 `org.birdscape.personal`，采用 ad-hoc 签名。原 V0.4.1 应用、个人配置和候选评价均保留。回退至 `561c204` 或双击 `artifacts/v041/打开V0.4.1鸟类博物馆.command`。 [本机使用及现场验收](docs/V042_PERSONAL_MAC.md)

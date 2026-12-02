@@ -7,6 +7,7 @@ import { _electron } from 'playwright';
 const output = resolve(process.env.BIRDSCAPE_DATA_OUTPUT ?? 'artifacts/v04');
 const mode = process.argv[2] ?? 'mixed';
 const duration = Number(process.argv[3] ?? 1800);
+const cacheLimit = Number(process.env.BIRDSCAPE_MAX_CACHE_MIB ?? '12') * 1024 * 1024;
 const native = process.argv.includes('--native');
 const hero = process.argv.find((arg) => arg.startsWith('--hero='))?.slice('--hero='.length);
 const solo = process.argv.includes('--solo');
@@ -229,7 +230,7 @@ try {
       assert.equal(latest.owned?.images.visible, 1);
       assert.ok(latest.owned.images.preload <= 1 && latest.owned.images.timers <= 1);
       assert.ok(latest.owned.audio.voices <= 8 && latest.owned.audio.scheduled <= 128);
-      assert.ok((latest.owned.audio.cache?.bytes ?? 0) <= 12 * 1024 * 1024);
+      assert.ok((latest.owned.audio.cache?.bytes ?? 0) <= cacheLimit);
     }
     assert.deepEqual(errors, []);
     seen.add(latest.id);

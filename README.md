@@ -7,14 +7,14 @@
 鸟境是 macOS 和 Windows 上的离线鸟类博物馆屏保。它将历史鸟类图谱、中英双语展签与实时合成鸟鸣放在同一场展览里。近景主角的鸣声随图谱一起切换，中景与远景的鸟鸣构成空间声景。
 
 - **可下载的 Birdscape 1.0.0** 支持 Apple Silicon Mac、Intel Mac 和 Windows x64，包含 13 个可合成鸟鸣条目和 11 幅匹配图谱。
-- **最新主分支**包含独立 Apple Silicon 本机构建、设置迁移、可选登录启动、同鸟多屏展示及休眠停声。V0.4.2 本机个人馆藏含 40 种完整展品，可切换纯合成、真实鸣句和混合森林。个人资料和录音由本机工作区提供。 [本机说明](docs/V042_PERSONAL_MAC.md)
+- **最新主分支**包含 V0.4.2.1 的 Apple Silicon 本机构建及内存改进。本机个人馆藏含 40 个完整展品、41 个可播放条目，可切换纯合成、真实鸣句和混合森林。馆藏媒体由本机工作区提供。 [本机使用说明](docs/V0421_MEMORY.md)
 
 ## English
 
 Birdscape is an offline bird museum screensaver for macOS and Windows. It pairs historical bird illustrations and bilingual exhibit labels with live birdsong synthesis. The featured bird's voice follows the plate on screen, with other birds calling from the middle and far distance.
 
 - **Birdscape 1.0.0 downloads** cover Apple Silicon Macs, Intel Macs, and Windows x64. They include 13 synthesized birdsong entries and 11 matching plates.
-- **The latest source on `main`** adds a standalone Apple Silicon build, settings migration, optional launch at login, synchronized multi-display exhibits, and audio shutdown when the display sleeps. The V0.4.2 personal collection has 40 complete exhibits and supports synthesized birdsong, field-recorded phrases, and a mixed forest. Personal collection media lives in a prepared local workspace. [Local Mac guide](docs/V042_PERSONAL_MAC.md)
+- **The latest source on `main`** includes the V0.4.2.1 standalone Apple Silicon build and memory improvements. The local personal collection has 40 complete exhibits and 41 playable entries, with synthesis, recorded phrases, and a mixed forest. The collection media comes from a prepared local workspace. [Local Mac guide](docs/V0421_MEMORY.md)
 
 ## 下载与使用 / Downloads
 
@@ -81,6 +81,12 @@ The local build reaches 40 complete exhibits after auditioning a batch of 24 add
 Apple Silicon 本机版完成 5 次冷启动、20 次自动化全屏进出和 2 小时混合森林测试，保留 44/44 原始音节回归。运行期间进程合计 RSS 持续增长，应用管理的解码缓存保持有界。真实锁屏、系统休眠、物理断网、实际登录启动和外接双屏仍待现场验收。 [验收报告](TEST_REPORT.md)
 
 The local Apple Silicon build passed five cold starts, 20 automated screensaver exit cycles, a two-hour mixed-forest run, and all 44 original syllable checks. Combined process RSS continued to rise during playback, while the app-managed decode cache stayed within its limit. Physical lock, sleep, network disconnection, login launch, and multi-monitor behavior still need hands-on verification. [Test report](TEST_REPORT.md)
+
+## V0.4.2.1 内存与可靠性 / Memory & Reliability
+
+本机版以 64 MiB 有界缓存减少重复鸟鸣解码。20 分钟纯录音对照中，解码次数从 1,682 降至 191，渲染进程实占峰值从 282 MiB 降至 144 MiB。最终签名版通过两小时混合森林长测，共完成 120 次换展。两小时末的进程合计 RSS 从旧版约 910 MiB 降到约 768 MiB。渲染进程实占仍缓慢增长，八小时长测与真实系统验收待完成。 [内存与验收报告](TEST_REPORT.md)
+
+The local build uses a bounded 64 MiB cache to reduce repeat birdsong decoding. In the 20-minute recorded-phrase comparison, decodes fell from 1,682 to 191 and peak renderer physical footprint fell from 282 MiB to 144 MiB. The signed build passed a two-hour mixed-forest run with 120 exhibit changes. Combined process RSS at the end fell from about 910 MiB to 768 MiB. Renderer footprint still rose gradually. Eight-hour and hands-on system tests are pending. [Memory and test report](TEST_REPORT.md)
 
 ## 鸟鸣试制与独立数据包
 

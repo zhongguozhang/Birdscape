@@ -11,6 +11,7 @@ import tempfile
 release = runpy.run_path(str(Path(__file__).with_name("package-release.py")))
 ROOT = release["ROOT"]
 BUNDLE_ID = "org.birdscape.personal"
+BUNDLE_VERSIONS = {"0.4.2": ("0.4.2", "0.4.2"), "0.4.2.1": ("0.4.2", "0.4.21")}
 SETTING_KEYS = {
     "idleMinutes", "volume", "muted", "density", "maxVoices", "clock", "auto", "language", "mode", "minutes",
     "interval", "loudness", "birdIds", "soloBird", "museum", "museumCollection", "museumDuration", "museumOrder",
@@ -64,7 +65,7 @@ def main():
         args.error("Use a fresh Birdscape.app destination on macOS")
     stage = Path(read(options.build_dir / "hybrid-app.json")["stage"]).resolve()
     package = read(stage / "package.json")
-    require(package["version"] == "0.4.2", "Expected a V0.4.2 build")
+    require(package["version"] in BUNDLE_VERSIONS, "Expected a V0.4.2 or V0.4.2.1 build")
     catalog = read(stage / "data/catalog.generated.json")
     manifest = read(options.collection / "samples/manifest.json")
     count = verify_recordings(stage, catalog, manifest)
@@ -96,7 +97,8 @@ def main():
     with tempfile.TemporaryDirectory(dir=options.output.parent, prefix=".birdscape-") as temporary:
         work = Path(temporary)
         app = work / "Birdscape.app"
-        minimum = release["mac_app"](work, archive, app, package, "arm64", payload, BUNDLE_ID, ROOT / "desktop/Birdscape.icns")
+        minimum = release["mac_app"](work, archive, app, package, "arm64", payload, BUNDLE_ID,
+                                     ROOT / "desktop/Birdscape.icns", BUNDLE_VERSIONS[package["version"]])
         app.rename(options.output)
     print(f"{options.output}\n{BUNDLE_ID} · {package['version']} · ARM64 · macOS {minimum}+ · {count} Opus phrases")
 

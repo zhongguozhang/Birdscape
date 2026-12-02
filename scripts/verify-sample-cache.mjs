@@ -10,7 +10,8 @@ globalThis.fetch = (url, { signal }) => {
 };
 const audio = { numberOfChannels: 1, duration: 8, length: 8 * 48_000 };
 const bank = new SampleBank({ decodeAudioData: () => new Promise((resolve) => pending.push(resolve)) });
-const clips = Array.from({ length: 10 }, (_, index) => ({ id: String(index), path: '/' + index, duration: 8 }));
+const clips = Array.from({ length: Math.floor(sampleCacheLimit / (audio.length * 4)) + 2 },
+  (_, index) => ({ id: String(index), path: '/' + index, duration: audio.duration }));
 const settle = () => new Promise((resolve) => setImmediate(resolve));
 async function finishBatch() {
   await settle();
@@ -29,13 +30,13 @@ try {
     assert.equal(bank.get(clip), undefined);
     await finishBatch();
   }
-  assert.equal(bank.get(clips[9]), audio);
+  assert.equal(bank.get(clips.at(-1)), audio);
   assert.equal(bank.get(clips[1]), undefined);
   assert.equal(requests.at(-1).url, clips[1].path);
   bank.close();
   assert.ok(requests.every(({ signal }) => signal.aborted));
   await finishBatch();
-  assert.equal(bank.get(clips[9]), 'unavailable');
+  assert.equal(bank.get(clips.at(-1)), 'unavailable');
   console.log('PASS bounded decoding, LRU eviction, aborted fetch and release');
 } finally {
   bank.close();

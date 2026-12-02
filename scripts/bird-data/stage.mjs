@@ -28,7 +28,7 @@ if (hybrid) {
   const packagePath = join(stage, 'package.json');
   const metadata = JSON.parse(readFileSync(packagePath, 'utf8'));
   metadata.version = process.env.BIRDSCAPE_LOCAL_VERSION ?? JSON.parse(readFileSync(options.sampleManifest, 'utf8')).version;
-  assert.match(metadata.version, /^\d+\.\d+\.\d+$/);
+  assert.match(metadata.version, /^\d+\.\d+\.\d+(?:\.\d+)?$/);
   writeFileSync(packagePath, JSON.stringify(metadata, null, 2) + '\n');
 }
 const generator = await import(pathToFileURL(join(stage, 'scripts/collections.mjs')));

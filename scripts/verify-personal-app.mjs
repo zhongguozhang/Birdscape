@@ -7,6 +7,7 @@ import { _electron } from 'playwright';
 const output = resolve(process.env.BIRDSCAPE_DATA_OUTPUT ?? 'artifacts/v042');
 const bundle = resolve(process.env.BIRDSCAPE_APP ?? join(output, 'Birdscape.app'));
 const appResources = join(bundle, 'Contents', 'Resources', 'app');
+const { version } = JSON.parse(await readFile(join(appResources, 'package.json')));
 const catalog = JSON.parse(await readFile(join(appResources, 'data/catalog.generated.json')));
 const scratch = await mkdtemp(join(tmpdir(), 'birdscape-mac-test-'));
 const settingsFile = join(scratch, 'settings.json');
@@ -51,7 +52,7 @@ try {
     const chinese = boot === 1;
     await waitSettings(page, chinese);
     assert.deepEqual(await app.evaluate(({ app }) => ({ name: app.getName(), version: app.getVersion(),
-      packaged: app.isPackaged, arch: process.arch })), { name: 'Birdscape', version: '0.4.2', packaged: true, arch: 'arm64' });
+      packaged: app.isPackaged, arch: process.arch })), { name: 'Birdscape', version, packaged: true, arch: 'arm64' });
     await app.evaluate(({ app, session }) => {
       app.on('browser-window-created', (_, window) => window.webContents.setAudioMuted(true));
       session.defaultSession.enableNetworkEmulation({ offline: true });

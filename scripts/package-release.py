@@ -104,7 +104,7 @@ def public_catalog():
     return len(catalog["birds"]), len(catalog["exhibits"])
 
 
-def mac_app(work, archive, app, package, arch, payload=app_payload, bundle_id=BUNDLE_ID, icon=None):
+def mac_app(work, archive, app, package, arch, payload=app_payload, bundle_id=BUNDLE_ID, icon=None, bundle_version=None):
     run("ditto", "-x", "-k", str(archive), str(work))
     (work / "Electron.app").rename(app)
     contents = app / "Contents"
@@ -113,9 +113,10 @@ def mac_app(work, archive, app, package, arch, payload=app_payload, bundle_id=BU
     electron_binary = contents / "MacOS" / info["CFBundleExecutable"]
     executable = electron_binary.with_name("Birdscape")
     electron_binary.rename(executable)
+    short_version, build_version = bundle_version or (package["version"], package["version"])
     info.update(CFBundleIdentifier=bundle_id, CFBundleDisplayName="Birdscape",
                 CFBundleName="Birdscape", CFBundleExecutable=executable.name,
-                CFBundleShortVersionString=package["version"], CFBundleVersion=package["version"],
+                CFBundleShortVersionString=short_version, CFBundleVersion=build_version,
                 LSApplicationCategoryType="public.app-category.education")
     info.pop("ElectronAsarIntegrity", None)  # Applies to the replaced default_app.asar.
     if icon:
