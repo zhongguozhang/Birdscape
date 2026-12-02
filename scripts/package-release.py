@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TARGETS = ("darwin-arm64", "darwin-x64", "win32-x64")
 BUNDLE_ID = "org.birdscape.desktop"
 DATA_FILES = ("catalog.generated.json", "forest-defaults.json", "i18n.json", "museum-defaults.json")
-PUBLIC_DOCS = ("LICENSE", "THIRD_PARTY_LICENSES.md", "UPSTREAM_PROVENANCE.md", "docs/USER_GUIDE.md")
+PUBLIC_DOCS = ("LICENSE", "THIRD_PARTY_LICENSES.md", "UPSTREAM_PROVENANCE.md", "docs/USER_GUIDE.md", "docs/BIRD_ICON.md")
 MEDIA_SUFFIXES = {".wav", ".m4a", ".ogg", ".mp3", ".flac"}
 
 
@@ -145,7 +145,8 @@ def mac_app(work, archive, app, package, arch, payload=app_payload, bundle_id=BU
 def package_mac(work, archive, output, package, arch):
     volume = work / "image"
     volume.mkdir()
-    minimum = mac_app(work, archive, volume / "Birdscape.app", package, arch)
+    minimum = mac_app(work, archive, volume / "Birdscape.app", package, arch,
+                      icon=ROOT / "desktop/Birdscape.icns", bundle_version=package.get("macBundleVersions"))
     (volume / "Applications").symlink_to("/Applications", target_is_directory=True)
     run("hdiutil", "create", "-volname", f"Birdscape {package['version']}", "-format", "UDZO", "-srcfolder", str(volume), str(output))
     run("hdiutil", "verify", str(output))
@@ -185,7 +186,7 @@ def package_windows(work, archive, output, package):
 def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("--target", choices=TARGETS, action="append")
-    args.add_argument("--output", type=Path, default=ROOT / "artifacts/release-1.0")
+    args.add_argument("--output", type=Path)
     args.add_argument("--node", default="node", help="Node.js 24 executable")
     options = args.parse_args()
     targets = tuple(dict.fromkeys(options.target or TARGETS))
@@ -198,7 +199,7 @@ def main():
     run(options.node, "scripts/collections.mjs")
     run(options.node, "node_modules/vite/bin/vite.js", "build")
     print(f"Distribution: {public_catalog()}", flush=True)
-    output = options.output.resolve()
+    output = (options.output or ROOT / "artifacts" / f"release-{package['version']}").resolve()
     cache = output / "runtime" / f"v{electron}"
     dist = output / "dist"
     dist.mkdir(parents=True, exist_ok=True)

@@ -1,5 +1,9 @@
 # 最新交接
 
+## V0.4.2.1 正式公开版
+
+公开下载为 `v0.4.2.1`，包含 Apple Silicon 和 Intel Mac DMG、Windows x64 便携 ZIP、校验文件及双语使用说明。默认产物路径 `artifacts/release-0.4.2.1/dist/`。公开构建仅使用 Distribution 馆藏，使用 `scripts/package-release.py` 构建，以及 `scripts/verify-release.mjs` 验证成品。 [正式发布页](https://github.com/zhongguozhang/Birdscape/releases/tag/v0.4.2.1) · [1.0.0 历史版](https://github.com/zhongguozhang/Birdscape/releases/tag/v1.0.0)
+
 ## V0.4.2.1 本机内存与可靠性
 
 双击 `artifacts/v0421/Birdscape.app`。本机签名身份 `org.birdscape.personal` 和首选项目录保持相同。旧包仍在 `artifacts/v042/Birdscape.app`，对应 `e44126a`。 [启动、回退和现场检查](docs/V0421_MEMORY.md)

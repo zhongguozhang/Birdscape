@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { _electron } from 'playwright';
@@ -7,6 +7,8 @@ import { readCollections } from './collections.mjs';
 
 const executablePath = process.argv[2];
 assert.ok(executablePath, 'Pass the path to the packaged Birdscape executable');
+const architecture = process.argv[3] ?? process.arch;
+const packageInfo = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'));
 const { exhibits, birds } = readCollections();
 const voices = Object.fromEntries(exhibits.map((exhibit) => {
   const bird = birds.find(({ id }) => id === exhibit.synthesisId);
@@ -17,16 +19,32 @@ const profile = await mkdtemp(join(tmpdir(), 'birdscape-release-'));
 let desktop;
 try {
   await writeFile(join(profile, 'settings.json'), JSON.stringify({ language: 'en', auto: false, forestScene: 'solo' }));
-  desktop = await _electron.launch({ executablePath, args: [`--user-data-dir=${profile}`] });
+  desktop = await _electron.launch({ executablePath, args: [`--user-data-dir=${profile}`],
+    env: { ...process.env, BIRDSCAPE_TRACE: '1' } });
+  desktop.process().stdout.on('data', (chunk) => process.stderr.write(chunk));
+  desktop.process().stderr.on('data', (chunk) => process.stderr.write(chunk));
   const runtime = await desktop.evaluate(({ app }) => ({
     packaged: app.isPackaged, version: app.getVersion(), electron: process.versions.electron, arch: process.arch
   }));
-  assert.deepEqual(runtime, { packaged: true, version: '1.0.0', electron: '43.8.13', arch: process.arch });
+  assert.deepEqual(runtime, { packaged: true, version: packageInfo.version, electron: packageInfo.devDependencies.electron, arch: architecture });
+  const catalogPath = await desktop.evaluate(({ app }) => app.getAppPath());
+  const catalog = JSON.parse(await readFile(join(catalogPath, 'data/catalog.generated.json'), 'utf8'));
+  assert.equal(catalog.personalMuseum, false);
+  assert.deepEqual(catalog.personalSpecies, []);
+  assert.deepEqual(Object.keys(catalog.recordings), []);
+  assert.deepEqual(catalog.exhibits, exhibits);
+  assert.deepEqual(catalog.birds.map(({ id }) => id), birds.map(({ id }) => id));
   await desktop.evaluate(({ app, session }) => {
     app.on('browser-window-created', (_, window) => window.webContents.setAudioMuted(true));
     session.defaultSession.enableNetworkEmulation({ offline: true });
   });
   const settings = await desktop.firstWindow();
+  assert.ok(await settings.evaluate(async (plates) => (await Promise.all(plates.map(async (plate) => {
+    const image = new Image();
+    image.src = plate;
+    await image.decode();
+    return image.naturalWidth > 0;
+  }))).every(Boolean), exhibits.map(({ plate }) => plate.file)));
   await settings.getByRole('heading', { name: 'Birdscape', exact: true }).waitFor();
   await settings.getByLabel(/^Language/).selectOption('zh');
   await settings.getByRole('heading', { name: '鸟境 · Birdscape', exact: true }).waitFor();
@@ -89,11 +107,11 @@ try {
   const fullscreen = await desktop.evaluate(({ BrowserWindow }) => {
     const window = BrowserWindow.getAllWindows().find((item) => item.webContents.getURL().endsWith('/?saver'));
     window.webContents.sendInputEvent({ type: 'keyDown', keyCode: 'Escape' });
-    return window.isFullScreen();
+    return window.isFullScreen() || process.platform === 'darwin' && window.isSimpleFullScreen();
   });
   assert.equal(fullscreen, true);
   await closed;
-  console.log(JSON.stringify({ ...runtime, offline: true, before: first, after: second, rotationWaitMs, fullscreen, foregroundMatches: true }));
+  console.log(JSON.stringify({ ...runtime, offline: true, plates: exhibits.length, before: first, after: second, rotationWaitMs, fullscreen, foregroundMatches: true }));
 } finally {
   await desktop?.close();
   await rm(profile, { recursive: true, force: true });

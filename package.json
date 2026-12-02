@@ -1,6 +1,7 @@
 {
   "name": "birdscape",
-  "version": "1.0.0",
+  "version": "0.4.2.1",
+  "macBundleVersions": ["0.4.2", "0.4.21"],
   "productName": "Birdscape",
   "description": "An offline birdsong museum screensaver",
   "private": true,

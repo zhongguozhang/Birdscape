@@ -6,25 +6,25 @@
 
 鸟境是 macOS 和 Windows 上的离线鸟类博物馆屏保。它将历史鸟类图谱、中英双语展签与实时合成鸟鸣放在同一场展览里。近景主角的鸣声随图谱一起切换，中景与远景的鸟鸣构成空间声景。
 
-- **可下载的 Birdscape 1.0.0** 支持 Apple Silicon Mac、Intel Mac 和 Windows x64，包含 13 个可合成鸟鸣条目和 11 幅匹配图谱。
-- **最新主分支**包含 V0.4.2.1 的 Apple Silicon 本机构建及内存改进。本机个人馆藏含 40 个完整展品、41 个可播放条目，可切换纯合成、真实鸣句和混合森林。馆藏媒体由本机工作区提供。 [本机使用说明](docs/V0421_MEMORY.md)
+- **正式下载版 Birdscape 0.4.2.1** 支持 Apple Silicon Mac、Intel Mac 和 Windows x64，包含 13 个合成鸟鸣条目和 12 幅匹配图谱。 [公开版说明](docs/USER_GUIDE.md)
+- **V0.4.2.1 本机个人馆藏**含 40 个完整展品、41 个可播放条目，可切换纯合成、真实鸣句和混合森林。馆藏媒体由本机工作区提供。 [本机使用说明](docs/V0421_MEMORY.md)
 
 ## English
 
 Birdscape is an offline bird museum screensaver for macOS and Windows. It pairs historical bird illustrations and bilingual exhibit labels with live birdsong synthesis. The featured bird's voice follows the plate on screen, with other birds calling from the middle and far distance.
 
-- **Birdscape 1.0.0 downloads** cover Apple Silicon Macs, Intel Macs, and Windows x64. They include 13 synthesized birdsong entries and 11 matching plates.
-- **The latest source on `main`** includes the V0.4.2.1 standalone Apple Silicon build and memory improvements. The local personal collection has 40 complete exhibits and 41 playable entries, with synthesis, recorded phrases, and a mixed forest. The collection media comes from a prepared local workspace. [Local Mac guide](docs/V0421_MEMORY.md)
+- **Birdscape 0.4.2.1 downloads** cover Apple Silicon Macs, Intel Macs, and Windows x64. They include 13 synthesized birdsong entries and 12 matching plates. [Public release guide](docs/USER_GUIDE.md#english)
+- **The V0.4.2.1 local personal collection** has 40 complete exhibits and 41 playable entries, with synthesis, recorded phrases, and a mixed forest. The collection media comes from a prepared local workspace. [Local Mac guide](docs/V0421_MEMORY.md)
 
 ## 下载与使用 / Downloads
 
-在 GitHub Releases 下载对应安装包。 Download the package for your system from GitHub Releases. [Birdscape 1.0.0](https://github.com/zhongguozhang/Birdscape/releases/tag/v1.0.0) · [中文使用说明](docs/USER_GUIDE.md)
+在 GitHub Releases 下载对应安装包。 Download the package for your system from GitHub Releases. [Birdscape 0.4.2.1](https://github.com/zhongguozhang/Birdscape/releases/tag/v0.4.2.1) · [使用说明 / User guide](docs/USER_GUIDE.md) · [历史版 / Archive 1.0.0](https://github.com/zhongguozhang/Birdscape/releases/tag/v1.0.0)
 
 | 系统 / System | 文件 / Package |
 | --- | --- |
-| macOS Monterey 12+ (Intel) | `Birdscape-1.0.0-macos-x64.dmg` |
-| macOS Monterey 12+ (Apple Silicon) | `Birdscape-1.0.0-macos-arm64.dmg` |
-| Windows 10 / 11 x64 | `Birdscape-1.0.0-windows-x64.zip` |
+| macOS Monterey 12+ (Intel) | [Birdscape-0.4.2.1-macos-x64.dmg](https://github.com/zhongguozhang/Birdscape/releases/download/v0.4.2.1/Birdscape-0.4.2.1-macos-x64.dmg) |
+| macOS Monterey 12+ (Apple Silicon) | [Birdscape-0.4.2.1-macos-arm64.dmg](https://github.com/zhongguozhang/Birdscape/releases/download/v0.4.2.1/Birdscape-0.4.2.1-macos-arm64.dmg) |
+| Windows 10 / 11 x64 | [Birdscape-0.4.2.1-windows-x64.zip](https://github.com/zhongguozhang/Birdscape/releases/download/v0.4.2.1/Birdscape-0.4.2.1-windows-x64.zip) |
 
 打开应用后可「预览屏保」或「设为屏保」。在「鸟类博物馆」选择「随机」和「60 秒」，图谱与近景主角的鸣声就会随展品一起更新。系统锁屏和休眠由系统独立管理。
 
@@ -40,7 +40,7 @@ pnpm build
 pnpm start
 ```
 
-首次安装需要联网，桌面运行资源在本地。发布打包还需 Python 3.9 或更新版本。构建 macOS DMG 需要 macOS。发布脚本校验 Electron 官方运行时的 SHA-256，产物在 `artifacts/release-1.0/dist/`。
+首次安装需要联网，桌面运行资源在本地。发布打包还需 Python 3.9 或更新版本。构建 macOS DMG 需要 macOS。发布脚本校验 Electron 官方运行时的 SHA-256，产物在 `artifacts/release-0.4.2.1/dist/`。
 
 ```sh
 python3 scripts/package-release.py

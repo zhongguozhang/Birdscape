@@ -2,6 +2,11 @@ name: Release smoke tests
 
 on:
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Published release tag to test
+        default: v0.4.2.1
+        type: string
   release:
     types: [published]
 
@@ -14,15 +19,24 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - runner: macos-15
+            arch: arm64
+            suffix: macos-arm64.dmg
           - runner: macos-15-intel
-            package: Birdscape-1.0.0-macos-x64.dmg
+            arch: x64
+            suffix: macos-x64.dmg
           - runner: windows-2025
-            package: Birdscape-1.0.0-windows-x64.zip
+            arch: x64
+            suffix: windows-x64.zip
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 12
+    env:
+      RELEASE_TAG: ${{ github.event.release.tag_name || inputs.release_tag || 'v0.4.2.1' }}
+      EXPECTED_ARCHITECTURE: ${{ matrix.arch }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ env.RELEASE_TAG }}
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
@@ -34,20 +48,23 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ github.event.release.tag_name || 'v1.0.0' }}
-          PACKAGE: ${{ matrix.package }}
-        run: gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$PACKAGE" --dir release-assets
-      - name: Test Intel Mac DMG
+          PACKAGE_SUFFIX: ${{ matrix.suffix }}
+        run: |
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+(\.[0-9]+){2,3}$ ]]
+          package="Birdscape-${RELEASE_TAG#v}-$PACKAGE_SUFFIX"
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$package" --dir release-assets
+          printf 'PACKAGE_FILE=%s\n' "$package" >> "$GITHUB_ENV"
+      - name: Test Mac DMG
         if: runner.os == 'macOS'
         run: |
           mount_path=$(mktemp -d "$RUNNER_TEMP/birdscape.XXXXXX")
-          hdiutil attach -nobrowse -readonly -mountpoint "$mount_path" release-assets/Birdscape-1.0.0-macos-x64.dmg
+          hdiutil attach -nobrowse -readonly -mountpoint "$mount_path" "release-assets/$PACKAGE_FILE"
           trap 'hdiutil detach "$mount_path"' EXIT
-          node scripts/verify-release.mjs "$mount_path/Birdscape.app/Contents/MacOS/Birdscape"
+          node scripts/verify-release.mjs "$mount_path/Birdscape.app/Contents/MacOS/Birdscape" "$EXPECTED_ARCHITECTURE"
       - name: Test Windows x64 ZIP
         if: runner.os == 'Windows'
         run: |
           $PSNativeCommandUseErrorActionPreference = $true
           $distribution = Join-Path $env:RUNNER_TEMP BirdscapeRelease
-          Expand-Archive -Path release-assets/Birdscape-1.0.0-windows-x64.zip -DestinationPath $distribution
-          node scripts/verify-release.mjs (Join-Path $distribution Birdscape/Birdscape.exe)
+          Expand-Archive -Path (Join-Path release-assets $env:PACKAGE_FILE) -DestinationPath $distribution
+          node scripts/verify-release.mjs (Join-Path $distribution Birdscape/Birdscape.exe) $env:EXPECTED_ARCHITECTURE
