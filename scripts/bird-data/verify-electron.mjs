@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { _electron } from 'playwright';
 
 const base = resolve(process.env.BIRDSCAPE_DATA_OUTPUT ?? 'artifacts/v032');
+const batch = process.argv.includes('--batch');
 const combined = process.argv.includes('--combined');
 const personal = combined || process.argv.includes('--personal');
 const { stage } = JSON.parse(await readFile(join(base, personal ? 'personal-app.json' : 'preview-app.json')));
@@ -14,6 +15,10 @@ assert.ok(Number.isFinite(duration) && duration >= (combined ? 122 : 34));
 const native = process.argv.includes('--native');
 const dove = 'spilopelia_chinensis';
 const known = Object.fromEntries(catalog.birds.map((bird) => [bird.id, bird.syllables.map(({ id, dur, contour }) => JSON.stringify({ id, dur, contour }))]));
+const expectedExhibits = new Map(catalog.exhibits.map((exhibit) => [exhibit.id, exhibit]));
+const calibratedVoices = catalog.birds.filter((bird) => bird.syllables.some(({ calibrated }) => calibrated)).flatMap(({ id }) => known[id]);
+const batchExhibits = batch ? catalog.exhibits.filter(({ id }) => catalog.birds.find((bird) => bird.id === id)?.pack.startsWith('batch-')).map(({ id }) => id) : [];
+if (batch) assert.ok(batchExhibits.length);
 let app;
 const temporary = await mkdtemp(join(tmpdir(), 'birdscape-v032-'));
 const env = { ...process.env };
@@ -22,11 +27,12 @@ delete env.BIRDSCAPE_XC_KEY_FILE;
 const settings = { museum: true, auto: false, language: 'en', museumLanguage: 'both',
   museumDuration: combined ? 60 : 30, museumOrder: combined ? 'random' : 'favorites',
   museumCollection: combined ? 'all' : personal ? 'personal' : 'distribution',
-  museumFavorites: [dove, 'cuculus_canorus'], museumWave: false, museumInfo: true,
+  museumFavorites: [dove, ...(personal ? [] : ['cuculus_canorus']), ...batchExhibits], museumWave: false, museumInfo: true,
   forestScene: 'dawn', forestActivity: 'lively', volume: 0.8, loudness: 'high' };
 
-function instrument({ known, dove, settings, isolated, combined }) {
+function instrument({ known, calibratedVoices, dove, settings, isolated, combined }) {
   if (combined) Math.random = () => 0.999;
+  const tuned = new Set(calibratedVoices);
   const Worklet = window.AudioWorkletNode;
   const layers = new WeakMap();
   let outputs = 0;
@@ -70,7 +76,7 @@ function instrument({ known, dove, settings, isolated, combined }) {
           const isDove = known[dove].includes(shape);
           state.notes[layer]++;
           state.maxLookahead = Math.max(state.maxLookahead, message.when - this.context.currentTime);
-          if (isDove !== calibrated) state.calibrationMismatches++;
+          if (tuned.has(shape) !== calibrated) state.calibrationMismatches++;
           if (layer === 0) {
             if (known[exhibit]?.includes(shape)) state.notesByExhibit[exhibit] = (state.notesByExhibit[exhibit] ?? 0) + 1;
             else state.foregroundMismatches++;
@@ -114,14 +120,22 @@ function instrument({ known, dove, settings, isolated, combined }) {
 
 try {
   await writeFile(join(temporary, 'settings.json'), JSON.stringify(settings));
-  app = await _electron.launch({ args: [stage, '--user-data-dir=' + temporary], env });
+  app = await _electron.launch({ executablePath: process.env.BIRDSCAPE_ELECTRON,
+    args: [stage, '--user-data-dir=' + temporary], env });
   const errors = [];
+  app.process().on('exit', (code, signal) => process.stderr.write(`Electron ended: code=${code} signal=${signal}\n`));
   app.process().stderr.on('data', (chunk) => process.stderr.write(chunk));
+  await app.evaluate(({ app, powerMonitor }, hidden) => {
+    if (hidden) app.dock?.hide();
+    app.on('render-process-gone', (_event, _contents, details) => console.error('Endurance renderer:', details));
+    app.on('before-quit', () => console.error('Endurance Electron before-quit'));
+    for (const event of ['lock-screen', 'suspend']) powerMonitor.on(event, () => console.error(`Endurance OS ${event}`));
+  }, !native);
   let page;
   const first = await app.firstWindow();
   await first.getByRole('heading', { name: 'Birdscape', exact: true }).waitFor();
   await first.getByRole('group', { name: 'Bird Museum' }).waitFor();
-  await first.context().addInitScript(instrument, { known, dove, settings, isolated: !native, combined });
+  await first.context().addInitScript(instrument, { known, calibratedVoices, dove, settings, isolated: !native, combined });
   await app.evaluate(({ session }) => session.defaultSession.enableNetworkEmulation({ offline: true }));
   if (native) {
     await first.reload();
@@ -159,14 +173,24 @@ try {
     const result = await page.evaluate(() => {
       const { contexts, stop, ...audit } = window.pipelineAudit;
       const plate = document.querySelector('[data-exhibit]');
+      const image = plate?.querySelector('img');
       return { ...audit, contexts: contexts.length, id: plate?.dataset.exhibit, title: plate?.querySelector('h1').textContent,
-        secondary: plate?.querySelector('.english')?.textContent, image: plate?.querySelector('img')?.naturalWidth ?? 0 };
+        secondary: plate?.querySelector('.english')?.textContent, scientific: plate?.querySelector('.latin')?.textContent,
+        image: image?.naturalWidth ?? 0, imageFile: image?.getAttribute('src') };
     });
     assert.ok(result.image && result.contexts === 1);
     assert.ok(result.peak > 0 && result.peak < 1);
     assert.equal(result.nonfinite + result.clipping + result.calibrationMismatches + result.foregroundMismatches, 0);
     assert.ok(result.nodes <= 6 && result.maxLookahead <= 0.19);
     assert.deepEqual(errors, []);
+    if (batch) {
+      const exhibit = expectedExhibits.get(result.id);
+      assert.ok(exhibit);
+      assert.equal(result.title, exhibit.chinese);
+      assert.equal(result.secondary, exhibit.english);
+      assert.equal(result.scientific, exhibit.scientific);
+      assert.equal(result.imageFile, exhibit.plate.file);
+    }
     if (result.id === dove && !plates.has(dove)) {
       assert.equal(result.title, '珠颈斑鸠');
       assert.equal(result.secondary, 'Spotted Dove');
@@ -195,8 +219,9 @@ try {
     }
     assert.ok(last.result.notesByExhibit[dove] && last.result.notesByExhibit[other]);
   } else {
-    assert.deepEqual([...plates].sort(), (personal ? [dove] : [dove, 'cuculus_canorus']).sort());
+    assert.deepEqual([...plates].sort(), settings.museumFavorites.slice().sort());
     assert.ok(last.result.notesByExhibit[dove] && (personal || last.result.notesByExhibit.cuculus_canorus));
+    if (batch) assert.ok(batchExhibits.every((id) => last.result.notesByExhibit[id] > 0));
   }
   assert.ok(last.result.notes.every((count) => count > 0));
   assert.ok(last.result.backgrounds[dove] && last.result.backgrounds.base && last.result.calibrationMessages > 0);

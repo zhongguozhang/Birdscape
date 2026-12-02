@@ -1,0 +1,723 @@
+{
+  "pica_serica": {
+    "name": {
+      "zh": "东方喜鹊",
+      "en": "Oriental Magpie",
+      "scientific": "Pica serica"
+    },
+    "archiveRecordingIds": [
+      "INAT92495",
+      "INAT92498",
+      "INAT92500"
+    ],
+    "matchedOriginals": 3,
+    "plateVerified": false,
+    "oldPitchPercent": 0.94,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "三条已核录音合并得到 27 个音节，保留类型仍未达到音高与原件匹配标准。历史图谱待核。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "pycnonotus_sinensis": {
+    "name": {
+      "zh": "白头鹎",
+      "en": "Light-vented Bulbul",
+      "scientific": "Pycnonotus sinensis"
+    },
+    "archiveRecordingIds": [
+      "INAT165814",
+      "INAT165816",
+      "INAT165819"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 19.84,
+    "scope": "本机非商业精选播放已核",
+    "status": "叫型需复核",
+    "reason": "独立录音频谱覆盖偏低，先核对是否同叫型。",
+    "rights": [
+      {
+        "id": "inat165814",
+        "source": "https://www.inaturalist.org/observations/78182063",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "c6a5525adc6d381db4f0c6d159f74aefd198cc93ee04feaaa0b2ee5a7b1cebe4"
+      }
+    ],
+    "version": "a48eaa2b8561831f1f071b441b2a3e9b79ea79dc70fb85bb753cc9121348615d",
+    "independentCoverage": [
+      0.1144,
+      -0.0097
+    ],
+    "heard": "unheard",
+    "curatedQuality": {
+      "retainedTypes": 1,
+      "worstThreeWindowMedianPitchPercent": 1.34,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 14,
+      "gainCorrection": 2.8,
+      "calibratedPeak": 0.01217,
+      "qualityEvidence": "artifacts/v035/curated/pycnonotus_sinensis/quality.json"
+    }
+  },
+  "alcedo_atthis": {
+    "name": {
+      "zh": "普通翠鸟",
+      "en": "Common Kingfisher",
+      "scientific": "Alcedo atthis"
+    },
+    "archiveRecordingIds": [
+      "INAT56913",
+      "INAT56924",
+      "INAT56926"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 26.39,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "两个明确匹配的原件各分出 9 和 16 个音节，均低于上游 24 个门槛。另一条归属有歧义。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "urocissa_erythroryncha": {
+    "name": {
+      "zh": "红嘴蓝鹊",
+      "en": "Red-billed Blue-Magpie",
+      "scientific": "Urocissa erythroryncha"
+    },
+    "archiveRecordingIds": [
+      "INAT92645",
+      "INAT92646",
+      "INAT92647"
+    ],
+    "matchedOriginals": 1,
+    "plateVerified": true,
+    "oldPitchPercent": 50.0,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "唯一确证原件只切出 1 个候选音节，其余两条原件尚未定位。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "garrulax_canorus": {
+    "name": {
+      "zh": "画眉",
+      "en": "Chinese Hwamei",
+      "scientific": "Garrulax canorus"
+    },
+    "archiveRecordingIds": [
+      "INAT112139",
+      "INAT112141"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 5.97,
+    "scope": "本机非商业精选播放已核",
+    "status": "已入个人馆藏",
+    "reason": "只用已核实原件测量，暂缺独立同叫型录音。",
+    "rights": [
+      {
+        "id": "inat112139",
+        "source": "https://www.inaturalist.org/observations/74212541",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "b633ba183362b08978c08cdaab8fa62942ac35e4494146f8de5943e5e72ee746"
+      },
+      {
+        "id": "inat112141",
+        "source": "https://www.inaturalist.org/observations/11882921",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "42bb628f2ae2fa787cf1196abb54ad94284eb8bef4ab4223b43190343c229ae0"
+      }
+    ],
+    "version": "b2d89c1c0a6b8026ba381be689ce32fcc252afd7e70509c49e06824d4554b00f",
+    "independentCoverage": [],
+    "heard": "accepted",
+    "curatedQuality": {
+      "retainedTypes": 1,
+      "worstThreeWindowMedianPitchPercent": 0.69,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 13,
+      "gainCorrection": 0.5,
+      "calibratedPeak": 0.15177,
+      "qualityEvidence": "artifacts/v035/curated/garrulax_canorus/quality.json"
+    },
+    "reviewedOn": "2026-12-02"
+  },
+  "oriolus_chinensis": {
+    "name": {
+      "zh": "黑枕黄鹂",
+      "en": "Black-naped Oriole",
+      "scientific": "Oriolus chinensis"
+    },
+    "archiveRecordingIds": [
+      "INAT126974",
+      "INAT126985",
+      "INAT126987"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 42.73,
+    "scope": "本机非商业精选播放已核",
+    "status": "已入个人馆藏",
+    "reason": "已测独立录音对照，叫型与听感待人工确认。",
+    "rights": [
+      {
+        "id": "inat126974",
+        "source": "https://www.inaturalist.org/observations/72968799",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "f712c6512383364b5aaa8150243a9a7f1472ed96fde60e5064aff4d2f109886a"
+      }
+    ],
+    "version": "140751d50ce37296a1ec165b997d112b932aa6c93635ad792d3c9749acadcd2d",
+    "independentCoverage": [
+      0.5439
+    ],
+    "heard": "accepted",
+    "curatedQuality": {
+      "retainedTypes": 2,
+      "worstThreeWindowMedianPitchPercent": 6.91,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 14,
+      "gainCorrection": 2.5168,
+      "calibratedPeak": 0.29728,
+      "qualityEvidence": "artifacts/v035/curated/oriolus_chinensis/quality.json"
+    },
+    "reviewedOn": "2026-12-02"
+  },
+  "copsychus_saularis": {
+    "name": {
+      "zh": "鹊鸲",
+      "en": "Oriental Magpie-Robin",
+      "scientific": "Copsychus saularis"
+    },
+    "archiveRecordingIds": [
+      "INAT121722",
+      "INAT121743",
+      "INAT121746"
+    ],
+    "matchedOriginals": 3,
+    "plateVerified": true,
+    "oldPitchPercent": 10.3,
+    "scope": "本机非商业精选播放已核",
+    "status": "叫型需复核",
+    "reason": "独立录音频谱覆盖偏低，先核对是否同叫型。",
+    "rights": [
+      {
+        "id": "xc126472",
+        "source": "https://commons.wikimedia.org/wiki/File:Copsychus_saularis_-_Oriental_Magpie-Robin_XC126472.ogg",
+        "license": "CC-BY-SA-3.0",
+        "sha256": "e34ecc6da7c1f6707251bc32a0336de5651e26e88848ba436fac8afb493d5184"
+      }
+    ],
+    "version": "976c60e840fbd8fa0c0a0e2acb97174b1fb838ae0ff4c1a86d2730c0622d6fc4",
+    "independentCoverage": [
+      0.3471,
+      0.2123
+    ],
+    "heard": "unheard",
+    "curatedQuality": {
+      "retainedTypes": 4,
+      "worstThreeWindowMedianPitchPercent": 4.51,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 10,
+      "gainCorrection": 0.9515,
+      "calibratedPeak": 0.13525,
+      "qualityEvidence": "artifacts/v035/curated/copsychus_saularis/quality.json"
+    }
+  },
+  "halcyon_smyrnensis": {
+    "name": {
+      "zh": "白胸翡翠",
+      "en": "White-throated Kingfisher",
+      "scientific": "Halcyon smyrnensis"
+    },
+    "archiveRecordingIds": [
+      "INAT57408"
+    ],
+    "matchedOriginals": 1,
+    "plateVerified": true,
+    "oldPitchPercent": 2.25,
+    "scope": "本机非商业精选播放已核",
+    "status": "已入个人馆藏",
+    "reason": "已测独立录音对照，叫型与听感待人工确认。",
+    "rights": [
+      {
+        "id": "inat57408",
+        "source": "https://www.inaturalist.org/observations/37582405",
+        "license": "CC-BY-4.0",
+        "sha256": "dcb084da3ed58c80895379537d82038b82687721502a5ce18dfacdebe4695448"
+      }
+    ],
+    "version": "a163f267a4b8d0daf9fb993cedda00d49500443447b8cb720ec0c8b63e50c175",
+    "independentCoverage": [
+      0.5385
+    ],
+    "heard": "accepted",
+    "curatedQuality": {
+      "retainedTypes": 3,
+      "worstThreeWindowMedianPitchPercent": 5.77,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 10,
+      "gainCorrection": 1.2264,
+      "calibratedPeak": 0.17789,
+      "qualityEvidence": "artifacts/v035/curated/halcyon_smyrnensis/quality.json"
+    },
+    "reviewedOn": "2026-12-02"
+  },
+  "lanius_schach": {
+    "name": {
+      "zh": "棕背伯劳",
+      "en": "Long-tailed Shrike",
+      "scientific": "Lanius schach"
+    },
+    "archiveRecordingIds": [
+      "INAT112023",
+      "INAT112024",
+      "INAT112026"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 192.9,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "两条确证原件共 39 段，候选仍存在音高偏差或与其它类型难区分。第三条原件归属有歧义。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "leiothrix_lutea": {
+    "name": {
+      "zh": "红嘴相思鸟",
+      "en": "Red-billed Leiothrix",
+      "scientific": "Leiothrix lutea"
+    },
+    "archiveRecordingIds": [
+      "INAT112262",
+      "INAT112267",
+      "INAT112269"
+    ],
+    "matchedOriginals": 3,
+    "plateVerified": true,
+    "oldPitchPercent": 45.97,
+    "scope": "本机非商业精选播放已核",
+    "status": "已入个人馆藏",
+    "reason": "已测独立录音对照，叫型与听感待人工确认。",
+    "rights": [
+      {
+        "id": "inat112267",
+        "source": "https://www.inaturalist.org/observations/58246190",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "f9095a1c31016d1764fd553617f17c4fb09dba936821e7c279144e124465e96c"
+      }
+    ],
+    "version": "eedac724cb822b928cdee1b19fd8aa606648d67d09001519a6b355f70ba059c9",
+    "independentCoverage": [
+      0.4359,
+      -0.0218
+    ],
+    "heard": "accepted",
+    "curatedQuality": {
+      "retainedTypes": 2,
+      "worstThreeWindowMedianPitchPercent": 4.24,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 11,
+      "gainCorrection": 0.8516,
+      "calibratedPeak": 0.11184,
+      "qualityEvidence": "artifacts/v035/curated/leiothrix_lutea/quality.json"
+    },
+    "reviewedOn": "2026-12-02"
+  },
+  "pericrocotus_divaricatus": {
+    "name": {
+      "zh": "灰山椒鸟",
+      "en": "Ashy Minivet",
+      "scientific": "Pericrocotus divaricatus"
+    },
+    "archiveRecordingIds": [
+      "INAT76954",
+      "INAT76955"
+    ],
+    "matchedOriginals": 1,
+    "plateVerified": true,
+    "oldPitchPercent": 12.13,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "核准原件只有 20 个分段，另一条原件无直接链接。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "pterorhinus_chinensis": {
+    "name": {
+      "zh": "黑喉噪鹛",
+      "en": "Black-throated Laughingthrush",
+      "scientific": "Pterorhinus chinensis"
+    },
+    "archiveRecordingIds": [
+      "INAT112371",
+      "INAT112374"
+    ],
+    "matchedOriginals": 1,
+    "plateVerified": true,
+    "oldPitchPercent": 20.61,
+    "scope": "本机非商业精选播放已核",
+    "status": "已入个人馆藏",
+    "reason": "只用已核实原件测量，暂缺独立同叫型录音。",
+    "rights": [
+      {
+        "id": "inat112374",
+        "source": "https://www.inaturalist.org/observations/37300668",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "461da0c6e81ff2dca93ad756e7bba5348e68251f3368d3fa9035b3a8c06df21b"
+      }
+    ],
+    "version": "25d2cdc6013c3421ea679ce2eebc23dcddac0f70ad9b57f5af6fbbfe2ff17f0d",
+    "independentCoverage": [],
+    "heard": "accepted",
+    "curatedQuality": {
+      "retainedTypes": 2,
+      "worstThreeWindowMedianPitchPercent": 6.65,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 12,
+      "gainCorrection": 1.4816,
+      "calibratedPeak": 0.19573,
+      "qualityEvidence": "artifacts/v035/curated/pterorhinus_chinensis/quality.json"
+    },
+    "reviewedOn": "2026-12-02"
+  },
+  "pterorhinus_perspicillatus": {
+    "name": {
+      "zh": "黑脸噪鹛",
+      "en": "Masked Laughingthrush",
+      "scientific": "Pterorhinus perspicillatus"
+    },
+    "archiveRecordingIds": [
+      "INAT112405",
+      "INAT112406",
+      "INAT112408"
+    ],
+    "matchedOriginals": 3,
+    "plateVerified": false,
+    "oldPitchPercent": 69.8,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "三条确证原件共 44 段，仍无合格精选类型，缺匹配图谱。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "pycnonotus_jocosus": {
+    "name": {
+      "zh": "红耳鹎",
+      "en": "Red-whiskered Bulbul",
+      "scientific": "Pycnonotus jocosus"
+    },
+    "archiveRecordingIds": [
+      "INAT165632",
+      "INAT165656",
+      "INAT165676"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 42.59,
+    "scope": "本机非商业精选播放已核",
+    "status": "等人工试听",
+    "reason": "已测独立录音对照，叫型与听感待人工确认。",
+    "rights": [
+      {
+        "id": "commons-whiskered-pune",
+        "source": "https://commons.wikimedia.org/wiki/File:Pycnonotus_jocosus_Pune_(27_April_2023).ogg",
+        "license": "CC-BY-SA-4.0",
+        "sha256": "375a090c78bd9420959b2538455fd4ca338cb8398d10508ce63a108771b815f4"
+      }
+    ],
+    "version": "cb8c3ecb0ff9fe3dbc9e1e4b1919e8e9b44727bf91f4749a0a601dd481ce01e9",
+    "independentCoverage": [
+      0.498,
+      0.4895
+    ],
+    "heard": "unheard",
+    "curatedQuality": {
+      "retainedTypes": 1,
+      "worstThreeWindowMedianPitchPercent": 3.47,
+      "retainedObservedCadences": 2,
+      "renderedSeconds": 60,
+      "continuousPhrases": 14,
+      "gainCorrection": 0.9005,
+      "calibratedPeak": 0.21189,
+      "qualityEvidence": "artifacts/v035/curated/pycnonotus_jocosus/quality.json"
+    }
+  },
+  "turdus_hortulorum": {
+    "name": {
+      "zh": "灰背鸫",
+      "en": "Grey-backed Thrush",
+      "scientific": "Turdus hortulorum"
+    },
+    "archiveRecordingIds": [
+      "INAT189475",
+      "INAT189476",
+      "INAT189477"
+    ],
+    "matchedOriginals": 0,
+    "plateVerified": false,
+    "oldPitchPercent": 24.91,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "缺已核实录音原件",
+    "reason": "三个归档录音的原始观察均未定位，图谱待核。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "aegithalos_concinnus": {
+    "name": {
+      "zh": "红头长尾山雀",
+      "en": "Black-throated Tit",
+      "scientific": "Aegithalos concinnus"
+    },
+    "archiveRecordingIds": [
+      "INAT73821",
+      "INAT73823",
+      "INAT73824"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": false,
+    "oldPitchPercent": 82.13,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "两个确证原件共 19 段，第三条归属证据不足。已找到 Gould 的图谱候选，可待声音通过后补入。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "cyanoderma_ruficeps": {
+    "name": {
+      "zh": "红头穗鹛",
+      "en": "Rufous-capped Babbler",
+      "scientific": "Cyanoderma ruficeps"
+    },
+    "archiveRecordingIds": [
+      "INAT176767",
+      "INAT176781"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 2.15,
+    "scope": "本机非商业精选播放已核",
+    "status": "已入个人馆藏",
+    "reason": "只用已核实原件测量，暂缺独立同叫型录音。",
+    "rights": [
+      {
+        "id": "inat176767",
+        "source": "https://www.inaturalist.org/observations/76874755",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "978ae83a7fda9e2fb1158befb7a48d392adf4dd1d02100891529f6063f9fde25"
+      },
+      {
+        "id": "inat176781",
+        "source": "https://www.inaturalist.org/observations/76417279",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "95feecb40cd34c16115bf6bc48b5e99cf2b7fee4b2f2283b1111f2f46c27cdae"
+      }
+    ],
+    "version": "9dfb535466fe1346f0e3e26f191edf516b286561441007f8283c8b8037d65679",
+    "independentCoverage": [],
+    "heard": "accepted",
+    "curatedQuality": {
+      "retainedTypes": 1,
+      "worstThreeWindowMedianPitchPercent": 1.53,
+      "retainedObservedCadences": 2,
+      "renderedSeconds": 60,
+      "continuousPhrases": 14,
+      "gainCorrection": 2.8,
+      "calibratedPeak": 0.19701,
+      "qualityEvidence": "artifacts/v035/curated/cyanoderma_ruficeps/quality.json"
+    },
+    "reviewedOn": "2026-12-02"
+  },
+  "emberiza_elegans": {
+    "name": {
+      "zh": "黄喉鹀",
+      "en": "Yellow-throated Bunting",
+      "scientific": "Emberiza elegans"
+    },
+    "archiveRecordingIds": [
+      "INAT93903"
+    ],
+    "matchedOriginals": 0,
+    "plateVerified": true,
+    "oldPitchPercent": 48.19,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "缺已核实录音原件",
+    "reason": "唯一拟合录音缺已核原件，且旧版最差音高偏差 48.19%。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "sittiparus_varius": {
+    "name": {
+      "zh": "杂色山雀",
+      "en": "Varied Tit",
+      "scientific": "Sittiparus varius"
+    },
+    "archiveRecordingIds": [
+      "INAT137160"
+    ],
+    "matchedOriginals": 1,
+    "plateVerified": true,
+    "oldPitchPercent": 89.05,
+    "scope": "本机非商业精选播放已核",
+    "status": "已入个人馆藏",
+    "reason": "只用已核实原件测量，暂缺独立同叫型录音。",
+    "rights": [
+      {
+        "id": "inat137160",
+        "source": "https://www.inaturalist.org/observations/71480163",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "6e3bb86bc97b8079c468da069287f24efa02d61dfcd647a431b51376af344696"
+      }
+    ],
+    "version": "27341326321a5f322204942efe903f45e7247420c32bc9c70534a0ed46160f00",
+    "independentCoverage": [],
+    "heard": "accepted",
+    "curatedQuality": {
+      "retainedTypes": 1,
+      "worstThreeWindowMedianPitchPercent": 10.25,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 11,
+      "gainCorrection": 2.8,
+      "calibratedPeak": 0.15045,
+      "qualityEvidence": "artifacts/v035/curated/sittiparus_varius/quality.json"
+    },
+    "reviewedOn": "2026-12-02"
+  },
+  "enicurus_maculatus": {
+    "name": {
+      "zh": "斑背燕尾",
+      "en": "Spotted Forktail",
+      "scientific": "Enicurus maculatus"
+    },
+    "archiveRecordingIds": [
+      "INAT121903"
+    ],
+    "matchedOriginals": 1,
+    "plateVerified": true,
+    "oldPitchPercent": 36.4,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "清晰的高频类型音高或音色对照仍不达标。唯一剩余类型约 474 Hz，未能排除溪流背景，只得到一个孤立音节。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "monticola_solitarius": {
+    "name": {
+      "zh": "蓝矶鸫",
+      "en": "Blue Rock Thrush",
+      "scientific": "Monticola solitarius"
+    },
+    "archiveRecordingIds": [
+      "INAT125353",
+      "INAT125357"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 11.66,
+    "scope": "本机非商业精选播放已核",
+    "status": "叫型需复核",
+    "reason": "独立录音频谱覆盖偏低，先核对是否同叫型。",
+    "rights": [
+      {
+        "id": "inat125353",
+        "source": "https://www.inaturalist.org/observations/80738682",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "8707b018d9e2d7b86a5e7292520a898cd68d758a54e477bf85c2bb99d9fa3dfd"
+      },
+      {
+        "id": "inat125357",
+        "source": "https://www.inaturalist.org/observations/189046664",
+        "license": "CC-BY-NC-4.0",
+        "sha256": "8a84db7b6823553b7b9145cbe1afb1a1d7d4e412367718afbc60e049dc1c36fa"
+      }
+    ],
+    "version": "0675c7ce7075d37452c3680324b95e66aa8aebd4e2d7c68430fd477069affd7f",
+    "independentCoverage": [
+      0.2943
+    ],
+    "heard": "unheard",
+    "curatedQuality": {
+      "retainedTypes": 2,
+      "worstThreeWindowMedianPitchPercent": 1.25,
+      "retainedObservedCadences": 3,
+      "renderedSeconds": 60,
+      "continuousPhrases": 14,
+      "gainCorrection": 2.4356,
+      "calibratedPeak": 0.3266,
+      "qualityEvidence": "artifacts/v035/curated/monticola_solitarius/quality.json"
+    }
+  },
+  "zoothera_aurea": {
+    "name": {
+      "zh": "白氏地鸫",
+      "en": "White’s Thrush",
+      "scientific": "Zoothera aurea"
+    },
+    "archiveRecordingIds": [
+      "INAT194444",
+      "INAT194445"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": true,
+    "oldPitchPercent": 48.58,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "两条确证原件各 19 和 22 段，且许可不同，缺可单独支持完整精选的原件。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  },
+  "psilopogon_haemacephalus": {
+    "name": {
+      "zh": "赤胸拟啄木鸟",
+      "en": "Coppersmith Barbet",
+      "scientific": "Psilopogon haemacephalus"
+    },
+    "archiveRecordingIds": [
+      "INAT208332",
+      "INAT208335"
+    ],
+    "matchedOriginals": 2,
+    "plateVerified": false,
+    "oldPitchPercent": 578.63,
+    "scope": "旧版拟合的完整使用依据待核",
+    "status": "精选或质量未达标",
+    "reason": "有许可来源。达到分割门槛的录音仍有音高或音色偏差，历史图谱有候选，尚未收录。",
+    "rights": [],
+    "version": null,
+    "independentCoverage": [],
+    "heard": "unheard"
+  }
+}

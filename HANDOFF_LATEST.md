@@ -1,5 +1,9 @@
 # 最新交接
 
+## V0.3.5 批量个人馆藏
+
+在已准备个人馆藏的本机工作区，双击 `artifacts/v035/打开个人馆藏.command`。含珠颈斑鸠，共 8 个 Personal 包。默认个人配置为「全部馆藏」、随机、60 秒。全部 23 个候选可从本机 `artifacts/v035/listening/index.html` 访问。完整听审存档保存在本机 `artifacts/v035/user-hearing.json`。导入和核查方式见 [批量馆藏](BATCH_COLLECTION.md)。
+
 ## 1.0.0
 
 按 [使用说明](docs/USER_GUIDE.md) 下载并运行对应平台包。使用 Node.js 24、pnpm 11 和 Python 3.9+，先执行 `pnpm install --frozen-lockfile --ignore-scripts`，再在 macOS 执行 `python3 scripts/package-release.py` 重建三份发行包。脚本下载或复用官方 Electron 归档并校验，校验清单与安装文件在 `artifacts/release-1.0/dist/`。本机个人馆藏沿用其独立构建流程。

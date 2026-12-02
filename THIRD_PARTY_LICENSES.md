@@ -1,5 +1,9 @@
 # 第三方许可审查
 
+## V0.3.5 本机精选包
+
+新增七个个人使用包采用逐条核实的直接录音。白胸翡翠原件为 CC BY 4.0，其余六个均为 CC BY-NC 4.0。保留对应录音作者、原件地址、许可证和改编记录。原录音存于本机试听目录。黑枕黄鹂及杂色山雀配公有领域图谱。红耳鹎和鹊鸲新增独立试制素材分别为 CC BY-SA 4.0 和 CC BY-SA 3.0，范围为本机试验。公开分发仍按独立流程核查。 [逐项来源](data/pilots/personal-review-v035.json) · [补充录音归属](data/pilots/batch-source-review-v035.json) · [CC BY 4.0 法律文本](https://creativecommons.org/licenses/by/4.0/legalcode.en) · [CC BY-NC 4.0 法律文本](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en)
+
 ## 1.0.0 发行包
 
 Electron 43.8.13 采用 MIT，发布包随附官方 Electron 许可证及 Chromium 第三方许可清单。正式发行包仅含 Distribution 馆藏的合成参数、匹配图谱及相应署名。原始 Worklet 及上游版本保持原样。 [Electron 43.8.13 许可证](https://github.com/electron/electron/blob/v43.8.13/LICENSE)

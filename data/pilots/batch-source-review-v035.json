@@ -1,0 +1,38 @@
+[
+  {
+    "id": "xc126472",
+    "file": "xc126472.ogg",
+    "species": "copsychus_saularis",
+    "scientific": "Copsychus saularis",
+    "english": "Oriental Magpie-Robin",
+    "recordist": "Sudipto Roy",
+    "duration": 115.226,
+    "source": "https://commons.wikimedia.org/wiki/File:Copsychus_saularis_-_Oriental_Magpie-Robin_XC126472.ogg",
+    "media": "https://upload.wikimedia.org/wikipedia/commons/7/74/Copsychus_saularis_-_Oriental_Magpie-Robin_XC126472.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "licence": "CC-BY-SA-3.0",
+    "archive_id": "XC126472",
+    "state": "AVAILABLE",
+    "rightsHolder": "Sudipto Roy",
+    "sha256": "e34ecc6da7c1f6707251bc32a0336de5651e26e88848ba436fac8afb493d5184",
+    "review": "Original author, scientific name, media hash, and recording licence checked on the linked file description. Noncommercial local adaptation scope."
+  },
+  {
+    "id": "commons-whiskered-pune",
+    "file": "commons-whiskered-pune.ogg",
+    "species": "pycnonotus_jocosus",
+    "scientific": "Pycnonotus jocosus",
+    "english": "Red-whiskered Bulbul",
+    "recordist": "Ashwin Baindur",
+    "duration": 41.610145833333334,
+    "source": "https://commons.wikimedia.org/wiki/File:Pycnonotus_jocosus_Pune_(27_April_2023).ogg",
+    "media": "https://commons.wikimedia.org/wiki/File:Pycnonotus_jocosus_Pune_(27_April_2023).ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licence": "CC-BY-SA-4.0",
+    "archive_id": "Commons Pune 2023",
+    "state": "AVAILABLE",
+    "rightsHolder": "Ashwin Baindur",
+    "sha256": "375a090c78bd9420959b2538455fd4ca338cb8398d10508ce63a108771b815f4",
+    "review": "Original author, scientific name, media hash, and recording licence checked on the linked file description. Noncommercial local adaptation scope."
+  }
+]

@@ -16,6 +16,8 @@ Birdscape is an offline birdsong museum screensaver for macOS and Windows. It pa
 
 打开应用后可「预览屏保」或「设为屏保」。在「鸟类博物馆」选择「随机」和「60 秒」，图谱与近景主角的鸣声就会随展品一起更新。系统锁屏和休眠由系统独立管理。
 
+本机个人馆藏已完成新一批鸟种筛选与验收。审核、录音署名和测试摘要可在源码仓库查看。 [批量馆藏记录](BATCH_COLLECTION.md)
+
 ## 构建与运行
 
 使用 Node.js 24 和 pnpm 11，从项目根目录运行以下命令。

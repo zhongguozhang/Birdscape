@@ -23,7 +23,8 @@ let app;
 try {
   const profile = join(temporary, 'settings.json');
   const launch = async () => {
-    app = await _electron.launch({ args: [stage, '--user-data-dir=' + temporary] });
+    app = await _electron.launch({ executablePath: process.env.BIRDSCAPE_ELECTRON,
+      args: [stage, '--user-data-dir=' + temporary] });
     await app.evaluate(({ session }) => session.defaultSession.enableNetworkEmulation({ offline: true }));
     return await app.firstWindow();
   };
