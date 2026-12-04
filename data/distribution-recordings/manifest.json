@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "scope": "distribution",
+  "recordings": [
+    {
+      "id": "bl-w1cdr0001425-bd16",
+      "scientific": "Erithacus rubecula",
+      "recordist": "Lawrence Shove",
+      "rightsHolder": "The British Library Board",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Robin_%28Erithacus_rubecula%29_%28W1CDR0001425_BD16%29.ogg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "bf0384a6cbcf17ec18512c2d0d52029a2b0947d52ab944f01d4ee3022c5fb8fe"
+    },
+    {
+      "id": "commons-blackcap-arkhipov",
+      "scientific": "Sylvia atricapilla",
+      "recordist": "Vladimir Yu. Arkhipov",
+      "rightsHolder": "Vladimir Yu. Arkhipov",
+      "source": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla.ogg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "0ddb71e8509faf1e80be708853143c88ace75b7e0a40fc6ee6e6c7aa3f2db7c5"
+    },
+    {
+      "id": "bl-w1cdr0001520-bd24",
+      "scientific": "Sitta europaea",
+      "recordist": "Aubrey John Williams",
+      "rightsHolder": "The British Library Board",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Nuthatch_%28Sitta_europaea%29_%28W1CDR0001520_BD24%29.ogg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "a1ec02d26aae90360a43720850af537ee9ebc94f9ba183bdbb77b4c59847165d"
+    },
+    {
+      "id": "bl-w1cdr0001497-bd9",
+      "scientific": "Phylloscopus collybita",
+      "recordist": "Aubrey John Williams",
+      "rightsHolder": "The British Library Board",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiffchaff_%28Phylloscopus_collybita%29_%28W1CDR0001497_BD9%29.ogg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "e0ddbd3c131dd0bb61f85a36d8c3977326e2b55fd3b4bde866638fe6becf056e"
+    },
+    {
+      "id": "xc126472",
+      "scientific": "Copsychus saularis",
+      "recordist": "Sudipto Roy",
+      "rightsHolder": "Sudipto Roy",
+      "source": "https://commons.wikimedia.org/wiki/File:Copsychus_saularis_-_Oriental_Magpie-Robin_XC126472.ogg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sha256": "e34ecc6da7c1f6707251bc32a0336de5651e26e88848ba436fac8afb493d5184"
+    }
+  ],
+  "species": [
+    {
+      "id": "erithacus_rubecula",
+      "scientific": "Erithacus rubecula",
+      "chinese": "欧亚鸲",
+      "english": "European Robin",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon",
+        "valley"
+      ],
+      "status": "distribution",
+      "clips": [
+        {
+          "id": "phrase-1",
+          "path": "erithacus_rubecula-phrase-1.ogg",
+          "sha256": "1798a6d4d3c8e99994cf4146e5604dc8a4393838510d8f86187731fa06f05101",
+          "recording": "bl-w1cdr0001425-bd16",
+          "start": 1.38,
+          "end": 4.34,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.96,
+          "gain": 0.573743
+        },
+        {
+          "id": "phrase-2",
+          "path": "erithacus_rubecula-phrase-2.ogg",
+          "sha256": "ab145b99ab54414b06251f541682d82cc808766afbc4444aad1bf069f1560df5",
+          "recording": "bl-w1cdr0001425-bd16",
+          "start": 9.36,
+          "end": 11.6,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.24,
+          "gain": 0.553012
+        },
+        {
+          "id": "phrase-3",
+          "path": "erithacus_rubecula-phrase-3.ogg",
+          "sha256": "22e609faf6a3b05658ebf70159378aea8f023ff9d334f9de59f95ed4bc22faae",
+          "recording": "bl-w1cdr0001425-bd16",
+          "start": 20.17,
+          "end": 23.13,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.96,
+          "gain": 0.488089
+        },
+        {
+          "id": "phrase-4",
+          "path": "erithacus_rubecula-phrase-4.ogg",
+          "sha256": "baa6a8dd85615fecd3c746636718b7b4a2d746d6ed6209312ee9a3a7e39f4e7d",
+          "recording": "bl-w1cdr0001425-bd16",
+          "start": 26.42,
+          "end": 28.15,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 1.73,
+          "gain": 0.423793
+        }
+      ],
+      "image": {
+        "path": "erithacus_rubecula.webp",
+        "sha256": "059d867d582c5f9762612cefdd776e234dbfad33c056c36c79afc034b6766c1d"
+      },
+      "exhibit": {
+        "scientific": "Erithacus rubecula",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "range": {
+          "zh": "广布于欧洲，在英国和爱尔兰很常见。",
+          "en": "Widespread in Europe, including Britain and Ireland."
+        },
+        "habitat": {
+          "zh": "常见于落叶林、灌丛和庭园。",
+          "en": "Deciduous woodland, scrub and gardens."
+        },
+        "sources": [
+          "https://www.bto.org/learn/about-birds/birdfacts/robin",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-48/"
+        ],
+        "plate": {
+          "folio": "“Robin, or Redbreast” (European Robin) · Gould, The Birds of Great Britain, volume II, plate 48",
+          "author": "John Gould and Henry Constantine Richter",
+          "year": 1873,
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-48/",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      }
+    },
+    {
+      "id": "sylvia_atricapilla",
+      "scientific": "Sylvia atricapilla",
+      "chinese": "黑顶林莺",
+      "english": "Eurasian Blackcap",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "status": "distribution",
+      "clips": [
+        {
+          "id": "phrase-1",
+          "path": "sylvia_atricapilla-phrase-1.ogg",
+          "sha256": "581821df2914b117dad46320c66770dc405266f29d9cd6ba0726ffd7a1e89ea6",
+          "recording": "commons-blackcap-arkhipov",
+          "start": 0.96,
+          "end": 3,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.04,
+          "gain": 0.228115
+        },
+        {
+          "id": "phrase-2",
+          "path": "sylvia_atricapilla-phrase-2.ogg",
+          "sha256": "4d7feeefac1eb335c9b8c2ff1753949e858649c041d6cc2500d9c740030616aa",
+          "recording": "commons-blackcap-arkhipov",
+          "start": 8.17,
+          "end": 10.36,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.19,
+          "gain": 0.286127
+        },
+        {
+          "id": "phrase-3",
+          "path": "sylvia_atricapilla-phrase-3.ogg",
+          "sha256": "b8120943a0ac147f403c0f88acdacc91f26b2ec410f742fe7eeeaebc2daf1291",
+          "recording": "commons-blackcap-arkhipov",
+          "start": 14.6,
+          "end": 16.17,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 1.57,
+          "gain": 0.803374
+        }
+      ],
+      "image": {
+        "path": "sylvia_atricapilla.webp",
+        "sha256": "5fe1b566680d20bce5d0986bc7d372cbd98059eaee60d0afe6348d74da1a54d9"
+      },
+      "exhibit": {
+        "scientific": "Sylvia atricapilla",
+        "order": "Passeriformes",
+        "family": "Sylviidae",
+        "range": {
+          "zh": "见于欧洲多地，在不列颠的繁殖范围已向北扩展。",
+          "en": "Occurs across much of Europe, with a northward breeding expansion in Britain."
+        },
+        "habitat": {
+          "zh": "多见于有浓密林下植被的落叶林及灌丛。",
+          "en": "Deciduous woodland and scrub with dense undergrowth."
+        },
+        "sources": [
+          "https://www.bto.org/learn/about-birds/birdfacts/blackcap",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-60/"
+        ],
+        "plate": {
+          "folio": "“Blackcap” (Eurasian Blackcap) · Gould, The Birds of Great Britain, volume II, plate 60",
+          "author": "John Gould and Henry Constantine Richter",
+          "year": 1873,
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-60/",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      }
+    },
+    {
+      "id": "sitta_europaea",
+      "scientific": "Sitta europaea",
+      "chinese": "普通䴓",
+      "english": "Eurasian Nuthatch",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "status": "distribution",
+      "clips": [
+        {
+          "id": "phrase-1",
+          "path": "sitta_europaea-phrase-1.ogg",
+          "sha256": "8ad0379decd7fc7f1a1af476bf4da3f6c0720df94c9d9464cd4517a811008766",
+          "recording": "bl-w1cdr0001520-bd24",
+          "start": 8.23,
+          "end": 10.44,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.21,
+          "gain": 0.249829
+        },
+        {
+          "id": "phrase-2",
+          "path": "sitta_europaea-phrase-2.ogg",
+          "sha256": "d582a3770ad5476b43875a3d13e3348e3bbaad4e624f8aee0cf1f46c818f3c9c",
+          "recording": "bl-w1cdr0001520-bd24",
+          "start": 14.61,
+          "end": 16.99,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.38,
+          "gain": 0.270778
+        },
+        {
+          "id": "phrase-3",
+          "path": "sitta_europaea-phrase-3.ogg",
+          "sha256": "f28610a9ddf233f09ff51eaae3f16eef860bb766cc3e3df82ecea98f27c1dffc",
+          "recording": "bl-w1cdr0001520-bd24",
+          "start": 20.58,
+          "end": 23.23,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.65,
+          "gain": 0.348054
+        },
+        {
+          "id": "phrase-4",
+          "path": "sitta_europaea-phrase-4.ogg",
+          "sha256": "816fb9a493bc2c977862c9dd3e3ee6266d248db06200965004a39ee59188fc80",
+          "recording": "bl-w1cdr0001520-bd24",
+          "start": 36.12,
+          "end": 38.56,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.44,
+          "gain": 0.342655
+        }
+      ],
+      "image": {
+        "path": "sitta_europaea.webp",
+        "sha256": "34ac092e8ff993b6bc276c35833a3491dcaf24728695fceb261d9d7afdafc23c"
+      },
+      "exhibit": {
+        "scientific": "Sitta europaea",
+        "order": "Passeriformes",
+        "family": "Sittidae",
+        "range": {
+          "zh": "广布欧亚，在英国主要见于英格兰和威尔士等地。",
+          "en": "Widespread across Eurasia. The British range includes England and Wales."
+        },
+        "habitat": {
+          "zh": "常见于有成熟树木的落叶林。",
+          "en": "Deciduous woodland with mature trees."
+        },
+        "sources": [
+          "https://www.bto.org/learn/about-birds/birdfacts/nuthatch",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-22/"
+        ],
+        "plate": {
+          "folio": "“Nuthatch” (Eurasian Nuthatch) · Gould, The Birds of Great Britain, volume II, plate 22",
+          "author": "John Gould and Henry Constantine Richter",
+          "year": 1873,
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-22/",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      }
+    },
+    {
+      "id": "phylloscopus_collybita",
+      "scientific": "Phylloscopus collybita",
+      "chinese": "叽喳柳莺",
+      "english": "Common Chiffchaff",
+      "region": "europe",
+      "scenes": [
+        "day",
+        "afternoon",
+        "valley"
+      ],
+      "status": "distribution",
+      "clips": [
+        {
+          "id": "phrase-1",
+          "path": "phylloscopus_collybita-phrase-1.ogg",
+          "sha256": "0d880cba77a0e0136b8a3cf4f8a1203e4d4b949e4737c25c3b0f362fc37cd785",
+          "recording": "bl-w1cdr0001497-bd9",
+          "start": 5.28,
+          "end": 7.7,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.42,
+          "gain": 0.415705
+        },
+        {
+          "id": "phrase-2",
+          "path": "phylloscopus_collybita-phrase-2.ogg",
+          "sha256": "656d3aca181222273cb271e67855169f66100c3577d866df4239b2a6573cb92c",
+          "recording": "bl-w1cdr0001497-bd9",
+          "start": 17.18,
+          "end": 22.57,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 5.39,
+          "gain": 0.327016
+        },
+        {
+          "id": "phrase-3",
+          "path": "phylloscopus_collybita-phrase-3.ogg",
+          "sha256": "ed6fd7d00bd4b119995793dae289f0fcdb3eaddf0f1bf1fcf3df753707e56603",
+          "recording": "bl-w1cdr0001497-bd9",
+          "start": 29.17,
+          "end": 32.36,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 3.19,
+          "gain": 0.346826
+        },
+        {
+          "id": "phrase-4",
+          "path": "phylloscopus_collybita-phrase-4.ogg",
+          "sha256": "2e557e4f46c3fb48a537a1a25abeea073dc904fd507908a2dbee93c68af9a4f8",
+          "recording": "bl-w1cdr0001497-bd9",
+          "start": 37.15,
+          "end": 40.65,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 3.5,
+          "gain": 0.371887
+        }
+      ],
+      "image": {
+        "path": "phylloscopus_collybita.webp",
+        "sha256": "c4f488ecf3d2747f2ecc9bcd9c3c6db3030bc34e8057536e179392ee24e5b3fe"
+      },
+      "exhibit": {
+        "scientific": "Phylloscopus collybita",
+        "order": "Passeriformes",
+        "family": "Phylloscopidae",
+        "range": {
+          "zh": "在欧洲多地繁殖，英国的繁殖范围已扩展至苏格兰部分地区。",
+          "en": "Breeds across much of Europe, including parts of Scotland in the expanded British range."
+        },
+        "habitat": {
+          "zh": "偏好落叶林和灌丛，也见于公园和庭园。",
+          "en": "Deciduous woodland and scrub, also parks and gardens."
+        },
+        "sources": [
+          "https://www.bto.org/learn/about-birds/birdfacts/chiffchaff",
+          "https://historical-bird-plates.wells.ee/gould-britain/ii-66/"
+        ],
+        "plate": {
+          "folio": "“Chiff-chaff” (Common Chiffchaff) · Gould, The Birds of Great Britain, volume II, plate 66",
+          "author": "John Gould and Henry Constantine Richter",
+          "year": 1873,
+          "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-66/",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      }
+    },
+    {
+      "id": "copsychus_saularis",
+      "scientific": "Copsychus saularis",
+      "chinese": "鹊鸲",
+      "english": "Oriental Magpie-Robin",
+      "region": "east_asia_gardens",
+      "scenes": [
+        "day",
+        "afternoon"
+      ],
+      "exhibit": {
+        "scientific": "Copsychus saularis",
+        "order": "Passeriformes",
+        "family": "Muscicapidae",
+        "range": {
+          "zh": "见于南亚、东南亚和东亚部分地区。",
+          "en": "Occurs in parts of South, Southeast and East Asia."
+        },
+        "habitat": {
+          "zh": "疏林、庭园、林缘与城镇绿地。",
+          "en": "Open woodland, gardens, woodland edges and urban green spaces."
+        },
+        "sources": [
+          "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/",
+          "https://avifauna.hkbws.org.hk/",
+          "https://historical-bird-plates.wells.ee/gould-asia/iii-24/"
+        ],
+        "plate": {
+          "folio": "“Dial Bird” (Oriental Magpie-Robin) · Gould, The Birds of Asia, volume III, plate 24",
+          "author": "John Gould and Henry Constantine Richter",
+          "year": "1850–1883",
+          "source": "https://historical-bird-plates.wells.ee/gould-asia/iii-24/",
+          "original": "https://www.biodiversitylibrary.org/page/38533757",
+          "license": "Public Domain",
+          "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+        }
+      },
+      "status": "distribution",
+      "clips": [
+        {
+          "id": "phrase-1",
+          "path": "copsychus_saularis-phrase-1.ogg",
+          "sha256": "2075dfc37e13c0cdd2b9474428ecc7347667aee82630af6d17466624fdae7c9b",
+          "recording": "xc126472",
+          "start": 20.17,
+          "end": 20.565,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 128 kbps",
+          "duration": 0.395,
+          "gain": 3
+        },
+        {
+          "id": "phrase-2",
+          "path": "copsychus_saularis-phrase-2.ogg",
+          "sha256": "907fa0a1e67c3c0aa68e9c2db90d03d2f05bf7b3e6b2daf323c67965da172eab",
+          "recording": "xc126472",
+          "start": 35.05,
+          "end": 37.385,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.335,
+          "gain": 3
+        },
+        {
+          "id": "phrase-3",
+          "path": "copsychus_saularis-phrase-3.ogg",
+          "sha256": "0c12613e5575ffccbca94ba0df34d1fdfbf736991fdd5a7c7d43cb1257876f69",
+          "recording": "xc126472",
+          "start": 42.45,
+          "end": 42.865,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 0.415,
+          "gain": 3
+        },
+        {
+          "id": "phrase-4",
+          "path": "copsychus_saularis-phrase-4.ogg",
+          "sha256": "08087cdb4f7861a4832e78dd507b633d043c3331c881a5f1fb780021423ec55c",
+          "recording": "xc126472",
+          "start": 49.37,
+          "end": 52.005,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 64 kbps",
+          "duration": 2.638021,
+          "gain": 3
+        },
+        {
+          "id": "phrase-5",
+          "path": "copsychus_saularis-phrase-5.ogg",
+          "sha256": "c2041539ea6dd2a77541c6ce2d87ded5ad1057e009d2d70c443138898de8dd58",
+          "recording": "xc126472",
+          "start": 59.95,
+          "end": 62.165,
+          "callType": "song",
+          "quality": "technical-pass",
+          "edit": "Contiguous take with short boundary fades, mono at 48 kHz, preserved pitch/cadence, Opus 80 kbps",
+          "duration": 2.215,
+          "gain": 3
+        }
+      ],
+      "image": {
+        "path": "copsychus_saularis.webp",
+        "sha256": "258ee0d555ca74e2f45b6d4b26f6054fc2d59f796c473a9aa7c4d7ceaee83843"
+      }
+    }
+  ]
+}

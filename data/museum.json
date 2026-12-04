@@ -498,5 +498,51 @@
         "en": "The Met identifies Jūshimatsu as the Bengalese finch. MAK identifies the same Japanese bird name as Lonchura striata domestica in another historical work."
       }
     }
+  },
+  {
+    "id": "taeniopygia_guttata",
+    "synthesisId": "taeniopygia_guttata",
+    "scientific": "Taeniopygia guttata",
+    "english": "Zebra Finch",
+    "chinese": "斑胸草雀",
+    "historical": "Amadina castanotis",
+    "order": "Passeriformes",
+    "family": "Estrildidae",
+    "range": {
+      "zh": "澳大利亚大陆、帝汶及小巽他群岛。",
+      "en": "Mainland Australia, Timor and the Lesser Sunda Islands."
+    },
+    "habitat": {
+      "zh": "常见于近水的干燥疏林草地。",
+      "en": "Often found in dry wooded grasslands near water."
+    },
+    "voice": {
+      "zh": "图谱绘澳洲亚种。合成鸟鸣参考圈养斑胸草雀研究，未指定亚种。",
+      "en": "The plate shows the Australian subspecies. Synthesis follows captive zebra finch research at species level."
+    },
+    "sources": [
+      "https://australian.museum/learn/animals/birds/zebra-finch-taeniopygia-guttata/",
+      "https://search.macaulaylibrary.org/catalog?sort=rating_rank_desc&taxonCode=chefin1&view=list",
+      "https://doi.org/10.1038/s41467-018-06394-9",
+      "https://ioz.cas.cn/gb2018/xwdt/kyjz/202510/t20251009_7985282.html"
+    ],
+    "plate": {
+      "title": "Chestnut-eared Finch",
+      "author": "John Gould & Henry Constantine Richter",
+      "year": 1848,
+      "folio": "The Birds of Australia",
+      "plate": "iii-87",
+      "source": "https://historical-bird-plates.wells.ee/gould-australia/iii-87/",
+      "scan": "https://www.biodiversitylibrary.org/page/48286080",
+      "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-australia-v1/sheet-birdsAustraliav3Goul-0356.jpg",
+      "file": "/museum/taeniopygia_guttata.webp",
+      "download": "https://historical-bird-plates.wells.ee/img/gould-australia/iii-87-crop.webp",
+      "license": "Public Domain",
+      "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+      "mapping": {
+        "zh": "按 eBird/Clements 的广义斑胸草雀物种概念，图谱所绘澳洲种群为 T. g. castanotis；部分分类名录将其列为独立种。",
+        "en": "The plate depicts T. g. castanotis under the broad eBird/Clements species concept. Some checklists treat the Australian population as a separate species."
+      }
+    }
   }
 ]

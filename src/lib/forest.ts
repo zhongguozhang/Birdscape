@@ -1,5 +1,5 @@
 import catalog from '../../data/catalog.generated.json';
-import { birds, recordings, voiceSource, type Bird, type VoiceMode } from './catalog';
+import { birds, hasDistributionRecordings, recordings, voiceSource, type Bird, type VoiceMode } from './catalog';
 import { Soundscape, type Entry, type Mode } from './natural';
 import { limiterCurve, type Loudness } from './output';
 import type { Settings } from './settings';
@@ -60,7 +60,7 @@ export class ForestAudio {
   private constructor(private readonly settings: Settings) {
     this.mixing = settings;
     this.regions = settings.museumCollection === 'distribution' ? catalog.distributionRegions : catalog.regions;
-    this.mode = settings.museumCollection === 'distribution' ? 'physical' : settings.forestVoice;
+    this.mode = settings.museumCollection === 'distribution' && !hasDistributionRecordings ? 'physical' : settings.forestVoice;
     if (this.mode !== 'physical') this.sampleBank = new SampleBank(this.context);
     if (this.mode === 'mixed') this.activityPhase = Math.random() * Math.PI * 2;
   }

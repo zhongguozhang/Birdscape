@@ -37,10 +37,10 @@
     {
       "id": "taeniopygia_guttata",
       "scientific": "Taeniopygia guttata",
-      "english": "Zebra finch",
-      "chinese": null,
-      "source": "https://github.com/sha5b/Lyrebird/tree/37fa8b1bad4b6012013182fa1f78ac3288aa1a77",
-      "version": "Lyrebird 37fa8b1"
+      "english": "Zebra Finch",
+      "chinese": "斑胸草雀",
+      "source": "https://ioz.cas.cn/gb2018/xwdt/kyjz/202510/t20251009_7985282.html",
+      "version": "Clements species concept per Cornell Macaulay Library; Chinese Academy of Sciences, 2025"
     },
     {
       "id": "horornis_diphone",

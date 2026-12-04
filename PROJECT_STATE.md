@@ -1,5 +1,9 @@
 # 当前状态
 
+## V0.5.2 正式公开版 / Public release
+
+公开版包含 18 个完整展品，13 个实时合成物种和 5 个实地录音物种。50 种个人馆藏由独立本机资源提供。公开版支持混合自然森林、60 秒随机换展、双语「关于」及新版 macOS 菜单栏图标。下载包括 macOS Apple Silicon、Intel 及 Windows x64。 [发布页](https://github.com/zhongguozhang/Birdscape/releases/tag/v0.5.2) · [公开馆藏](COLLECTION.md)
+
 ## V0.4.2.1 正式公开版
 
 - 公开构建使用 Distribution 馆藏，包含 13 个合成鸟鸣条目、12 幅匹配图谱。支持 Apple Silicon、Intel Mac 和 Windows x64 三种下载。 [中英文使用说明](docs/USER_GUIDE.md)

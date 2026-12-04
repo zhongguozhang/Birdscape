@@ -11,15 +11,16 @@ export type Bird = {
 // Collection generation checks the manifest and every note before emitting this file.
 export const birds = catalog.birds as Bird[];
 export const personalSpecies = new Set<string>(catalog.personalSpecies);
-export const recordings: Record<string, { clips: SampleClip[]; trial: boolean }> = catalog.recordings;
+export const recordings: Record<string, { clips: SampleClip[]; trial: boolean; distribution?: boolean }> = catalog.recordings;
 export const hasRecordings = Object.keys(recordings).length > 0;
+export const hasDistributionRecordings = Object.values(recordings).some((voice) => voice.distribution);
 export type VoiceMode = 'physical' | 'sample' | 'mixed';
 
 export function voiceSource(bird: Bird, mode: VoiceMode, collection: 'distribution' | 'personal' | 'all') {
   const physical = bird.songs.length > 0;
-  if (collection === 'distribution') return physical ? 'physical' : undefined;
+  if (collection === 'distribution' && !hasDistributionRecordings) return physical ? 'physical' : undefined;
   const recording = recordings[bird.id];
-  const sample = !!recording && (collection === 'all' || !recording.trial);
+  const sample = !!recording && (collection === 'distribution' ? recording.distribution : collection === 'all' || !recording.trial);
   if (mode === 'sample') return sample ? 'sample' : undefined;
   if (physical) return 'physical';
   if (mode === 'mixed' && sample) return 'sample';
@@ -28,7 +29,7 @@ export function voiceSource(bird: Bird, mode: VoiceMode, collection: 'distributi
 export function inCollection(bird: Bird, collection: 'distribution' | 'personal' | 'all', mode: VoiceMode) {
   const source = voiceSource(bird, mode, collection);
   if (!source) return false;
-  const local = personalSpecies.has(bird.id) || !bird.songs.length;
+  const local = personalSpecies.has(bird.id) || !bird.songs.length && !recordings[bird.id]?.distribution;
   return collection === 'all' || local === (collection === 'personal');
 }
 

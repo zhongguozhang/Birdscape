@@ -1,4 +1,4 @@
-const { app, BrowserWindow, dialog, ipcMain, Menu, nativeImage, net, powerMonitor, protocol, screen, session, systemPreferences, Tray } = require('electron');
+const { app, BrowserWindow, dialog, ipcMain, Menu, nativeImage, net, powerMonitor, protocol, screen, session, shell, systemPreferences, Tray } = require('electron');
 const { readFileSync, writeFileSync, renameSync, existsSync, mkdirSync } = require('node:fs');
 const path = require('node:path');
 const { pathToFileURL } = require('node:url');
@@ -12,6 +12,7 @@ const { birds, exhibits, personalMuseum, recordings } = require('../data/catalog
 const personalMetadata = path.join(__dirname, '../data/personal-app.json');
 const personal = app.isPackaged && personalMuseum && existsSync(personalMetadata);
 const personalMac = personal && process.platform === 'darwin';
+const packagedMac = app.isPackaged && process.platform === 'darwin';
 if (personalMac) {
   app.setName('Birdscape');
   if (!app.commandLine.hasSwitch('user-data-dir')) {
@@ -121,6 +122,15 @@ function labels() {
   return words[language?.toLowerCase().startsWith('zh') ? 'zh' : 'en'];
 }
 
+async function showAbout() {
+  const text = labels();
+  const result = await dialog.showMessageBox({ type: 'info', title: text.about, message: `${text.title} ${app.getVersion()}`,
+    detail: text.aboutCredits, buttons: [text.aboutClose, text.aboutResources], defaultId: 0, cancelId: 0 });
+  if (result.response === 1) {
+    shell.showItemInFolder(path.join(app.getAppPath(), personal ? 'licenses' : 'THIRD_PARTY_LICENSES.md'));
+  }
+}
+
 function updateMenu() {
   const text = labels();
   settingsWindow?.setTitle(text.title);
@@ -128,12 +138,14 @@ function updateMenu() {
   if (process.platform === 'darwin') {
     Menu.setApplicationMenu(Menu.buildFromTemplate([{
       label: text.title,
-      submenu: [{ label: text.settings, click: showSettings }, { label: text.quit, role: 'quit' }]
+      submenu: [{ label: text.settings, click: showSettings }, { label: text.about, click: showAbout },
+        { type: 'separator' }, { label: text.quit, role: 'quit' }]
     }]));
   }
   tray.setContextMenu(Menu.buildFromTemplate([
     { label: text.preview, click: showSaver },
     { label: text.settings, click: showSettings },
+    { label: text.about, click: showAbout },
     { type: 'separator' },
     { label: text.quit, role: 'quit' }
   ]));
@@ -356,7 +368,7 @@ function mirrorSender(event) {
 }
 
 function loginState() {
-  if (!personalMac) return 'unavailable';
+  if (!packagedMac) return 'unavailable';
   const { status, openAtLogin } = app.getLoginItemSettings();
   return status === 'requires-approval' ? 'approval' : openAtLogin ? 'on' : 'off';
 }
@@ -415,7 +427,7 @@ else app.whenReady().then(() => {
     return trusted(event, settingsWindow) ? loginState() : 'unavailable';
   });
   ipcMain.handle('login:set', (event, open) => {
-    if (!personalMac || !trusted(event, settingsWindow) || typeof open !== 'boolean') throw new Error('Untrusted login item change');
+    if (!packagedMac || !trusted(event, settingsWindow) || typeof open !== 'boolean') throw new Error('Untrusted login item change');
     app.setLoginItemSettings({ openAtLogin: open });
     return loginState();
   });
@@ -444,8 +456,7 @@ else app.whenReady().then(() => {
     } else if (mirrorSender(event)) stopSaver();
   });
 
-  const icon = nativeImage.createFromPath(path.join(__dirname, 'tray.png'));
-  if (process.platform === 'darwin') icon.setTemplateImage(true);
+  const icon = nativeImage.createFromPath(path.join(__dirname, process.platform === 'darwin' ? 'trayTemplate.png' : 'tray.png'));
   tray = new Tray(icon);
   if (process.platform === 'win32') {
     Menu.setApplicationMenu(null);
@@ -483,7 +494,7 @@ else app.whenReady().then(() => {
       showSaver();
     }
   }, 1000);
-  menuOnly = personalMac && (app.commandLine.hasSwitch('menu-only') || app.getLoginItemSettings().wasOpenedAtLogin);
+  menuOnly = packagedMac && (app.commandLine.hasSwitch('menu-only') || app.getLoginItemSettings().wasOpenedAtLogin);
   app.on('activate', () => { if (!menuOnly && !saver) showSettings(); });
   app.on('second-instance', showSettings);
   if (menuOnly) {

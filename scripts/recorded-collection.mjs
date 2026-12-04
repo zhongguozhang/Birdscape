@@ -13,12 +13,12 @@ const https = (value) => { try { return new URL(value).protocol === 'https:'; } 
 const translated = (value) => text(value?.zh) && text(value?.en);
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'));
 
-export function addRecordedCollection(manifest, { birds, exhibits, copies, regions, personalSpecies }, localAsset) {
+export function addRecordedCollection(manifest, { birds, exhibits, copies, regions, personalSpecies }, localAsset, distribution = false) {
   const output = Object.create(null);
   if (!manifest) return output;
   const data = read(manifest);
   const directory = dirname(manifest);
-  assert.ok(data.schema === 1 && data.scope === 'local-noncommercial' && /^\d+\.\d+\.\d+$/.test(data.version));
+  assert.ok(data.schema === 1 && data.scope === (distribution ? 'distribution' : 'local-noncommercial') && /^\d+\.\d+\.\d+$/.test(data.version));
   const credits = new Map(data.recordings.map((row) => [row.id, row]));
   assert.equal(credits.size, data.recordings.length);
   for (const [identifier, row] of credits) {
@@ -27,7 +27,7 @@ export function addRecordedCollection(manifest, { birds, exhibits, copies, regio
   }
   for (const row of data.species) {
     assert.ok(id.test(row.id) && text(row.scientific) && text(row.english) && text(row.chinese) && !output[row.id]);
-    assert.ok(['audition', 'personal'].includes(row.status));
+    assert.ok(distribution ? row.status === 'distribution' : ['audition', 'personal'].includes(row.status));
     assert.ok(Array.isArray(row.clips) && row.clips.length >= 2 && row.clips.length <= 30);
     assert.equal(new Set(row.clips.map((clip) => clip.id)).size, row.clips.length);
     assert.equal(new Set(row.clips.map((clip) => clip.sha256)).size, row.clips.length);
@@ -80,7 +80,7 @@ export function addRecordedCollection(manifest, { birds, exhibits, copies, regio
     assert.ok(id.test(row.region) && row.scenes.length && row.scenes.every((scene) => sceneKeys.includes(scene)));
     const group = regions[row.region] ??= { day: [], afternoon: [], valley: [], night: [] };
     for (const scene of row.scenes) if (!group[scene].includes(row.id)) group[scene].push(row.id);
-    output[row.id] = { clips, trial: row.status === 'audition' };
+    output[row.id] = { clips, trial: row.status === 'audition', distribution };
   }
   return output;
 }

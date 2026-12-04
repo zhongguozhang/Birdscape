@@ -10,3 +10,11 @@
 swift scripts/make-mac-icon.swift artifacts/v041/approved/samples/erithacus_rubecula.webp /tmp/Birdscape.iconset
 iconutil -c icns /tmp/Birdscape.iconset -o desktop/Birdscape.icns
 ```
+
+## macOS 菜单栏图标
+
+菜单栏采用 Birdscape 原创的侧面鸣禽剪影。16 × 16 和 32 × 32 两份透明图用于普通和 Retina 显示器。macOS 会按菜单栏外观设定剪影颜色。原始轮廓由 `scripts/make-tray-icon.swift` 绘制，采用项目许可。
+
+```sh
+swift scripts/make-tray-icon.swift
+```

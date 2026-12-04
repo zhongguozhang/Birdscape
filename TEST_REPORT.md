@@ -1,5 +1,13 @@
 # 验收记录
 
+## V0.5.2 公开构建 / Public build
+
+- 类型检查与馆藏验证通过。18 个公开展品与声音来源匹配，20 段 Opus 录音片段与发布白名单哈希一致。
+- 固定 Lyrebird Worklet 原始 44/44 音节通过，音高误差中位数 4.5%。
+- macOS 两份 DMG 通过磁盘映像校验，应用通过本机临时签名校验。Windows x64 ZIP 完整解码，包内可执行文件为 x64 PE。
+- Apple Silicon 从 DMG 启动并进入预览，满一分钟的可见全屏验收因收到 Escape 而中止。用同一签名包在隔离后台窗口重新验收，禁用 Chromium 网络后，纯合成、真实鸣句及混合模式均通过。混合声景连续运行 64.7 秒，从欧乌鸫换展至欧亚鸲，前景声音对应，未见削波或非有限 PCM，测试停止后释放音频资源。
+- 下载后的 Gatekeeper、公证、实际系统锁屏、休眠和物理断网待验证。各平台的发布包自动化运行记录见 GitHub Actions。 [发布包验收](https://github.com/zhongguozhang/Birdscape/actions/workflows/release-smoke.yml)
+
 ## V0.4.2.1 内存与可靠性
 
 Apple M1 Max 上使用签名包、临时配置和 1440×900 的真实后台 Electron 窗口取样。音频仍在 Web Audio 中实时运行，扬声器静音。沿用 60 秒轮播、清晨森林、热闹档及 80% 音量。仅图谱、纯合成与混合组展示欧乌鸫和珠颈斑鸠。纯录音组以欧亚鸲替换欧乌鸫，伴唱池随可用音源变化。旧版两小时原始采样见 `artifacts/v042/final-2h.ndjson`。

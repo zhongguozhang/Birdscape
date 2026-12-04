@@ -1,5 +1,9 @@
 # 最新交接
 
+## V0.5.2 正式公开版 / Public release
+
+从 `main` 运行 `pnpm check`、`pnpm verify:collections` 和 `pnpm verify:synth`，在 macOS 上用 `python3 scripts/package-release.py` 制作三个平台的下载包。资源来自本仓库的 Distribution 清单，不依赖个人工作区。发布页保留 SHA-256 下载校验。 [构建](BUILD.md) · [下载](https://github.com/zhongguozhang/Birdscape/releases/tag/v0.5.2)
+
 ## V0.4.2.1 正式公开版
 
 公开下载为 `v0.4.2.1`，包含 Apple Silicon 和 Intel Mac DMG、Windows x64 便携 ZIP、校验文件及双语使用说明。默认产物路径 `artifacts/release-0.4.2.1/dist/`。公开构建仅使用 Distribution 馆藏，使用 `scripts/package-release.py` 构建，以及 `scripts/verify-release.mjs` 验证成品。 [正式发布页](https://github.com/zhongguozhang/Birdscape/releases/tag/v0.4.2.1) · [1.0.0 历史版](https://github.com/zhongguozhang/Birdscape/releases/tag/v1.0.0)

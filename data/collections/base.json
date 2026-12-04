@@ -6,7 +6,7 @@
   "schema": 1,
   "parameterFormat": "lyrebird-inventory-v1",
   "status": "released",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "species": [
     "parus_minor",
     "poecile_atricapillus",
@@ -28,11 +28,11 @@
     },
     "names": {
       "path": "data/bird-names.json",
-      "sha256": "69d02da23b2429e5454b2a69b395d43cb6bdc6e7189ab0c01dc90a80b3689dca"
+      "sha256": "4b7d0276aa985c9754a6b58f1ffd1281b723c6f5247ef3f78ae00005173abc4c"
     },
     "exhibits": {
       "path": "data/museum.json",
-      "sha256": "9f3ebf6bfbaff43902ebf5f5e2610ca449ad686bae455a12cd6adf634e74f2cf"
+      "sha256": "5a9b680fd24dca0c953dda37d28cccd317039727bd4b6f635dfd400954c6e4a6"
     },
     "calibration": {
       "path": "data/calibration.json",
@@ -91,6 +91,10 @@
     "lonchura_striata": {
       "path": "static/museum/lonchura_striata.jpg",
       "sha256": "5dbe7da075705c140458fa2b9e4356b31fc612c7fbaf82f383afee4d6afb4f58"
+    },
+    "taeniopygia_guttata": {
+      "path": "static/museum/taeniopygia_guttata.webp",
+      "sha256": "6c80cb7599841c5e2dc47c56d5fdf7f84ba5bbfca6fd55b2f96fd0914be29785"
     }
   }
 }

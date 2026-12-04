@@ -262,7 +262,15 @@ export function readCollections(base = basePath, directory = resolve(root, 'data
     }
     manifests.push(pack);
   }
-  const recordings = addRecordedCollection(sampleManifest, { birds, exhibits, copies, regions, personalSpecies }, localAsset);
+  const releaseDirectory = resolve(root, 'data/distribution-recordings');
+  const releaseIndex = resolve(releaseDirectory, 'release.json');
+  const distribution = !personalDirectory && !previewDirectory && !previewManifest && directory === resolve(root, 'data/collections') && existsSync(releaseIndex);
+  const distributionManifest = distribution ? localAsset(releaseDirectory, read(releaseIndex)) : undefined;
+  const recordings = addRecordedCollection(distributionManifest ?? sampleManifest,
+    { birds, exhibits, copies, regions, personalSpecies }, localAsset, distribution);
+  if (distribution) {
+    for (const [region, scenes] of Object.entries(regions)) distributionRegions[region] = scenes;
+  }
   return { birds, exhibits, copies, manifests, regions, distributionRegions, syrinxCalibration, personalSpecies, recordings };
 }
 

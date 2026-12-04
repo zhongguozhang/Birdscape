@@ -1,6 +1,6 @@
 <script lang="ts">
   import { collectionExhibits, museumWords, personalMuseum, type MuseumPreferences } from './museum';
-  import { hasRecordings } from './catalog';
+  import { hasDistributionRecordings, hasRecordings } from './catalog';
   import type { Language } from './settings';
   import type { ForestPreferences } from './forest';
   import forestWords from '../../data/forest-i18n.json';
@@ -13,6 +13,7 @@
   const layouts = ['auto', 'center', 'wide'] as const;
   let t = $derived(museumWords[language]);
   let exhibits = $derived(collectionExhibits(settings.museumCollection, settings.forestVoice));
+  const favoriteExhibits = collectionExhibits('all', 'mixed');
 </script>
 
 <fieldset>
@@ -29,7 +30,7 @@
       </label>
       {#if !exhibits.length}<small class="wide">{t.empty}</small>{/if}
     {/if}
-    {#if hasRecordings && settings.museumCollection !== 'distribution'}
+    {#if settings.museumCollection === 'distribution' ? hasDistributionRecordings : hasRecordings}
       <label class="wide">{forest.voiceMode}
         <select aria-label={forest.voiceMode} bind:value={settings.forestVoice} onchange={save}>
           <option value="physical">{forest.physicalMode}</option>
@@ -84,9 +85,12 @@
       <label><input type="checkbox" bind:checked={settings.museumInfo} onchange={save} /> {t.detail}</label>
       <label><input type="checkbox" bind:checked={settings.museumWave} onchange={save} /> {t.wave}</label>
     </div>
-    <label class="wide">{t.favorites}<select multiple size="3" bind:value={settings.museumFavorites} onchange={save}>
-      {#each exhibits as item (item.id)}<option value={item.id}>{language === 'zh' ? item.chinese : item.english}</option>{/each}
-    </select></label>
+    <label class="wide">{t.favorites}<select aria-label={t.favorites} multiple size="3" bind:value={settings.museumFavorites} onchange={save}>
+      {#each favoriteExhibits as item (item.id)}<option value={item.id}>{language === 'zh' ? item.chinese : item.english}</option>{/each}
+    </select><small>{t.speciesCount.replace('{count}', String(favoriteExhibits.length))}</small></label>
+    {#if exhibits.length < favoriteExhibits.length}
+      <small class="wide">{t.playableCount.replace('{count}', String(exhibits.length))}</small>
+    {/if}
     {#if settings.museumOrder === 'favorites' && !settings.museumFavorites.length}<small class="wide">{t.favoritesHint}</small>{/if}
   {/if}
 </fieldset>

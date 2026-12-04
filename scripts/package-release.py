@@ -18,6 +18,7 @@ TARGETS = ("darwin-arm64", "darwin-x64", "win32-x64")
 BUNDLE_ID = "org.birdscape.desktop"
 DATA_FILES = ("catalog.generated.json", "forest-defaults.json", "i18n.json", "museum-defaults.json")
 PUBLIC_DOCS = ("LICENSE", "THIRD_PARTY_LICENSES.md", "UPSTREAM_PROVENANCE.md", "docs/USER_GUIDE.md", "docs/BIRD_ICON.md")
+RELEASE_CREDITS = ("NOTICE.md", "AUDIO_CREDITS.md", "ARTWORK_CREDITS.md", "COLLECTION.md")
 MEDIA_SUFFIXES = {".wav", ".m4a", ".ogg", ".mp3", ".flac"}
 
 
@@ -76,7 +77,7 @@ def app_files(destination, package, source=ROOT):
     destination.mkdir(parents=True)
     keys = ("name", "productName", "description", "version", "main", "license")
     (destination / "package.json").write_text(json.dumps({key: package[key] for key in keys}) + "\n", encoding="utf-8")
-    files = [*(f"desktop/{name}" for name in ("main.cjs", "preload.cjs", "tray.png")),
+    files = [*(f"desktop/{name}" for name in ("main.cjs", "preload.cjs", "tray.png", "trayTemplate.png", "trayTemplate@2x.png")),
              *(f"data/{name}" for name in DATA_FILES),
              *(f"vendor/lyrebird/{name}" for name in ("LICENSE", "NOTICE.md", "CITATION.cff"))]
     for relative in files:
@@ -85,6 +86,9 @@ def app_files(destination, package, source=ROOT):
         shutil.copyfile(source / relative, target)
     for name in PUBLIC_DOCS:
         copy_asset(name, destination)
+    for name in RELEASE_CREDITS:
+        if (ROOT / name).is_file():
+            copy_asset(name, destination)
     shutil.copytree(source / "build", destination / "build", ignore=shutil.ignore_patterns(".DS_Store", "*.map"))
 
 
@@ -92,14 +96,29 @@ def app_payload(destination, package):
     app_files(destination, package)
     for credits in (ROOT / "data/collections").glob("**/*credits.json"):
         copy_asset(credits.relative_to(ROOT), destination)
+    recording_manifest = ROOT / "data/distribution-recordings/manifest.json"
+    approved_audio = {}
+    if recording_manifest.is_file():
+        copy_asset(recording_manifest.relative_to(ROOT), destination)
+        for row in json.loads(recording_manifest.read_text())["species"]:
+            for clip in row["clips"]:
+                digest = clip["sha256"]
+                file = f"recorded-{row['id']}-{clip['id']}-{digest[:12]}.ogg"
+                approved_audio[f"build/collection-assets/{file}"] = digest
+    present_audio = {}
     for path in destination.rglob("*"):
-        if path.name.startswith(".env") or path.suffix.lower() in MEDIA_SUFFIXES:
+        if path.name.startswith(".env"):
             raise ValueError(f"Unexpected release asset: {path.relative_to(destination)}")
+        if path.suffix.lower() in MEDIA_SUFFIXES:
+            present_audio[path.relative_to(destination).as_posix()] = checksum(path)
+    if present_audio != approved_audio:
+        raise ValueError("The released audio files differ from the reviewed Distribution assets")
 
 
 def public_catalog():
     catalog = json.loads((ROOT / "data/catalog.generated.json").read_text())
-    if catalog["personalMuseum"] or catalog["personalSpecies"] or catalog.get("recordings"):
+    if catalog["personalMuseum"] or catalog["personalSpecies"] or any(
+            voice["trial"] or not voice.get("distribution") for voice in catalog.get("recordings", {}).values()):
         raise ValueError("Only the public Distribution catalog can be packaged")
     return len(catalog["birds"]), len(catalog["exhibits"])
 
