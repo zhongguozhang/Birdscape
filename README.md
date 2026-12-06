@@ -10,7 +10,9 @@ The public 3D preview animates all 18 public exhibits with layered depth and sub
 
 [3D preview downloads / 3D 预览下载](https://github.com/zhongguozhang/Birdscape/releases/tag/living-plate-preview) · [Video and artwork credits / 视频与图谱署名](docs/LIVING_PLATE.md)
 
-<!-- living-plate-video -->
+https://github.com/user-attachments/assets/e2649fc3-0bd3-41c6-977a-8d29e782a0a9
+
+[下载 MP4 / Download MP4](https://github.com/zhongguozhang/Birdscape/releases/download/living-plate-preview/Birdscape-Living-Plate-25s.mp4) · 公开版无声 / Silent public cut
 
 ## 简体中文
 
