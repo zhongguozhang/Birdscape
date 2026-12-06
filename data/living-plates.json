@@ -1,0 +1,23 @@
+{
+  "revision": "db82b62790c4a664",
+  "species": [
+    "turdus_merula",
+    "parus_minor",
+    "luscinia_megarhynchos",
+    "troglodytes_troglodytes",
+    "cuculus_canorus",
+    "strix_aluco",
+    "perisoreus_infaustus",
+    "poecile_atricapillus",
+    "horornis_diphone",
+    "zosterops_japonicus",
+    "lonchura_striata",
+    "taeniopygia_guttata",
+    "upupa_epops",
+    "erithacus_rubecula",
+    "sylvia_atricapilla",
+    "sitta_europaea",
+    "phylloscopus_collybita",
+    "copsychus_saularis"
+  ]
+}

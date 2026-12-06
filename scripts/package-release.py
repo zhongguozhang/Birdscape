@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TARGETS = ("darwin-arm64", "darwin-x64", "win32-x64")
 BUNDLE_ID = "org.birdscape.desktop"
 DATA_FILES = ("catalog.generated.json", "forest-defaults.json", "i18n.json", "museum-defaults.json")
-PUBLIC_DOCS = ("LICENSE", "THIRD_PARTY_LICENSES.md", "UPSTREAM_PROVENANCE.md", "docs/USER_GUIDE.md", "docs/BIRD_ICON.md")
+PUBLIC_DOCS = ("LICENSE", "THIRD_PARTY_LICENSES.md", "UPSTREAM_PROVENANCE.md", "docs/USER_GUIDE.md", "docs/BIRD_ICON.md", "docs/LIVING_PLATE.md")
 RELEASE_CREDITS = ("NOTICE.md", "AUDIO_CREDITS.md", "ARTWORK_CREDITS.md", "COLLECTION.md")
 MEDIA_SUFFIXES = {".wav", ".m4a", ".ogg", ".mp3", ".flac"}
 

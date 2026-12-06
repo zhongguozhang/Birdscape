@@ -9,11 +9,14 @@
   import { inCollection, type Bird } from '$lib/catalog';
   import { modes, type Mode } from '$lib/natural';
   import { loudness } from '$lib/output';
+  import { livingIds } from '$lib/living/catalog';
 
   let settings = $state({ ...defaults });
   let desktop = $state.raw<Desktop>();
   let saver = $state(false);
   let mirror = $state(false);
+  let living = $state<{ species?: string; original?: boolean; rate?: number; seconds?: number }>();
+  let livingBrowser = $state(false);
   let login = $state<LoginState>('unavailable');
   let changingLogin = $state(false);
   let loginFailed = $state(false);
@@ -135,10 +138,11 @@
     } catch (cause) { console.error(cause); error = 'error'; }
   }
 
-  async function preview() {
+  async function preview(in3D = false) {
     if (desktop) {
-      try { await desktop.preview(); } catch (cause) { console.error(cause); error = 'error'; }
-    } else await start(true);
+      try { await desktop.preview(in3D); } catch (cause) { console.error(cause); error = 'error'; }
+    } else if (in3D) location.assign('/?living');
+    else await start(true);
   }
 
   async function toggleScreensaver() {
@@ -177,7 +181,14 @@
     deviceLanguage = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
     desktop = (window as Window & { birdscape?: Desktop }).birdscape;
     const route = new URLSearchParams(location.search);
-    saver = route.has('saver');
+    if (route.has('living')) {
+      const species = route.get('species');
+      const time = Number(route.get('seconds'));
+      living = { species: livingIds.find(id => id === species), original: route.has('original'), rate: route.get('fps') === '30' ? 30 : 15,
+        seconds: route.has('metrics') && time >= 4 && time <= 900 ? time : undefined };
+      livingBrowser = !desktop;
+    }
+    saver = route.has('saver') || livingBrowser;
     mirror = saver && route.has('mirror');
     const diagnosticWindow = window as Window & { birdscapeMetrics?: () => unknown };
     if (saver && route.has('metrics')) diagnosticWindow.birdscapeMetrics = () => museum?.metrics();
@@ -196,6 +207,12 @@
         };
         if (!['system', 'zh', 'en'].includes(settings.language)) settings.language = 'system';
       } catch (cause) { console.error(cause); error = 'settingsError'; }
+      if (living) settings = { ...settings, museum: true };
+      if (livingBrowser) {
+        settings = { ...settings, museum: true, museumCollection: 'distribution', museumOrder: 'random', forestVoice: 'mixed',
+          clock: false, ...(route.get('lang') === 'en' ? { language: 'en' as const, museumLanguage: 'en' as const } : {}),
+        };
+      }
       if (desktop) {
         try {
           const locale = await desktop.systemLanguage();
@@ -301,7 +318,7 @@
 
 <main class:saver class:museum-saver={saver && settings.museum}>
   {#if saver && settings.museum}
-    {#if ready}<Museum bind:this={museum} {settings} {clock} {desktop} {mirror} complete={() => desktop?.dismiss()} />{/if}
+    {#if ready}<Museum bind:this={museum} {settings} {clock} {desktop} {mirror} {living} browserPreview={livingBrowser} complete={() => desktop?.dismiss()} />{/if}
   {:else}
   <div class="sound" class:hidden={!running && !saver && !error}>
     {#if saver && settings.clock}<time>{clock}</time>{/if}
@@ -313,7 +330,8 @@
     <section>
       <h1>{t.title}</h1>
       <div class="actions lead">
-        <button onclick={preview} disabled={!ready || busy || !birds.length}>{t.preview}</button>
+        <button onclick={() => preview()} disabled={!ready || busy || !birds.length}>{t.preview}</button>
+        <button onclick={() => preview(true)} disabled={!ready || busy || !birds.length}>{t.previewLiving}</button>
         {#if desktop}
           <button onclick={toggleScreensaver} disabled={!ready || (!settings.auto && !birds.length) || setup === 'saving'}>{settings.auto ? t.cancelScreensaver : t.setScreensaver}</button>
         {/if}

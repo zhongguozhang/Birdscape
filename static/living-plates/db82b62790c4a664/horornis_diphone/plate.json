@@ -1,0 +1,318 @@
+{
+  "schema": 2,
+  "species": "horornis_diphone",
+  "width": 1000,
+  "height": 990,
+  "original": "display.webp",
+  "archiveOriginal": "original.jpg",
+  "originalSha256": "1c1931326adeb89fe11adfe85b0d6fd1fd85009b99d63bea8781df4680219a45",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      640,
+      231
+    ],
+    "jaw": [
+      714,
+      206
+    ],
+    "neck": [
+      590,
+      312
+    ],
+    "perch": [
+      490,
+      500
+    ],
+    "breast": [
+      553,
+      392
+    ],
+    "tail": [
+      116,
+      560
+    ],
+    "headRange": [
+      214.54000000000002,
+      198.12
+    ],
+    "billRange": [
+      80.91089234460338,
+      53.34
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      490,
+      500
+    ],
+    "eye": [
+      640,
+      231
+    ]
+  },
+  "provenance": {
+    "title": "Salicaria cantans",
+    "author": "Joseph Wolf",
+    "year": 1850,
+    "folio": "Fauna Japonica · Aves (1850 bound edition)",
+    "plate": "XIX",
+    "source": "https://commons.wikimedia.org/wiki/File:Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+    "scan": "https://archive.org/details/faunajaponicasi4sieb/page/n206",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf#page=207",
+    "license": "Public Domain",
+    "licenseSource": "https://commons.wikimedia.org/wiki/File:Fauna_japonica%2C_sive%2C_Descriptio_animalium%2C_quae_in_itinere_per_Japoniam%2C_jussu_et_auspiciis%2C_superiorum%2C_qui_summum_in_India_Batava_imperium_tenent%2C_suscepto%2C_annis_1823-1830_%28IA_faunajaponicasi4sieb%29.pdf",
+    "mapping": {
+      "zh": "日本雄鸟图版 Salicaria cantans，经 Cettia diphone 对应 Horornis diphone 的 cantans 群。",
+      "en": "Plate XIX shows the Japanese male Salicaria cantans, in the cantans group of Horornis diphone (formerly Cettia diphone)."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        1000,
+        990
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        108,
+        197,
+        631,
+        381
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        730,
+        200
+      ],
+      [
+        710,
+        214
+      ],
+      [
+        680,
+        238
+      ],
+      [
+        725,
+        222
+      ],
+      [
+        735,
+        222
+      ],
+      [
+        710,
+        240
+      ],
+      [
+        690,
+        246
+      ],
+      [
+        690,
+        271
+      ],
+      [
+        676,
+        303
+      ],
+      [
+        652,
+        340
+      ],
+      [
+        636,
+        379
+      ],
+      [
+        612,
+        418
+      ],
+      [
+        582,
+        453
+      ],
+      [
+        547,
+        482
+      ],
+      [
+        508,
+        500
+      ],
+      [
+        475,
+        506
+      ],
+      [
+        447,
+        502
+      ],
+      [
+        410,
+        507
+      ],
+      [
+        360,
+        520
+      ],
+      [
+        290,
+        537
+      ],
+      [
+        240,
+        550
+      ],
+      [
+        180,
+        566
+      ],
+      [
+        130,
+        574
+      ],
+      [
+        116,
+        560
+      ],
+      [
+        112,
+        544
+      ],
+      [
+        111,
+        515
+      ],
+      [
+        130,
+        505
+      ],
+      [
+        200,
+        499
+      ],
+      [
+        260,
+        489
+      ],
+      [
+        320,
+        478
+      ],
+      [
+        360,
+        460
+      ],
+      [
+        400,
+        427
+      ],
+      [
+        450,
+        396
+      ],
+      [
+        500,
+        365
+      ],
+      [
+        550,
+        335
+      ],
+      [
+        570,
+        307
+      ],
+      [
+        590,
+        269
+      ],
+      [
+        617,
+        232
+      ],
+      [
+        646,
+        211
+      ],
+      [
+        673,
+        203
+      ],
+      [
+        690,
+        207
+      ]
+    ],
+    "ground": 500,
+    "terrain": [
+      [
+        0.49,
+        0.5050505050505051,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.07696503400802612
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 103272
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "5437cf6475be85c7360e3054f38829ae5bd784e448d7866a6e7b72bc04d31cac",
+      "bytes": 69494
+    },
+    "display.webp": {
+      "sha256": "6c2792be0e17cbc979919b698b49671aa2cec4f6c8bc9b282f06db3f363d507f",
+      "bytes": 86912
+    },
+    "fill-mask.png": {
+      "sha256": "c87afd4dbe40843b50bf61d1721e4dfacaa1e2f97bd67811e03ac39ce8f73e2c",
+      "bytes": 3698
+    },
+    "hero.webp": {
+      "sha256": "29db892d6ebdf4e1c8dead0a35a52e2c289423e5f581c6095e5b19ebdbbad26f",
+      "bytes": 152346
+    },
+    "original.jpg": {
+      "sha256": "1c1931326adeb89fe11adfe85b0d6fd1fd85009b99d63bea8781df4680219a45",
+      "bytes": 99620
+    }
+  }
+}

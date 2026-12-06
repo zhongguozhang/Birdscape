@@ -4,11 +4,15 @@
   import { birds, recordings, voiceSource } from './catalog';
   import { museumDeck, museumWords, nextExhibit, type Exhibit } from './museum';
   import type { Desktop, Settings } from './settings';
+  import LivingPlate from './living/Plate.svelte';
+  import { livingIds, livingPath, loadPlate, warmNext } from './living/catalog';
 
-  let { settings, clock, complete, desktop, mirror = false }: {
+  let { settings, clock, complete, desktop, mirror = false, living, browserPreview = false }: {
     settings: Settings; clock: string; complete: () => void;
     desktop?: Pick<Desktop, 'lastMuseumExhibit' | 'rememberMuseumExhibit' | 'currentMirrorExhibit' | 'onMirrorExhibit'>;
     mirror?: boolean;
+    living?: { species?: string; original?: boolean; rate?: number; seconds?: number };
+    browserPreview?: boolean;
   } = $props();
   const transitionMs = 1500;
   let exhibit = $state.raw<Exhibit>();
@@ -17,6 +21,24 @@
   let edition = $state(0);
   let wave = $state<HTMLCanvasElement>();
   let audio: ForestAudio | undefined;
+  let plate = $state<LivingPlate>();
+  let comparisonFile = $state<string>();
+  let optedIn = $state(false);
+  let activeSound = $derived(!browserPreview || optedIn);
+  const pilotIds = new Set<string>(livingIds);
+
+  function sceneDeck() {
+    if (!living) return museumDeck(settings).slice();
+    const order = living.species ? 'sequence' : settings.museumOrder;
+    return museumDeck({ ...settings, museumOrder: order }).filter(item =>
+      pilotIds.has(item.id) && (!living.species || living.species === item.id));
+  }
+
+  async function enableSound() {
+    if (activeSound || !exhibit || lifetime.signal.aborted) return;
+    optedIn = true;
+    if (exhibit) await play(exhibit);
+  }
   let starting: Promise<ForestAudio> | undefined;
   const lifetime = new AbortController();
   let pendingImages = 0;
@@ -51,7 +73,17 @@
     });
   }
 
-  function decode(item: Exhibit) {
+  async function sourceFor(item: Exhibit) {
+    if (!living) return item.plate.file;
+    try {
+      const meta = await loadPlate(item.id, lifetime.signal);
+      return living.original ? livingPath + item.id + '/' + (meta.archiveOriginal ?? meta.original)
+        : livingPath + item.id + '/' + meta.original;
+    } catch { return item.plate.file; }
+  }
+
+  async function decode(item: Exhibit) {
+    const source = await sourceFor(item);
     return new Promise<boolean>((resolve) => {
       if (lifetime.signal.aborted) { resolve(false); return; }
       const image = new Image();
@@ -69,34 +101,38 @@
       const timer = setTimeout(cancel, 8000);
       pendingImages++;
       lifetime.signal.addEventListener('abort', cancel, { once: true });
-      image.src = item.plate.file;
+      image.src = source;
       void image.decode().then(() => finish(true), cancel);
     });
   }
 
   export function metrics() {
-    return { images: { visible: Number(Boolean(exhibit)), preload: pendingImages, timers: pendingTimers }, audio: audio?.metrics() };
+    return { images: { visible: Number(Boolean(exhibit)), preload: pendingImages, timers: pendingTimers }, audio: audio?.metrics(), living: plate?.metrics(), exhibit: exhibit?.id };
   }
 
   export async function stop() {
     lifetime.abort();
+    plate?.stop();
+    if (living) warmNext();
     await Promise.allSettled([audio?.close(), starting?.then((instance) => instance.close())]);
   }
 
   async function play(item: Exhibit) {
+    if (!activeSound || mirror || lifetime.signal.aborted) return;
     try {
       const { ForestAudio } = await import('./forest');
       if (lifetime.signal.aborted) return;
       const bird = birds.find((candidate) => candidate.id === item.synthesisId && candidate.scientific === item.scientific);
       if (!bird) throw new Error(`Missing catalog voice for ${item.id}`);
       if (!audio) {
-        starting = ForestAudio.create(settings);
+        starting ??= ForestAudio.create(settings, Boolean(living));
         const instance = await starting;
         starting = undefined;
         if (lifetime.signal.aborted) { await instance.close(); return; }
         audio = instance;
       }
-      audio.setHero(bird);
+      // Long decode/authorization can complete after the exhibit has changed.
+      if (exhibit?.id === item.id && !fading) audio.setHero(bird);
     } catch (error) {
       starting = undefined;
       console.error('Museum audio:', error);
@@ -107,9 +143,9 @@
   }
 
   async function rotate() {
-    const deck = museumDeck(settings).slice();
+    const deck = sceneDeck();
     if (!deck.length) { failure = 'empty'; return; }
-    const random = settings.museumOrder === 'random';
+    const random = !living?.species && settings.museumOrder === 'random';
     const expiry = settings.minutes ? performance.now() + settings.minutes * 60_000 : Infinity;
     const lastId = random ? await desktop?.lastMuseumExhibit().catch(console.warn) : undefined;
     if (lifetime.signal.aborted) return;
@@ -124,6 +160,7 @@
     }
     while (decoded && !lifetime.signal.aborted) {
       exhibit = item;
+      if (living?.original) comparisonFile = await sourceFor(item);
       edition++;
       fading = false;
       failure = '';
@@ -134,8 +171,9 @@
       const playing = play(item);
       const switching = deck.length > 1 && settings.museumOrder !== 'fixed';
       const next = switching ? nextExhibit(deck, item, random) : item;
+      if (living) warmNext(switching ? next.id : undefined);
       const upcoming = switching ? decode(next) : Promise.resolve(decoded);
-      const length = switching ? settings.museumDuration * 1000 : Infinity;
+      const length = switching ? (living?.seconds ?? settings.museumDuration) * 1000 : Infinity;
       const untilEnd = expiry - performance.now();
       const untilTransition = length - (switching ? transitionMs : 0);
       const dwell = Math.min(untilTransition, untilEnd);
@@ -187,7 +225,7 @@
 
   onMount(() => {
     if (mirror) {
-      const deck = museumDeck(settings);
+      const deck = sceneDeck();
       let generation = 0;
       const follow = (id: string) => {
         const item = deck.find((candidate) => candidate.id === id);
@@ -233,16 +271,27 @@
   });
 </script>
 
-<div class="museum" class:center={settings.museumLayout === 'center'} class:wide={settings.museumLayout === 'wide'}
+<div class="museum" class:living-scene={Boolean(living)} class:center={settings.museumLayout === 'center'} class:wide={settings.museumLayout === 'wide'}
   class:auto={settings.museumLayout === 'auto'} style:--paper-light={settings.museumBrightness}>
   <header>
     <div class="museum-title">Birdscape <span>{t.title}</span></div>
-    {#if settings.clock}<time>{clock}</time>{/if}
+    {#if browserPreview && !activeSound}
+      <button class="preview-sound" onclick={enableSound}>{primary === 'zh' ? '播放森林声景' : 'Play forest soundscape'}</button>
+    {:else if settings.clock}<time>{clock}</time>{/if}
   </header>
   {#if exhibit}
     <article class:fading data-exhibit={exhibit.id} data-voice-source={voice} style:--drift={edition % 2 ? '0px' : '5px'}>
       <figure>
-        <img src={exhibit.plate.file} alt={primary === 'zh' ? exhibit.chinese : exhibit.english} draggable="false" />
+        {#if living && !living.original}
+          {#key exhibit.id}
+            {@const item = exhibit}
+            <LivingPlate bind:this={plate} id={item.id} file={item.plate.file}
+              name={primary === 'zh' ? item.chinese : item.english} rate={living.rate}
+              frame={() => audio?.heroMotion(item.synthesisId)} />
+          {/key}
+        {:else}
+          <img src={comparisonFile ?? exhibit.plate.file} alt={primary === 'zh' ? exhibit.chinese : exhibit.english} draggable="false" />
+        {/if}
       </figure>
       <section class="label">
         <div class="classification"><span>{exhibit.order}</span><span>{exhibit.family}</span></div>
@@ -288,6 +337,8 @@
   article { flex: 1; display: grid; justify-content: center; justify-items: center; align-content: center; gap: clamp(15px, 3vh, 36px); padding-block: 18px 8px; opacity: 1; transition: opacity 1.5s ease; transform: translateY(var(--drift)); }
   .wide article { grid-template-columns: minmax(0, 1.45fr) minmax(0, .85fr); align-items: center; align-content: center; justify-items: center; gap: clamp(20px, 4vw, 88px) }
   article.fading { opacity: 0 }
+  .living-scene { background-color: #f8f4e8; }
+  .living-scene article { transform: none; }
   figure { margin: 0; min-width: 0; width: 100%; display: grid; place-items: center; }
   figure img { display: block; width: 100%; height: min(48vh, 580px); object-fit: contain; mix-blend-mode: multiply }
   .wide figure img { height: min(78vh, 1000px); }
@@ -306,6 +357,7 @@
   dd span, dt span { display: block; color: #665641; }
   footer { border-top: 1px solid #78604455; padding-top: 9px; display: flex; flex-direction: column; gap: 2px; margin-top: 10px; color: #65543f; font-size: clamp(10px, 1.2vw, 14px) }
   canvas { display: block; max-width: 100%; height: 29px; margin-top: 6px }
+  .preview-sound { border:1px solid #8f765b6e;background:#f5efdf;color:#3e3529;padding:.3rem .65rem;border-radius:.25rem;cursor:pointer; }
   .failure { text-align: center; font-size: 14px; color: #6d4d36 }
   @media (min-aspect-ratio: 4/3) and (min-width: 820px) {
     .auto article { grid-template-columns: minmax(0, 1.45fr) minmax(0, .85fr); align-items: center; justify-items: center; gap: clamp(20px, 4vw, 88px) }

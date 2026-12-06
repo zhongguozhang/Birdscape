@@ -1,0 +1,350 @@
+{
+  "schema": 2,
+  "species": "perisoreus_infaustus",
+  "width": 908,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "52fa830572753e577ecefcd262dacf49f01140a707671b3740a2d17e5a16467d",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      136,
+      230
+    ],
+    "jaw": [
+      61,
+      214
+    ],
+    "neck": [
+      199,
+      329
+    ],
+    "perch": [
+      327,
+      560
+    ],
+    "breast": [
+      247,
+      428
+    ],
+    "tail": [
+      881,
+      640
+    ],
+    "headRange": [
+      286.62,
+      278.2
+    ],
+    "billRange": [
+      79.1961015454675,
+      74.9
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      327,
+      560
+    ],
+    "eye": [
+      136,
+      230
+    ]
+  },
+  "provenance": {
+    "title": "Siberian Jay",
+    "author": "Edward Lear · C. Hullmandel",
+    "year": 1837,
+    "folio": "The Birds of Europe",
+    "plate": "215",
+    "source": "https://historical-bird-plates.wells.ee/gould-europe/215/",
+    "scan": "https://www.biodiversitylibrary.org/page/42357538",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIIIGoul-0274.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-europe/215-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://www.biodiversitylibrary.org/part/317396",
+    "mapping": {
+      "zh": "第 215 图版题记 Garrulus infaustus，对应北噪鸦 Perisoreus infaustus。",
+      "en": "Plate 215 depicts Garrulus infaustus, the Siberian Jay now placed in Perisoreus."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        908,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        42,
+        177,
+        843,
+        535
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        45,
+        210
+      ],
+      [
+        91,
+        203
+      ],
+      [
+        118,
+        187
+      ],
+      [
+        154,
+        180
+      ],
+      [
+        200,
+        183
+      ],
+      [
+        236,
+        203
+      ],
+      [
+        254,
+        231
+      ],
+      [
+        254,
+        265
+      ],
+      [
+        281,
+        297
+      ],
+      [
+        327,
+        310
+      ],
+      [
+        381,
+        316
+      ],
+      [
+        436,
+        320
+      ],
+      [
+        481,
+        336
+      ],
+      [
+        527,
+        363
+      ],
+      [
+        563,
+        400
+      ],
+      [
+        599,
+        440
+      ],
+      [
+        636,
+        470
+      ],
+      [
+        699,
+        493
+      ],
+      [
+        763,
+        512
+      ],
+      [
+        808,
+        540
+      ],
+      [
+        844,
+        577
+      ],
+      [
+        872,
+        618
+      ],
+      [
+        881,
+        640
+      ],
+      [
+        867,
+        656
+      ],
+      [
+        844,
+        654
+      ],
+      [
+        835,
+        686
+      ],
+      [
+        808,
+        695
+      ],
+      [
+        781,
+        699
+      ],
+      [
+        745,
+        708
+      ],
+      [
+        717,
+        701
+      ],
+      [
+        690,
+        702
+      ],
+      [
+        654,
+        681
+      ],
+      [
+        617,
+        655
+      ],
+      [
+        581,
+        615
+      ],
+      [
+        563,
+        593
+      ],
+      [
+        527,
+        590
+      ],
+      [
+        481,
+        577
+      ],
+      [
+        436,
+        570
+      ],
+      [
+        390,
+        560
+      ],
+      [
+        336,
+        546
+      ],
+      [
+        281,
+        529
+      ],
+      [
+        236,
+        500
+      ],
+      [
+        200,
+        466
+      ],
+      [
+        173,
+        431
+      ],
+      [
+        154,
+        398
+      ],
+      [
+        136,
+        350
+      ],
+      [
+        127,
+        295
+      ],
+      [
+        109,
+        260
+      ],
+      [
+        82,
+        240
+      ]
+    ],
+    "ground": 560,
+    "terrain": [
+      [
+        0.3601321585903084,
+        0.56,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.11699999868869781
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 224077
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "fae5c0986ea909590dbdd3af02ac7613f9e3c8471aa95a81f193624e73dcb836",
+      "bytes": 61928
+    },
+    "display.webp": {
+      "sha256": "240531782fd08541398035f5723899e3d97310ef46bc859828d7470915f4795b",
+      "bytes": 133972
+    },
+    "fill-mask.png": {
+      "sha256": "5829f04c683695bb87a1c22d3a7f600ed11d0102d309bfe2f20f2e2ea808e934",
+      "bytes": 4364
+    },
+    "hero.webp": {
+      "sha256": "cb49abcf1d611fbea35f044acd2d13d1023b52604149c208f75544c48c74d8e8",
+      "bytes": 360712
+    },
+    "original.webp": {
+      "sha256": "52fa830572753e577ecefcd262dacf49f01140a707671b3740a2d17e5a16467d",
+      "bytes": 78042
+    }
+  }
+}

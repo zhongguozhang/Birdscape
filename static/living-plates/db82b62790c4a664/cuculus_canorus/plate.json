@@ -1,0 +1,386 @@
+{
+  "schema": 2,
+  "species": "cuculus_canorus",
+  "width": 823,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "0a8f6f987ebacc60f2b0291856d3e0a32479c9e9d846f0a60084f1e4b3b9a740",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      115,
+      330
+    ],
+    "jaw": [
+      54,
+      322
+    ],
+    "neck": [
+      210,
+      375
+    ],
+    "perch": [
+      403,
+      480
+    ],
+    "breast": [
+      282,
+      420
+    ],
+    "tail": [
+      775,
+      133
+    ],
+    "headRange": [
+      256.36,
+      210.6
+    ],
+    "billRange": [
+      63.4717259888212,
+      56.7
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      403,
+      480
+    ],
+    "eye": [
+      115,
+      330
+    ]
+  },
+  "provenance": {
+    "title": "Common Cuckoo",
+    "author": "John Gould & Elizabeth Gould",
+    "year": 1837,
+    "folio": "The Birds of Europe",
+    "plate": "240",
+    "source": "https://historical-bird-plates.wells.ee/gould-europe/240/",
+    "scan": "https://www.biodiversitylibrary.org/page/42357638",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIIIGoul-0374.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-europe/240-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "图版与鸣库均为 Cuculus canorus；选用仅标识该种的欧洲卷图版。",
+      "en": "The European plate and the synthesis inventory both identify Cuculus canorus."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        823,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        34,
+        91,
+        754,
+        405
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        775,
+        133
+      ],
+      [
+        768,
+        135
+      ],
+      [
+        769,
+        116
+      ],
+      [
+        759,
+        116
+      ],
+      [
+        749,
+        94
+      ],
+      [
+        692,
+        100
+      ],
+      [
+        608,
+        158
+      ],
+      [
+        564,
+        203
+      ],
+      [
+        442,
+        284
+      ],
+      [
+        400,
+        302
+      ],
+      [
+        222,
+        320
+      ],
+      [
+        180,
+        299
+      ],
+      [
+        132,
+        294
+      ],
+      [
+        105,
+        299
+      ],
+      [
+        85,
+        312
+      ],
+      [
+        41,
+        308
+      ],
+      [
+        37,
+        312
+      ],
+      [
+        75,
+        323
+      ],
+      [
+        41,
+        335
+      ],
+      [
+        86,
+        341
+      ],
+      [
+        186,
+        441
+      ],
+      [
+        179,
+        446
+      ],
+      [
+        189,
+        471
+      ],
+      [
+        208,
+        477
+      ],
+      [
+        262,
+        477
+      ],
+      [
+        305,
+        488
+      ],
+      [
+        315,
+        483
+      ],
+      [
+        319,
+        489
+      ],
+      [
+        322,
+        478
+      ],
+      [
+        330,
+        491
+      ],
+      [
+        332,
+        481
+      ],
+      [
+        346,
+        490
+      ],
+      [
+        353,
+        483
+      ],
+      [
+        355,
+        492
+      ],
+      [
+        359,
+        484
+      ],
+      [
+        364,
+        491
+      ],
+      [
+        367,
+        485
+      ],
+      [
+        378,
+        485
+      ],
+      [
+        380,
+        491
+      ],
+      [
+        382,
+        485
+      ],
+      [
+        393,
+        490
+      ],
+      [
+        394,
+        485
+      ],
+      [
+        462,
+        484
+      ],
+      [
+        596,
+        451
+      ],
+      [
+        716,
+        410
+      ],
+      [
+        752,
+        392
+      ],
+      [
+        784,
+        365
+      ],
+      [
+        760,
+        362
+      ],
+      [
+        608,
+        382
+      ],
+      [
+        528,
+        372
+      ],
+      [
+        497,
+        350
+      ],
+      [
+        569,
+        330
+      ],
+      [
+        682,
+        287
+      ],
+      [
+        705,
+        256
+      ],
+      [
+        742,
+        232
+      ],
+      [
+        769,
+        192
+      ],
+      [
+        776,
+        166
+      ],
+      [
+        769,
+        165
+      ]
+    ],
+    "ground": 480,
+    "terrain": [
+      [
+        0.4896719319562576,
+        0.48,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.11699999868869781
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 183741
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "e1db36b390f7feebfb307fb54dcb217726d5992dbc536f8a7f62e55479e67e71",
+      "bytes": 79796
+    },
+    "display.webp": {
+      "sha256": "44a2f903fadca164415045066a019ee42d0623f17ee50bdf2733e8cbbb706daf",
+      "bytes": 133616
+    },
+    "fill-mask.png": {
+      "sha256": "ea5afc74693205ef0d3ef76c13f1cb70cdab9679d0648caf8763e8db075a8d96",
+      "bytes": 3753
+    },
+    "hero.webp": {
+      "sha256": "4090e1528d1cb7aaecaaa0f772ad0450f0c071c8ce0ed0d2b24854d5ee39b9e7",
+      "bytes": 252730
+    },
+    "original.webp": {
+      "sha256": "0a8f6f987ebacc60f2b0291856d3e0a32479c9e9d846f0a60084f1e4b3b9a740",
+      "bytes": 120924
+    }
+  }
+}

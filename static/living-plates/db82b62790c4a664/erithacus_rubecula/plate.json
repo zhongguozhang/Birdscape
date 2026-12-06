@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "species": "Erithacus rubecula",
+  "width": 1118,
+  "height": 1600,
+  "original": "original.webp",
+  "landmarks": {
+    "eye": [
+      420.28,
+      722.05
+    ],
+    "beak": [
+      444.9,
+      690.87
+    ],
+    "jaw": [
+      435.05,
+      704.0
+    ],
+    "head": [
+      407.14,
+      728.62
+    ],
+    "feet": [
+      321.77,
+      953.44
+    ],
+    "branchContact": [
+      323.42,
+      960.0
+    ],
+    "breast": [
+      405.5,
+      792.62
+    ],
+    "tail": [
+      57.46,
+      810.67
+    ],
+    "otherEye": [
+      643.55,
+      979.69
+    ],
+    "leafPivot": [
+      950.55,
+      800.82
+    ]
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        1118,
+        1600
+      ]
+    },
+    {
+      "id": "nest",
+      "file": "nest.webp",
+      "z": 0.035,
+      "bounds": [
+        525,
+        334,
+        326,
+        325
+      ],
+      "label": "鸟巢、幼鸟与局部暗部",
+      "maxMotionPixels": 2
+    },
+    {
+      "id": "branch",
+      "file": "branch.webp",
+      "z": 0.076,
+      "bounds": [
+        270,
+        892,
+        298,
+        248
+      ],
+      "label": "成年鸟附近的原画树枝",
+      "maxMotionPixels": 2
+    },
+    {
+      "id": "foliage",
+      "file": "foliage.webp",
+      "z": 0.088,
+      "bounds": [
+        787,
+        641,
+        232,
+        323
+      ],
+      "label": "右侧藤蔓的叶簇与苞片",
+      "maxMotionPixels": 3
+    },
+    {
+      "id": "other-adult",
+      "file": "other-adult.webp",
+      "z": 0.102,
+      "bounds": [
+        501,
+        949,
+        219,
+        319
+      ],
+      "label": "右侧成年欧亚鸲",
+      "maxMotionPixels": 1
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.12,
+      "bounds": [
+        47,
+        685,
+        410,
+        284
+      ],
+      "label": "左侧成年欧亚鸲",
+      "maxMotionPixels": 4
+    }
+  ],
+  "fill": {
+    "mask": "fill-mask.png",
+    "scheduledPixels": 246570,
+    "changedPixels": 244412,
+    "method": "Expanded adult removal masks and clean scanline interpolation, blended with boundary-colour diffusion"
+  },
+  "provenance": {
+    "title": "Robin, or Redbreast",
+    "titleOnPlate": "Erythacus rubecula",
+    "author": "John Gould and Henry Constantine Richter",
+    "book": "The Birds of Great Britain",
+    "year": 1873,
+    "volume": "II",
+    "number": 48,
+    "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-48/",
+    "scan": "https://www.biodiversitylibrary.org/page/53020520",
+    "institution": "Smithsonian Libraries and Archives",
+    "license": "Public Domain",
+    "licenseURL": "https://historical-bird-plates.wells.ee/about/"
+  },
+  "files": {
+    "original.webp": {
+      "sha256": "059d867d582c5f9762612cefdd776e234dbfad33c056c36c79afc034b6766c1d",
+      "bytes": 200134
+    },
+    "fill-mask.png": {
+      "sha256": "061d65ccfa2ec8279541e6eb622f091f4df6ce224ebecf9fb44c0ab88f094468",
+      "bytes": 8536
+    },
+    "backdrop.webp": {
+      "sha256": "01a0d2471a35b2388e4b058fc6bc1ce6c7c030ec2c7d2bedfa38dcb08a2ade05",
+      "bytes": 1163228
+    },
+    "nest.webp": {
+      "sha256": "37acb2324b1ae730534982842c929978b7463fb56996352c2a489e766e45b47a",
+      "bytes": 153916
+    },
+    "branch.webp": {
+      "sha256": "e5d81d4ea7a83eab7556ef115b528d3c4082906f47df2403fd6e6ec739d82c89",
+      "bytes": 99408
+    },
+    "foliage.webp": {
+      "sha256": "b28608cb0c8ed330fed287b287e838a2772e6ad2756f29e9f499c97470d785e0",
+      "bytes": 116526
+    },
+    "other-adult.webp": {
+      "sha256": "1cac78f6329c6d24754e8185b9339d85d2336de4c4c0e0b3609c508cef83d399",
+      "bytes": 94398
+    },
+    "hero.webp": {
+      "sha256": "84804722d358648dc26bace3608217e31abadcd105c02e36cf2db7ffed3cfabb",
+      "bytes": 99190
+    }
+  },
+  "robinMesh": true,
+  "paper": "#f1ecdf",
+  "scope": "Distribution",
+  "profile": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

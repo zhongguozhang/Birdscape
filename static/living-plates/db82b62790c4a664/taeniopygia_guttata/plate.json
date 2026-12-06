@@ -1,0 +1,358 @@
+{
+  "schema": 2,
+  "species": "taeniopygia_guttata",
+  "width": 969,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "6c80cb7599841c5e2dc47c56d5fdf7f84ba5bbfca6fd55b2f96fd0914be29785",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      504,
+      70
+    ],
+    "jaw": [
+      528,
+      78
+    ],
+    "neck": [
+      472,
+      115
+    ],
+    "perch": [
+      407,
+      220
+    ],
+    "breast": [
+      448,
+      160
+    ],
+    "tail": [
+      292,
+      225
+    ],
+    "headRange": [
+      86.02000000000001,
+      97.76
+    ],
+    "billRange": [
+      26.074364805302544,
+      26.320000000000004
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      407,
+      220
+    ],
+    "eye": [
+      504,
+      70
+    ]
+  },
+  "provenance": {
+    "title": "Chestnut-eared Finch",
+    "author": "John Gould & Henry Constantine Richter",
+    "year": 1848,
+    "folio": "The Birds of Australia",
+    "plate": "iii-87",
+    "source": "https://historical-bird-plates.wells.ee/gould-australia/iii-87/",
+    "scan": "https://www.biodiversitylibrary.org/page/48286080",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-australia-v1/sheet-birdsAustraliav3Goul-0356.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-australia/iii-87-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "按 eBird/Clements 的广义斑胸草雀物种概念，图谱所绘澳洲种群为 T. g. castanotis；部分分类名录将其列为独立种。",
+      "en": "The plate depicts T. g. castanotis under the broad eBird/Clements species concept. Some checklists treat the Australian population as a separate species."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        969,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        288,
+        44,
+        253,
+        188
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        527,
+        65
+      ],
+      [
+        518,
+        55
+      ],
+      [
+        506,
+        49
+      ],
+      [
+        495,
+        47
+      ],
+      [
+        475,
+        49
+      ],
+      [
+        463,
+        55
+      ],
+      [
+        432,
+        82
+      ],
+      [
+        410,
+        91
+      ],
+      [
+        376,
+        110
+      ],
+      [
+        361,
+        122
+      ],
+      [
+        337,
+        147
+      ],
+      [
+        329,
+        160
+      ],
+      [
+        321,
+        160
+      ],
+      [
+        325,
+        160
+      ],
+      [
+        326,
+        163
+      ],
+      [
+        305,
+        189
+      ],
+      [
+        324,
+        176
+      ],
+      [
+        327,
+        176
+      ],
+      [
+        328,
+        180
+      ],
+      [
+        324,
+        182
+      ],
+      [
+        294,
+        213
+      ],
+      [
+        291,
+        218
+      ],
+      [
+        292,
+        225
+      ],
+      [
+        300,
+        228
+      ],
+      [
+        308,
+        228
+      ],
+      [
+        345,
+        191
+      ],
+      [
+        352,
+        188
+      ],
+      [
+        393,
+        188
+      ],
+      [
+        396,
+        196
+      ],
+      [
+        399,
+        198
+      ],
+      [
+        410,
+        194
+      ],
+      [
+        425,
+        199
+      ],
+      [
+        426,
+        202
+      ],
+      [
+        417,
+        208
+      ],
+      [
+        421,
+        205
+      ],
+      [
+        424,
+        205
+      ],
+      [
+        425,
+        207
+      ],
+      [
+        431,
+        204
+      ],
+      [
+        436,
+        205
+      ],
+      [
+        436,
+        202
+      ],
+      [
+        442,
+        197
+      ],
+      [
+        423,
+        193
+      ],
+      [
+        423,
+        189
+      ],
+      [
+        442,
+        187
+      ],
+      [
+        460,
+        180
+      ],
+      [
+        478,
+        169
+      ],
+      [
+        498,
+        148
+      ],
+      [
+        509,
+        128
+      ],
+      [
+        518,
+        91
+      ],
+      [
+        525,
+        87
+      ],
+      [
+        537,
+        88
+      ]
+    ],
+    "ground": 220,
+    "terrain": [
+      [
+        0.4200206398348813,
+        0.22,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.06552238017320633
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 41927
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "2c4f0c3986ff9ac15cc770d554f352302435b972d5ebc7a51ed1a9e3088ca5ce",
+      "bytes": 84294
+    },
+    "display.webp": {
+      "sha256": "480689b268d270f8d1d0879abb6bcd26395c0ba158eb59d1b70a04a87777674a",
+      "bytes": 93800
+    },
+    "fill-mask.png": {
+      "sha256": "a34a516ac503e4892eb029e8914fd4a6f78ecd3bff84eef4f27d6dec5a18e6fe",
+      "bytes": 2384
+    },
+    "hero.webp": {
+      "sha256": "78a51c8ba1473628601b293882e7706866abc110875ad1fc66032b32b2297999",
+      "bytes": 41864
+    },
+    "original.webp": {
+      "sha256": "6c80cb7599841c5e2dc47c56d5fdf7f84ba5bbfca6fd55b2f96fd0914be29785",
+      "bytes": 63838
+    }
+  }
+}

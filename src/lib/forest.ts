@@ -6,6 +6,7 @@ import type { Settings } from './settings';
 import { createSyrinx, loadSyrinx } from './syrinx';
 import { SampleBank, SamplePlayer } from './samples';
 import { PhysicalVoice, SampleVoice } from './voice';
+import { HeroMotion } from './living/hero-motion';
 
 export const forestScenes = ['dawn', 'afternoon', 'valley', 'night', 'solo'] as const;
 export type ForestPreferences = {
@@ -56,8 +57,10 @@ export class ForestAudio {
   private readonly mode: VoiceMode;
   private readonly activityPhase?: number;
   private readonly sampleBank?: SampleBank;
+  private readonly visualMotion?: HeroMotion;
 
-  private constructor(private readonly settings: Settings) {
+  private constructor(private readonly settings: Settings, motion: boolean) {
+    if (motion) this.visualMotion = new HeroMotion();
     this.mixing = settings;
     this.regions = settings.museumCollection === 'distribution' ? catalog.distributionRegions : catalog.regions;
     this.mode = settings.museumCollection === 'distribution' && !hasDistributionRecordings ? 'physical' : settings.forestVoice;
@@ -65,8 +68,8 @@ export class ForestAudio {
     if (this.mode === 'mixed') this.activityPhase = Math.random() * Math.PI * 2;
   }
 
-  static async create(settings: Settings) {
-    const audio = new ForestAudio(settings);
+  static async create(settings: Settings, motion = false) {
+    const audio = new ForestAudio(settings, motion);
     try {
       if (audio.mode === 'sample') await audio.context.resume();
       else await loadSyrinx(audio.context);
@@ -156,6 +159,7 @@ export class ForestAudio {
 
   dimHero() {
     if (this.closing) return;
+    this.visualMotion?.cancel();
     const layer = this.layers[0];
     layer.scene = undefined;
     layer.pending = [];
@@ -167,6 +171,7 @@ export class ForestAudio {
     if (!voiceSource(bird, this.mode, this.settings.museumCollection)) throw new Error(`Voice unavailable for ${bird.id}`);
     const now = this.context.currentTime;
     this.reset(this.layers[0]);
+    this.visualMotion?.set(bird.id);
     this.layers[0].scene = new Soundscape([bird], { ...this.settings, mode: 'single', minutes: 0,
       maxVoices: 1, spatial: { pan: 0.26, initialDelay: 0.15 } }, now, Math.random, this.voiceFor);
     this.ramp(this.layers[0].envelope.gain, 1, this.foreground ? 0.65 : 0.25);
@@ -255,7 +260,8 @@ export class ForestAudio {
     }
   }
 
-  private enqueue(layer: Layer, { bird, phrase, gain, pan, start }: Entry) {
+  private enqueue(layer: Layer, entry: Entry) {
+    const { bird, phrase, gain, pan, start } = entry;
     if (phrase.sample) {
       layer.samples!.play(phrase.sample.buffer, start, phrase.sample.clip.gain * gain, pan);
     }
@@ -264,6 +270,11 @@ export class ForestAudio {
       layer.pending.push({ when: start + offset, syllable, gain: 0.65 * correction * gain, pan });
     }
     layer.active.push({ bird: bird.id, start, end: start + phrase.duration });
+    if (layer === this.layers[0]) this.visualMotion?.schedule(entry);
+  }
+
+  heroMotion(id: string) {
+    return this.visualMotion?.frame(id, this.context.currentTime);
   }
 
   get activeBirdIds() {
@@ -281,11 +292,13 @@ export class ForestAudio {
       nodes: running ? 4 + Number(Boolean(this.room)) + this.layers.length * 4 + worklets + samples * 3 : 0,
       voices: this.activeBirdIds.length,
       scheduled: this.layers.reduce((sum, layer) => sum + layer.pending.length, 0),
-      scheduling: running && !this.closing
+      scheduling: running && !this.closing,
+      ...(this.visualMotion && { motion: { starts: this.visualMotion.starts, cancellations: this.visualMotion.cancellations } })
     };
   }
 
   close() {
+    this.visualMotion?.cancel();
     this.closing ??= this.release();
     return this.closing;
   }
