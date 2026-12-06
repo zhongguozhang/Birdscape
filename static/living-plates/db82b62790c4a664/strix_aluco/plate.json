@@ -1,0 +1,390 @@
+{
+  "schema": 2,
+  "species": "strix_aluco",
+  "width": 744,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "eb345635de018d73649b8fd7fc3cda35ee2880d0708781280bec8264513befb4",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      521,
+      140
+    ],
+    "jaw": [
+      619,
+      173
+    ],
+    "neck": [
+      499,
+      302
+    ],
+    "perch": [
+      454,
+      680
+    ],
+    "breast": [
+      482,
+      464
+    ],
+    "tail": [
+      215,
+      690
+    ],
+    "headRange": [
+      172.38000000000002,
+      347.36
+    ],
+    "billRange": [
+      106.71139817282875,
+      93.52000000000001
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      454,
+      680
+    ],
+    "eye": [
+      521,
+      140
+    ]
+  },
+  "provenance": {
+    "title": "Tawny or Wood Owl",
+    "author": "John Gould & Elizabeth Gould",
+    "year": 1837,
+    "folio": "The Birds of Europe",
+    "plate": "47",
+    "source": "https://historical-bird-plates.wells.ee/gould-europe/47/",
+    "scan": "https://www.biodiversitylibrary.org/page/42174427",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIGoul-0214.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-europe/47-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "Syrnium aluco 与图版所印 Strix aluco 为同一物种。",
+      "en": "Syrnium aluco and the engraved Strix aluco refer to the same species."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        744,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        148,
+        45,
+        507,
+        668
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        605,
+        76
+      ],
+      [
+        575,
+        61
+      ],
+      [
+        523,
+        48
+      ],
+      [
+        482,
+        49
+      ],
+      [
+        441,
+        66
+      ],
+      [
+        391,
+        123
+      ],
+      [
+        370,
+        180
+      ],
+      [
+        338,
+        229
+      ],
+      [
+        288,
+        274
+      ],
+      [
+        238,
+        340
+      ],
+      [
+        220,
+        384
+      ],
+      [
+        214,
+        419
+      ],
+      [
+        198,
+        455
+      ],
+      [
+        161,
+        581
+      ],
+      [
+        151,
+        641
+      ],
+      [
+        154,
+        645
+      ],
+      [
+        170,
+        623
+      ],
+      [
+        176,
+        624
+      ],
+      [
+        187,
+        639
+      ],
+      [
+        187,
+        655
+      ],
+      [
+        201,
+        654
+      ],
+      [
+        215,
+        671
+      ],
+      [
+        215,
+        690
+      ],
+      [
+        232,
+        690
+      ],
+      [
+        236,
+        697
+      ],
+      [
+        258,
+        698
+      ],
+      [
+        278,
+        709
+      ],
+      [
+        301,
+        708
+      ],
+      [
+        306,
+        702
+      ],
+      [
+        327,
+        702
+      ],
+      [
+        325,
+        693
+      ],
+      [
+        334,
+        689
+      ],
+      [
+        367,
+        693
+      ],
+      [
+        372,
+        685
+      ],
+      [
+        409,
+        673
+      ],
+      [
+        419,
+        676
+      ],
+      [
+        441,
+        658
+      ],
+      [
+        467,
+        656
+      ],
+      [
+        494,
+        673
+      ],
+      [
+        503,
+        663
+      ],
+      [
+        504,
+        628
+      ],
+      [
+        518,
+        586
+      ],
+      [
+        542,
+        575
+      ],
+      [
+        538,
+        559
+      ],
+      [
+        543,
+        551
+      ],
+      [
+        564,
+        547
+      ],
+      [
+        587,
+        509
+      ],
+      [
+        583,
+        491
+      ],
+      [
+        590,
+        486
+      ],
+      [
+        589,
+        468
+      ],
+      [
+        581,
+        458
+      ],
+      [
+        586,
+        436
+      ],
+      [
+        639,
+        341
+      ],
+      [
+        650,
+        299
+      ],
+      [
+        651,
+        256
+      ],
+      [
+        642,
+        210
+      ],
+      [
+        648,
+        167
+      ],
+      [
+        645,
+        133
+      ],
+      [
+        630,
+        103
+      ]
+    ],
+    "ground": 680,
+    "terrain": [
+      [
+        0.6102150537634409,
+        0.68,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.11699999868869781
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 258185
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "8b66b10931289d54727c2565d2c443c39ecfcd46ab232eefea52615ec7b3f2fc",
+      "bytes": 70806
+    },
+    "display.webp": {
+      "sha256": "b7cd6ae11861d27a300636e9e2a4a68c56712228abbeb8256bb4c3752f06a6ad",
+      "bytes": 164708
+    },
+    "fill-mask.png": {
+      "sha256": "9d58464f0b50d12b463f6461c526cdd79c3f42e813cc8b14a45664289c9f4e4b",
+      "bytes": 3972
+    },
+    "hero.webp": {
+      "sha256": "f5982ec0832c00d085547674016625e135d122fadacedcf862add85f78a9db5a",
+      "bytes": 389648
+    },
+    "original.webp": {
+      "sha256": "eb345635de018d73649b8fd7fc3cda35ee2880d0708781280bec8264513befb4",
+      "bytes": 148782
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schema": 2,
+  "species": "copsychus_saularis",
+  "width": 688,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "258ee0d555ca74e2f45b6d4b26f6054fc2d59f796c473a9aa7c4d7ceaee83843",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      96,
+      400
+    ],
+    "jaw": [
+      40,
+      392
+    ],
+    "neck": [
+      119,
+      448
+    ],
+    "perch": [
+      165,
+      560
+    ],
+    "breast": [
+      136,
+      496
+    ],
+    "tail": [
+      500,
+      318
+    ],
+    "headRange": [
+      160.82000000000002,
+      135.20000000000002
+    ],
+    "billRange": [
+      58.42165694329457,
+      36.400000000000006
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      165,
+      560
+    ],
+    "eye": [
+      96,
+      400
+    ]
+  },
+  "provenance": {
+    "folio": "“Dial Bird” (Oriental Magpie-Robin) · Gould, The Birds of Asia, volume III, plate 24",
+    "author": "John Gould and contributors",
+    "year": "1850–1883",
+    "source": "https://historical-bird-plates.wells.ee/gould-asia/iii-24/",
+    "original": "https://www.biodiversitylibrary.org/page/38533757",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        688,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        31,
+        299,
+        473,
+        260
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        500,
+        318
+      ],
+      [
+        498,
+        310
+      ],
+      [
+        487,
+        303
+      ],
+      [
+        477,
+        302
+      ],
+      [
+        466,
+        306
+      ],
+      [
+        431,
+        336
+      ],
+      [
+        369,
+        399
+      ],
+      [
+        341,
+        419
+      ],
+      [
+        300,
+        435
+      ],
+      [
+        202,
+        423
+      ],
+      [
+        187,
+        411
+      ],
+      [
+        159,
+        374
+      ],
+      [
+        143,
+        362
+      ],
+      [
+        132,
+        358
+      ],
+      [
+        97,
+        359
+      ],
+      [
+        85,
+        364
+      ],
+      [
+        67,
+        381
+      ],
+      [
+        41,
+        380
+      ],
+      [
+        34,
+        385
+      ],
+      [
+        60,
+        391
+      ],
+      [
+        78,
+        409
+      ],
+      [
+        100,
+        444
+      ],
+      [
+        106,
+        462
+      ],
+      [
+        110,
+        494
+      ],
+      [
+        123,
+        522
+      ],
+      [
+        143,
+        545
+      ],
+      [
+        158,
+        554
+      ],
+      [
+        167,
+        555
+      ],
+      [
+        184,
+        542
+      ],
+      [
+        187,
+        524
+      ],
+      [
+        194,
+        513
+      ],
+      [
+        205,
+        517
+      ],
+      [
+        219,
+        517
+      ],
+      [
+        231,
+        492
+      ],
+      [
+        231,
+        477
+      ],
+      [
+        237,
+        475
+      ],
+      [
+        243,
+        460
+      ],
+      [
+        253,
+        455
+      ],
+      [
+        265,
+        458
+      ],
+      [
+        337,
+        458
+      ],
+      [
+        342,
+        455
+      ],
+      [
+        355,
+        457
+      ]
+    ],
+    "ground": 560,
+    "terrain": [
+      [
+        0.23982558139534885,
+        0.56,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.10244060307741165
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 59297
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "9cc1458e61fb61e1ad6850942c9ff9d2eb42f8124f6876a36c04376876b77fa8",
+      "bytes": 108204
+    },
+    "display.webp": {
+      "sha256": "b3f8d1ea0a251dfb3f1f338f2584c62b56a3d549d12176f02f4604af67edd474",
+      "bytes": 117118
+    },
+    "fill-mask.png": {
+      "sha256": "787c3d5fc7785e42bce9187ffa868a46921c21c1fc699b8b3d3076c9a392ca94",
+      "bytes": 2638
+    },
+    "hero.webp": {
+      "sha256": "ed04c15a971c7e1397592999a6804bb934df01654e7933f0cdaa18746c4dc931",
+      "bytes": 122730
+    },
+    "original.webp": {
+      "sha256": "258ee0d555ca74e2f45b6d4b26f6054fc2d59f796c473a9aa7c4d7ceaee83843",
+      "bytes": 96036
+    }
+  }
+}

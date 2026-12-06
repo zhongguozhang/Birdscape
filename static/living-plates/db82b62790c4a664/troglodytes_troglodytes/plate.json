@@ -1,0 +1,378 @@
+{
+  "schema": 2,
+  "species": "troglodytes_troglodytes",
+  "width": 840,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "f42a6f9ddbaa92be8b994b92d1d4ba255da5682f6138c0c55cfa2a2643517722",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      479,
+      460
+    ],
+    "jaw": [
+      437,
+      476
+    ],
+    "neck": [
+      501,
+      472
+    ],
+    "perch": [
+      546,
+      500
+    ],
+    "breast": [
+      518,
+      484
+    ],
+    "tail": [
+      548,
+      324
+    ],
+    "headRange": [
+      66.30000000000001,
+      97.24000000000001
+    ],
+    "billRange": [
+      46.564176144327945,
+      26.180000000000003
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      546,
+      500
+    ],
+    "eye": [
+      479,
+      460
+    ]
+  },
+  "provenance": {
+    "title": "Common Wren",
+    "author": "John Gould & Henry Constantine Richter",
+    "year": 1873,
+    "folio": "The Birds of Great Britain",
+    "plate": "ii-63",
+    "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-63/",
+    "scan": "https://www.biodiversitylibrary.org/page/53020580",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-britain-v2/sheet-birdsgreatbrita2goul-0256.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-63-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "Troglodytes europaeus 是欧亚鹪鹩的历史名称。",
+      "en": "Troglodytes europaeus is a historical name for the Eurasian Wren."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        840,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        429,
+        321,
+        195,
+        187
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        610,
+        388
+      ],
+      [
+        602,
+        381
+      ],
+      [
+        598,
+        372
+      ],
+      [
+        593,
+        372
+      ],
+      [
+        585,
+        364
+      ],
+      [
+        579,
+        362
+      ],
+      [
+        566,
+        347
+      ],
+      [
+        556,
+        332
+      ],
+      [
+        548,
+        324
+      ],
+      [
+        546,
+        324
+      ],
+      [
+        546,
+        334
+      ],
+      [
+        559,
+        366
+      ],
+      [
+        559,
+        373
+      ],
+      [
+        550,
+        394
+      ],
+      [
+        520,
+        413
+      ],
+      [
+        517,
+        413
+      ],
+      [
+        513,
+        416
+      ],
+      [
+        502,
+        417
+      ],
+      [
+        490,
+        421
+      ],
+      [
+        473,
+        430
+      ],
+      [
+        462,
+        442
+      ],
+      [
+        454,
+        458
+      ],
+      [
+        447,
+        465
+      ],
+      [
+        441,
+        468
+      ],
+      [
+        432,
+        478
+      ],
+      [
+        450,
+        469
+      ],
+      [
+        458,
+        468
+      ],
+      [
+        459,
+        466
+      ],
+      [
+        461,
+        466
+      ],
+      [
+        468,
+        470
+      ],
+      [
+        475,
+        470
+      ],
+      [
+        482,
+        474
+      ],
+      [
+        492,
+        476
+      ],
+      [
+        508,
+        485
+      ],
+      [
+        520,
+        488
+      ],
+      [
+        523,
+        491
+      ],
+      [
+        526,
+        490
+      ],
+      [
+        546,
+        492
+      ],
+      [
+        553,
+        490
+      ],
+      [
+        561,
+        490
+      ],
+      [
+        581,
+        483
+      ],
+      [
+        583,
+        485
+      ],
+      [
+        581,
+        500
+      ],
+      [
+        578,
+        503
+      ],
+      [
+        581,
+        504
+      ],
+      [
+        592,
+        489
+      ],
+      [
+        597,
+        485
+      ],
+      [
+        600,
+        479
+      ],
+      [
+        600,
+        472
+      ],
+      [
+        614,
+        455
+      ],
+      [
+        618,
+        445
+      ],
+      [
+        618,
+        439
+      ],
+      [
+        620,
+        438
+      ],
+      [
+        620,
+        415
+      ],
+      [
+        615,
+        404
+      ],
+      [
+        615,
+        398
+      ]
+    ],
+    "ground": 500,
+    "terrain": [
+      [
+        0.65,
+        0.5,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.06896299868822098
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 31915
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "bb4486e7b45215402b325d45c0a04ddab379f0631e3593fdeb8f5aa7ee7115af",
+      "bytes": 96860
+    },
+    "display.webp": {
+      "sha256": "96d570fa317248d81feb657326b576cf5b90ad219102e8602ce615e998d1b22e",
+      "bytes": 100262
+    },
+    "fill-mask.png": {
+      "sha256": "2125cc21e38d8a628c043cea6c650096fc26e73665a3560d8355f6f9a698f653",
+      "bytes": 2141
+    },
+    "hero.webp": {
+      "sha256": "44ee195b9b322c45303d1ea1b7dc0b435c261ccb88b3eef9e86ae828df679a28",
+      "bytes": 34494
+    },
+    "original.webp": {
+      "sha256": "f42a6f9ddbaa92be8b994b92d1d4ba255da5682f6138c0c55cfa2a2643517722",
+      "bytes": 90786
+    }
+  }
+}

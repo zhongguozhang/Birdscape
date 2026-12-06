@@ -1,0 +1,322 @@
+{
+  "schema": 2,
+  "species": "lonchura_striata",
+  "width": 1000,
+  "height": 675,
+  "original": "display.webp",
+  "archiveOriginal": "original.jpg",
+  "originalSha256": "5dbe7da075705c140458fa2b9e4356b31fc612c7fbaf82f383afee4d6afb4f58",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      650,
+      385
+    ],
+    "jaw": [
+      675,
+      407
+    ],
+    "neck": [
+      634,
+      411
+    ],
+    "perch": [
+      600,
+      472
+    ],
+    "breast": [
+      621,
+      437
+    ],
+    "tail": [
+      552,
+      515
+    ],
+    "headRange": [
+      44.2,
+      76.44
+    ],
+    "billRange": [
+      34.30674132003796,
+      20.580000000000002
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      600,
+      472
+    ],
+    "eye": [
+      650,
+      385
+    ]
+  },
+  "provenance": {
+    "title": "Jūshimatsu (Begalee or a society finch)",
+    "author": "Kuwagata Keisai",
+    "year": 1789,
+    "folio": "Jūshimatsu · The Metropolitan Museum of Art",
+    "plate": "JP534",
+    "source": "https://www.metmuseum.org/art/collection/search/36985",
+    "scan": "https://www.metmuseum.org/art/collection/search/36985",
+    "original": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/36985/133950/main-image",
+    "download": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/36985/133950/main-image",
+    "license": "Public Domain",
+    "licenseSource": "https://www.metmuseum.org/art/collection/search/36985",
+    "mapping": {
+      "zh": "大都会艺术博物馆将刻本题名 Jūshimatsu 识别为十姐妹。维也纳应用艺术博物馆另有同名原作，标注学名 Lonchura striata domestica。",
+      "en": "The Met identifies Jūshimatsu as the Bengalese finch. MAK identifies the same Japanese bird name as Lonchura striata domestica in another historical work."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        1000,
+        675
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        548,
+        372,
+        130,
+        147
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        663,
+        378
+      ],
+      [
+        656,
+        375
+      ],
+      [
+        644,
+        375
+      ],
+      [
+        632,
+        380
+      ],
+      [
+        628,
+        384
+      ],
+      [
+        619,
+        389
+      ],
+      [
+        610,
+        391
+      ],
+      [
+        595,
+        390
+      ],
+      [
+        587,
+        395
+      ],
+      [
+        586,
+        398
+      ],
+      [
+        581,
+        400
+      ],
+      [
+        575,
+        408
+      ],
+      [
+        571,
+        410
+      ],
+      [
+        567,
+        415
+      ],
+      [
+        565,
+        426
+      ],
+      [
+        561,
+        432
+      ],
+      [
+        559,
+        439
+      ],
+      [
+        558,
+        466
+      ],
+      [
+        551,
+        486
+      ],
+      [
+        552,
+        515
+      ],
+      [
+        565,
+        484
+      ],
+      [
+        582,
+        468
+      ],
+      [
+        590,
+        469
+      ],
+      [
+        591,
+        472
+      ],
+      [
+        596,
+        467
+      ],
+      [
+        598,
+        467
+      ],
+      [
+        601,
+        470
+      ],
+      [
+        605,
+        469
+      ],
+      [
+        606,
+        471
+      ],
+      [
+        611,
+        473
+      ],
+      [
+        618,
+        471
+      ],
+      [
+        620,
+        467
+      ],
+      [
+        622,
+        467
+      ],
+      [
+        625,
+        463
+      ],
+      [
+        639,
+        452
+      ],
+      [
+        644,
+        444
+      ],
+      [
+        663,
+        432
+      ],
+      [
+        670,
+        413
+      ],
+      [
+        670,
+        408
+      ],
+      [
+        674,
+        402
+      ],
+      [
+        674,
+        394
+      ],
+      [
+        672,
+        387
+      ]
+    ],
+    "ground": 472,
+    "terrain": [
+      [
+        0.6,
+        0.6992592592592592,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.046139299869537354
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 18396
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "342030238b46bb74b12079cf64d8b7c00e9aa3ee1ac0eea3d7f8e094419104d4",
+      "bytes": 197136
+    },
+    "display.webp": {
+      "sha256": "e6479294b3c977a32a06a6dc1e1caba184950120d212df5c6b6ac87e48c57bb6",
+      "bytes": 183452
+    },
+    "fill-mask.png": {
+      "sha256": "a1463aae72a70e2f88a48daa3a6887d60fed3c009d281c342b0930aedd3734d6",
+      "bytes": 1846
+    },
+    "hero.webp": {
+      "sha256": "89cd26bb475d2448bf999affde49a5b6359592220bb641f8db13f616deaaa534",
+      "bytes": 32116
+    },
+    "original.jpg": {
+      "sha256": "5dbe7da075705c140458fa2b9e4356b31fc612c7fbaf82f383afee4d6afb4f58",
+      "bytes": 193384
+    }
+  }
+}

@@ -2,6 +2,16 @@
 
 [简体中文](#简体中文) · [English](#english) · [下载 / Downloads](https://github.com/zhongguozhang/Birdscape/releases/tag/v0.5.2)
 
+## Living Plate · 3D 活体图谱
+
+公开 3D 预览让 18 种历史图谱拥有空间纵深和细微动作。打开预览版，在设置中选择「预览 3D 图谱」。下方 25 秒视频实录依次展示欧亚鸲、蓝矶鸫、欧乌鸫、欧金翅雀和云雀。
+
+The public 3D preview animates all 18 public exhibits with layered depth and subtle bird movement. Open **Preview 3D plates** in Settings. The 25-second capture below shows the European Robin, Blue Rock Thrush, Common Blackbird, European Greenfinch, and Eurasian Skylark.
+
+[3D preview downloads / 3D 预览下载](https://github.com/zhongguozhang/Birdscape/releases/tag/living-plate-preview) · [Video and artwork credits / 视频与图谱署名](docs/LIVING_PLATE.md)
+
+<!-- living-plate-video -->
+
 ## 简体中文
 
 鸟境是一款离线鸟类博物馆屏保。它将历史科学图谱、双语展签、实时合成鸟鸣和真实录音鸣句放进同一座博物馆。可选择纯合成、真实鸣句或混合自然森林。

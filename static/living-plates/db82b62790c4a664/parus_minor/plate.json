@@ -1,0 +1,338 @@
+{
+  "schema": 2,
+  "species": "parus_minor",
+  "width": 743,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "da04204f38d78ca4604166e31d0cadd11155dd61da86c25e76534c7f16e1b560",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      386,
+      370
+    ],
+    "jaw": [
+      429,
+      395
+    ],
+    "neck": [
+      354,
+      391
+    ],
+    "perch": [
+      290,
+      440
+    ],
+    "breast": [
+      330,
+      412
+    ],
+    "tail": [
+      116,
+      317
+    ],
+    "headRange": [
+      112.54,
+      78.0
+    ],
+    "billRange": [
+      51.02832546733236,
+      21.000000000000004
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      290,
+      440
+    ],
+    "eye": [
+      386,
+      370
+    ]
+  },
+  "provenance": {
+    "title": "Chinese Tit",
+    "author": "John Gould & Henry Constantine Richter",
+    "year": 1883,
+    "folio": "The Birds of Asia",
+    "plate": "ii-56",
+    "source": "https://historical-bird-plates.wells.ee/gould-asia/ii-56/",
+    "scan": "https://www.biodiversitylibrary.org/page/38534213",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-asia-v1/sheet-BirdsAsiaJohnGoIIGoul-0232.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-asia/ii-56-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "图版题名 Parus minor。采用现有鸣库的狭义日本山雀；合并分类中对应 Parus cinereus 的 minor 群，未扩大到整个亚洲山雀。",
+      "en": "The engraved Parus minor is the narrowly defined Japanese Tit used by Lyrebird. In lumped taxonomies it is the minor group of Parus cinereus."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        743,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        113,
+        301,
+        331,
+        150
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        116,
+        317
+      ],
+      [
+        121,
+        321
+      ],
+      [
+        123,
+        326
+      ],
+      [
+        140,
+        333
+      ],
+      [
+        147,
+        339
+      ],
+      [
+        155,
+        339
+      ],
+      [
+        168,
+        344
+      ],
+      [
+        173,
+        349
+      ],
+      [
+        183,
+        352
+      ],
+      [
+        192,
+        360
+      ],
+      [
+        200,
+        364
+      ],
+      [
+        218,
+        382
+      ],
+      [
+        231,
+        412
+      ],
+      [
+        239,
+        417
+      ],
+      [
+        258,
+        436
+      ],
+      [
+        256,
+        442
+      ],
+      [
+        257,
+        446
+      ],
+      [
+        286,
+        445
+      ],
+      [
+        292,
+        452
+      ],
+      [
+        293,
+        457
+      ],
+      [
+        296,
+        447
+      ],
+      [
+        314,
+        447
+      ],
+      [
+        336,
+        443
+      ],
+      [
+        354,
+        435
+      ],
+      [
+        371,
+        423
+      ],
+      [
+        386,
+        418
+      ],
+      [
+        392,
+        418
+      ],
+      [
+        422,
+        403
+      ],
+      [
+        440,
+        403
+      ],
+      [
+        436,
+        397
+      ],
+      [
+        427,
+        391
+      ],
+      [
+        427,
+        385
+      ],
+      [
+        423,
+        375
+      ],
+      [
+        413,
+        364
+      ],
+      [
+        392,
+        354
+      ],
+      [
+        347,
+        343
+      ],
+      [
+        333,
+        337
+      ],
+      [
+        260,
+        331
+      ],
+      [
+        247,
+        331
+      ],
+      [
+        225,
+        335
+      ],
+      [
+        208,
+        334
+      ],
+      [
+        199,
+        332
+      ],
+      [
+        163,
+        313
+      ],
+      [
+        138,
+        304
+      ],
+      [
+        133,
+        304
+      ],
+      [
+        130,
+        309
+      ]
+    ],
+    "ground": 440,
+    "terrain": [
+      [
+        0.39030955585464333,
+        0.44,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.09175359457731247
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 40566
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "e1a7097068927ce60ce8e01779de725d06133e2ce300f055c929ff037aaea9de",
+      "bytes": 59856
+    },
+    "display.webp": {
+      "sha256": "59aeac03d0bdef9e50ca53daa130dd4c8a01d643e6b2ebac8a5209a734ce29ba",
+      "bytes": 65106
+    },
+    "fill-mask.png": {
+      "sha256": "609eb71023f5f4f6a8404ce7f09728ec8dedd8d7a5d27f89d1dc40c063d63525",
+      "bytes": 2008
+    },
+    "hero.webp": {
+      "sha256": "d30d914382adc7aaeee1099547facf4e304b45ff19c51667e9c65594b03ed7e6",
+      "bytes": 50186
+    },
+    "original.webp": {
+      "sha256": "da04204f38d78ca4604166e31d0cadd11155dd61da86c25e76534c7f16e1b560",
+      "bytes": 49000
+    }
+  }
+}

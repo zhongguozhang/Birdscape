@@ -1,0 +1,261 @@
+{
+  "schema": 2,
+  "species": "sitta_europaea",
+  "width": 574,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "34ac092e8ff993b6bc276c35833a3491dcaf24728695fceb261d9d7afdafc23c",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      349,
+      644
+    ],
+    "jaw": [
+      306,
+      637
+    ],
+    "neck": [
+      370,
+      674
+    ],
+    "perch": [
+      413,
+      744
+    ],
+    "breast": [
+      386,
+      704
+    ],
+    "tail": [
+      545,
+      743
+    ],
+    "headRange": [
+      87.38000000000001,
+      67.60000000000001
+    ],
+    "billRange": [
+      45.69491218943308,
+      18.200000000000003
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      413,
+      744
+    ],
+    "eye": [
+      349,
+      644
+    ]
+  },
+  "provenance": {
+    "folio": "“Nuthatch” (Eurasian Nuthatch) · Gould, The Birds of Great Britain, volume II, plate 22",
+    "author": "John Gould and Henry Constantine Richter",
+    "year": 1873,
+    "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-22/",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        574,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        293,
+        622,
+        257,
+        130
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        296,
+        635
+      ],
+      [
+        315,
+        638
+      ],
+      [
+        325,
+        640
+      ],
+      [
+        339,
+        632
+      ],
+      [
+        350,
+        626
+      ],
+      [
+        372,
+        625
+      ],
+      [
+        385,
+        631
+      ],
+      [
+        398,
+        643
+      ],
+      [
+        425,
+        650
+      ],
+      [
+        448,
+        658
+      ],
+      [
+        471,
+        670
+      ],
+      [
+        494,
+        686
+      ],
+      [
+        517,
+        701
+      ],
+      [
+        540,
+        715
+      ],
+      [
+        546,
+        723
+      ],
+      [
+        545,
+        743
+      ],
+      [
+        534,
+        748
+      ],
+      [
+        517,
+        743
+      ],
+      [
+        499,
+        734
+      ],
+      [
+        482,
+        728
+      ],
+      [
+        465,
+        726
+      ],
+      [
+        442,
+        735
+      ],
+      [
+        419,
+        741
+      ],
+      [
+        396,
+        744
+      ],
+      [
+        373,
+        737
+      ],
+      [
+        350,
+        722
+      ],
+      [
+        338,
+        698
+      ],
+      [
+        329,
+        677
+      ],
+      [
+        317,
+        656
+      ]
+    ],
+    "ground": 744,
+    "terrain": [
+      [
+        0.7195121951219512,
+        0.744,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.10587269812822342
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 30432
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "75da7117f283da9adbd0a2cb1cc1295723757b77645cd61c2491a13a94bd505d",
+      "bytes": 116708
+    },
+    "display.webp": {
+      "sha256": "b944251c878a7e45be5c395edd4030dfc84a022a4dc7c94a2a2c547265b5b0c0",
+      "bytes": 116738
+    },
+    "fill-mask.png": {
+      "sha256": "9ae4881e793b04b568f857e4cee3beb78629572eb6338d67a786b7dcbec33a27",
+      "bytes": 1709
+    },
+    "hero.webp": {
+      "sha256": "c5d1b4374faaac7f83c0e490d63e33fe3162221eda0ec8fe56b7a4dbc3a7a702",
+      "bytes": 40542
+    },
+    "original.webp": {
+      "sha256": "34ac092e8ff993b6bc276c35833a3491dcaf24728695fceb261d9d7afdafc23c",
+      "bytes": 105592
+    }
+  }
+}

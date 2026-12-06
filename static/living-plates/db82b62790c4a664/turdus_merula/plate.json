@@ -1,0 +1,370 @@
+{
+  "schema": 2,
+  "species": "turdus_merula",
+  "width": 716,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "6244b3b22a8e8fd03f999dc3c814eac5e35ea6f5fbb88ded5e7361245585b03d",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      301,
+      650
+    ],
+    "jaw": [
+      242,
+      658
+    ],
+    "neck": [
+      362,
+      671
+    ],
+    "perch": [
+      487,
+      720
+    ],
+    "breast": [
+      409,
+      692
+    ],
+    "tail": [
+      532,
+      322
+    ],
+    "headRange": [
+      126.14000000000001,
+      214.24
+    ],
+    "billRange": [
+      61.78745827431324,
+      57.68000000000001
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      487,
+      720
+    ],
+    "eye": [
+      301,
+      650
+    ]
+  },
+  "provenance": {
+    "title": "Blackbird",
+    "author": "John Gould & Henry Constantine Richter",
+    "year": 1873,
+    "folio": "The Birds of Great Britain",
+    "plate": "ii-37",
+    "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-37/",
+    "scan": "https://www.biodiversitylibrary.org/page/53020476",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-britain-v2/sheet-birdsgreatbrita2goul-0152.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-37-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "以历史图谱的欧乌鸫为准，与现代 Turdus merula 同种。",
+      "en": "The historical plate’s Merula vulgaris is the modern Turdus merula."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        716,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        227,
+        313,
+        371,
+        412
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        532,
+        322
+      ],
+      [
+        513,
+        316
+      ],
+      [
+        500,
+        320
+      ],
+      [
+        481,
+        317
+      ],
+      [
+        468,
+        330
+      ],
+      [
+        462,
+        373
+      ],
+      [
+        461,
+        470
+      ],
+      [
+        457,
+        476
+      ],
+      [
+        460,
+        482
+      ],
+      [
+        458,
+        487
+      ],
+      [
+        462,
+        492
+      ],
+      [
+        460,
+        500
+      ],
+      [
+        454,
+        498
+      ],
+      [
+        451,
+        502
+      ],
+      [
+        447,
+        489
+      ],
+      [
+        435,
+        493
+      ],
+      [
+        436,
+        498
+      ],
+      [
+        422,
+        511
+      ],
+      [
+        414,
+        526
+      ],
+      [
+        412,
+        537
+      ],
+      [
+        386,
+        565
+      ],
+      [
+        379,
+        567
+      ],
+      [
+        366,
+        579
+      ],
+      [
+        354,
+        597
+      ],
+      [
+        329,
+        617
+      ],
+      [
+        303,
+        620
+      ],
+      [
+        278,
+        634
+      ],
+      [
+        265,
+        649
+      ],
+      [
+        241,
+        651
+      ],
+      [
+        230,
+        658
+      ],
+      [
+        270,
+        665
+      ],
+      [
+        303,
+        695
+      ],
+      [
+        332,
+        709
+      ],
+      [
+        337,
+        716
+      ],
+      [
+        384,
+        721
+      ],
+      [
+        418,
+        719
+      ],
+      [
+        470,
+        702
+      ],
+      [
+        492,
+        691
+      ],
+      [
+        525,
+        658
+      ],
+      [
+        533,
+        664
+      ],
+      [
+        536,
+        662
+      ],
+      [
+        540,
+        650
+      ],
+      [
+        537,
+        631
+      ],
+      [
+        543,
+        623
+      ],
+      [
+        544,
+        594
+      ],
+      [
+        563,
+        559
+      ],
+      [
+        594,
+        480
+      ],
+      [
+        589,
+        479
+      ],
+      [
+        578,
+        485
+      ],
+      [
+        553,
+        510
+      ],
+      [
+        528,
+        513
+      ],
+      [
+        519,
+        459
+      ],
+      [
+        549,
+        358
+      ],
+      [
+        548,
+        345
+      ]
+    ],
+    "ground": 720,
+    "terrain": [
+      [
+        0.6801675977653632,
+        0.72,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.11699999868869781
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 89087
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "4869fd0817516d7ab2c9b04c845c23c24e50088180721ebfacb235e11bf96108",
+      "bytes": 164232
+    },
+    "display.webp": {
+      "sha256": "f04fcc751cd80826a0f1aca1f1e556acb7df8088e3974cd1631e519430f960bb",
+      "bytes": 175264
+    },
+    "fill-mask.png": {
+      "sha256": "9c48e5cd230bc7046441f414f5477410bc438ec1af1b78a4c4c5a1dac72d252d",
+      "bytes": 2912
+    },
+    "hero.webp": {
+      "sha256": "a6c780771b453df3bd1f9099b7c45b627a5caf2d6cbfca685069351dc87390af",
+      "bytes": 199228
+    },
+    "original.webp": {
+      "sha256": "6244b3b22a8e8fd03f999dc3c814eac5e35ea6f5fbb88ded5e7361245585b03d",
+      "bytes": 167628
+    }
+  }
+}

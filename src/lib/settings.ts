@@ -29,7 +29,7 @@ export type Desktop = {
   save(settings: Settings): Promise<Settings>;
   loginStatus?(): Promise<LoginState>;
   setLogin?(on: boolean): Promise<LoginState>;
-  preview(): Promise<void>;
+  preview(in3D?: boolean): Promise<void>;
   lastMuseumExhibit(): Promise<string | undefined>;
   rememberMuseumExhibit(id: string): void;
   currentMirrorExhibit?(): Promise<string | undefined>;

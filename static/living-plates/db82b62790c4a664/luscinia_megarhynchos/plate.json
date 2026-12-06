@@ -1,0 +1,298 @@
+{
+  "schema": 2,
+  "species": "luscinia_megarhynchos",
+  "width": 624,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "5f418427bf49bf15abfb87ea95683f2d509f47bfe63ca3220d63d553cd5ee208",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      150,
+      265
+    ],
+    "jaw": [
+      88,
+      253
+    ],
+    "neck": [
+      210,
+      321
+    ],
+    "perch": [
+      331,
+      453
+    ],
+    "breast": [
+      255,
+      378
+    ],
+    "tail": [
+      593,
+      418
+    ],
+    "headRange": [
+      179.18,
+      113.88000000000001
+    ],
+    "billRange": [
+      65.012498798308,
+      30.660000000000004
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      331,
+      453
+    ],
+    "eye": [
+      150,
+      265
+    ]
+  },
+  "provenance": {
+    "title": "Nightingale",
+    "author": "John Gould & Elizabeth Gould",
+    "year": 1837,
+    "folio": "The Birds of Europe",
+    "plate": "116",
+    "source": "https://historical-bird-plates.wells.ee/gould-europe/116/",
+    "scan": "https://www.biodiversitylibrary.org/page/42173633",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-europe-v2/sheet-birdsEuropeIIGoul-0276.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-europe/116-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "欧洲卷第 116 版为普通夜莺，须与第 117 版的 Luscinia luscinia 区分。",
+      "en": "Plate 116 is the Common Nightingale; plate 117 represents the Thrush Nightingale, Luscinia luscinia."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        624,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        72,
+        240,
+        527,
+        219
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        75,
+        250
+      ],
+      [
+        112,
+        254
+      ],
+      [
+        137,
+        245
+      ],
+      [
+        156,
+        243
+      ],
+      [
+        187,
+        245
+      ],
+      [
+        212,
+        257
+      ],
+      [
+        237,
+        280
+      ],
+      [
+        268,
+        290
+      ],
+      [
+        306,
+        298
+      ],
+      [
+        343,
+        308
+      ],
+      [
+        381,
+        324
+      ],
+      [
+        431,
+        341
+      ],
+      [
+        474,
+        360
+      ],
+      [
+        518,
+        370
+      ],
+      [
+        562,
+        378
+      ],
+      [
+        587,
+        385
+      ],
+      [
+        595,
+        397
+      ],
+      [
+        593,
+        418
+      ],
+      [
+        574,
+        426
+      ],
+      [
+        543,
+        423
+      ],
+      [
+        499,
+        415
+      ],
+      [
+        474,
+        415
+      ],
+      [
+        443,
+        424
+      ],
+      [
+        412,
+        434
+      ],
+      [
+        368,
+        448
+      ],
+      [
+        337,
+        455
+      ],
+      [
+        306,
+        452
+      ],
+      [
+        275,
+        440
+      ],
+      [
+        243,
+        425
+      ],
+      [
+        212,
+        403
+      ],
+      [
+        193,
+        375
+      ],
+      [
+        175,
+        355
+      ],
+      [
+        156,
+        333
+      ],
+      [
+        137,
+        306
+      ],
+      [
+        125,
+        290
+      ],
+      [
+        94,
+        267
+      ]
+    ],
+    "ground": 453,
+    "terrain": [
+      [
+        0.530448717948718,
+        0.453,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.11699999868869781
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 74072
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "85c07f527ba8cd5e02b28bc3ba5fbfa649204c0d3fb6cf4f1e01d4daf28ed11c",
+      "bytes": 62878
+    },
+    "display.webp": {
+      "sha256": "98a3593e6d1bff26879ddfb11a1be507835c7d549fdf11759aacadfcbc8b6863",
+      "bytes": 74928
+    },
+    "fill-mask.png": {
+      "sha256": "f55c2bd6221f4d27ea721e597be787fac69cb963ad2778051de27a62df699085",
+      "bytes": 2230
+    },
+    "hero.webp": {
+      "sha256": "be7823fca442343c76aafce01f0bdc6c509c48837b0f98d990dd52ce8101526c",
+      "bytes": 100080
+    },
+    "original.webp": {
+      "sha256": "5f418427bf49bf15abfb87ea95683f2d509f47bfe63ca3220d63d553cd5ee208",
+      "bytes": 38296
+    }
+  }
+}

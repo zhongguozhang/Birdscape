@@ -7,7 +7,7 @@ contextBridge.exposeInMainWorld('birdscape', {
   save: (settings) => ipcRenderer.invoke('settings:save', settings),
   loginStatus: () => ipcRenderer.invoke('login:state'),
   setLogin: (on) => ipcRenderer.invoke('login:set', on),
-  preview: () => ipcRenderer.invoke('saver:preview'),
+  preview: (in3D) => ipcRenderer.invoke('saver:preview', in3D),
   lastMuseumExhibit: () => ipcRenderer.invoke('museum:last-exhibit'),
   rememberMuseumExhibit: (id) => ipcRenderer.send('museum:shown', id),
   currentMirrorExhibit: () => ipcRenderer.invoke('museum:mirror-current'),

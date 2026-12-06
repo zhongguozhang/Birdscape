@@ -1,0 +1,305 @@
+{
+  "schema": 2,
+  "species": "sylvia_atricapilla",
+  "width": 714,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "5fe1b566680d20bce5d0986bc7d372cbd98059eaee60d0afe6348d74da1a54d9",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      215,
+      75
+    ],
+    "jaw": [
+      181,
+      67
+    ],
+    "neck": [
+      231,
+      117
+    ],
+    "perch": [
+      264,
+      215
+    ],
+    "breast": [
+      243,
+      159
+    ],
+    "tail": [
+      446,
+      295
+    ],
+    "headRange": [
+      95.2,
+      132.08
+    ],
+    "billRange": [
+      35.87161133821562,
+      35.56
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      264,
+      215
+    ],
+    "eye": [
+      215,
+      75
+    ]
+  },
+  "provenance": {
+    "folio": "“Blackcap” (Eurasian Blackcap) · Gould, The Birds of Great Britain, volume II, plate 60",
+    "author": "John Gould and Henry Constantine Richter",
+    "year": 1873,
+    "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-60/",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        714,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        170,
+        45,
+        280,
+        254
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        174,
+        65
+      ],
+      [
+        193,
+        68
+      ],
+      [
+        211,
+        58
+      ],
+      [
+        231,
+        50
+      ],
+      [
+        246,
+        48
+      ],
+      [
+        256,
+        58
+      ],
+      [
+        259,
+        85
+      ],
+      [
+        263,
+        103
+      ],
+      [
+        274,
+        117
+      ],
+      [
+        293,
+        131
+      ],
+      [
+        314,
+        143
+      ],
+      [
+        336,
+        165
+      ],
+      [
+        354,
+        180
+      ],
+      [
+        370,
+        200
+      ],
+      [
+        392,
+        214
+      ],
+      [
+        398,
+        228
+      ],
+      [
+        378,
+        221
+      ],
+      [
+        401,
+        242
+      ],
+      [
+        417,
+        262
+      ],
+      [
+        434,
+        280
+      ],
+      [
+        446,
+        295
+      ],
+      [
+        439,
+        295
+      ],
+      [
+        426,
+        283
+      ],
+      [
+        403,
+        263
+      ],
+      [
+        373,
+        247
+      ],
+      [
+        350,
+        232
+      ],
+      [
+        333,
+        231
+      ],
+      [
+        311,
+        226
+      ],
+      [
+        289,
+        228
+      ],
+      [
+        268,
+        222
+      ],
+      [
+        248,
+        215
+      ],
+      [
+        233,
+        194
+      ],
+      [
+        222,
+        175
+      ],
+      [
+        212,
+        148
+      ],
+      [
+        205,
+        122
+      ],
+      [
+        194,
+        98
+      ],
+      [
+        173,
+        76
+      ],
+      [
+        188,
+        78
+      ],
+      [
+        203,
+        86
+      ],
+      [
+        191,
+        75
+      ]
+    ],
+    "ground": 215,
+    "terrain": [
+      [
+        0.3697478991596639,
+        0.215,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.0811329334974289
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 39511
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "a71666700c4fa1e4eb85cd27f11b1f6a92b150a5e019423ae009377b8f00542d",
+      "bytes": 135528
+    },
+    "display.webp": {
+      "sha256": "c4832eb4457d01feeb1cdaec99540e638e5429e5d8c2b12d794bdaa6d9de5e2d",
+      "bytes": 134484
+    },
+    "fill-mask.png": {
+      "sha256": "a3f8434f7731c73cb02d56a7d4aae690e5eb476b7825c627368efe3e4f16af91",
+      "bytes": 2488
+    },
+    "hero.webp": {
+      "sha256": "65d434cda896f60c4c3b5d6132729ddc1d1e9bc5f6b5c3d4d90ac42a1aa679a6",
+      "bytes": 68572
+    },
+    "original.webp": {
+      "sha256": "5fe1b566680d20bce5d0986bc7d372cbd98059eaee60d0afe6348d74da1a54d9",
+      "bytes": 121700
+    }
+  }
+}

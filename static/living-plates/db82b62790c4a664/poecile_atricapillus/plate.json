@@ -1,0 +1,330 @@
+{
+  "schema": 2,
+  "species": "poecile_atricapillus",
+  "width": 1000,
+  "height": 840,
+  "original": "display.webp",
+  "archiveOriginal": "original.jpg",
+  "originalSha256": "54231e3383ffd03dfe53a24dcaafba125113d6a2e4b4c9c33a9d1c292fbeccee",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      270,
+      244
+    ],
+    "jaw": [
+      204,
+      251
+    ],
+    "neck": [
+      369,
+      297
+    ],
+    "perch": [
+      570,
+      420
+    ],
+    "breast": [
+      444,
+      350
+    ],
+    "tail": [
+      928,
+      67
+    ],
+    "headRange": [
+      253.64000000000001,
+      214.76000000000002
+    ],
+    "billRange": [
+      68.33915422362205,
+      57.82000000000001
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      570,
+      420
+    ],
+    "eye": [
+      270,
+      244
+    ]
+  },
+  "provenance": {
+    "title": "Black-capt Titmouse (figs. 3–4)",
+    "author": "John James Audubon · Robert Havell Jr.",
+    "year": 1837,
+    "folio": "The Birds of America",
+    "plate": "353",
+    "source": "https://www.nga.gov/artworks/32494-chestnut-backed-titmouse-black-capped-titmouse-and-chestnut-crowned-titmouse",
+    "scan": "https://www.nga.gov/artworks/32494-chestnut-backed-titmouse-black-capped-titmouse-and-chestnut-crowned-titmouse",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Robert_Havell_after_John_James_Audubon%2C_Chestnut-backed_Titmouse%2C_Black-capped_Titmouse_and_Chestnut-crowned_Titmouse%2C_1837%2C_NGA_32494.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/45/Robert_Havell_after_John_James_Audubon%2C_Chestnut-backed_Titmouse%2C_Black-capped_Titmouse_and_Chestnut-crowned_Titmouse%2C_1837%2C_NGA_32494.jpg",
+    "license": "Public Domain",
+    "licenseSource": "https://www.nga.gov/artworks/32494-chestnut-backed-titmouse-black-capped-titmouse-and-chestnut-crowned-titmouse",
+    "mapping": {
+      "zh": "只裁出第 353 版编号 3、4 的雄鸟和雌鸟。原标 Parus atricapillus，现为 Poecile atricapillus。",
+      "en": "Crop shows only figures 3 and 4, the male and female labelled Parus atricapillus. The current name is Poecile atricapillus."
+    }
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        1000,
+        840
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        186,
+        15,
+        746,
+        413
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        928,
+        67
+      ],
+      [
+        919,
+        53
+      ],
+      [
+        890,
+        54
+      ],
+      [
+        903,
+        28
+      ],
+      [
+        900,
+        19
+      ],
+      [
+        890,
+        18
+      ],
+      [
+        812,
+        67
+      ],
+      [
+        712,
+        151
+      ],
+      [
+        658,
+        177
+      ],
+      [
+        608,
+        188
+      ],
+      [
+        525,
+        189
+      ],
+      [
+        450,
+        208
+      ],
+      [
+        302,
+        194
+      ],
+      [
+        255,
+        208
+      ],
+      [
+        229,
+        233
+      ],
+      [
+        189,
+        247
+      ],
+      [
+        217,
+        255
+      ],
+      [
+        269,
+        311
+      ],
+      [
+        299,
+        333
+      ],
+      [
+        319,
+        337
+      ],
+      [
+        424,
+        383
+      ],
+      [
+        510,
+        399
+      ],
+      [
+        509,
+        407
+      ],
+      [
+        466,
+        410
+      ],
+      [
+        466,
+        420
+      ],
+      [
+        472,
+        424
+      ],
+      [
+        474,
+        420
+      ],
+      [
+        572,
+        414
+      ],
+      [
+        581,
+        408
+      ],
+      [
+        584,
+        397
+      ],
+      [
+        610,
+        396
+      ],
+      [
+        654,
+        366
+      ],
+      [
+        687,
+        328
+      ],
+      [
+        793,
+        296
+      ],
+      [
+        792,
+        289
+      ],
+      [
+        773,
+        285
+      ],
+      [
+        766,
+        272
+      ],
+      [
+        721,
+        250
+      ],
+      [
+        716,
+        243
+      ],
+      [
+        750,
+        191
+      ],
+      [
+        823,
+        143
+      ],
+      [
+        827,
+        134
+      ],
+      [
+        915,
+        86
+      ],
+      [
+        927,
+        76
+      ]
+    ],
+    "ground": 420,
+    "terrain": [
+      [
+        0.57,
+        0.5,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.11699999868869781
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 157241
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "bf984538c4645117fe9f6125d20a96a37c3f142b9c0ecb6f5fb9310f4ad3aa90",
+      "bytes": 155984
+    },
+    "display.webp": {
+      "sha256": "237e9a9d5fd193b0454c9ac8d8c1a081b2bfc2b85d0652be7d883bdc67ad6f24",
+      "bytes": 186120
+    },
+    "fill-mask.png": {
+      "sha256": "3a2a8ed659e22e54b8aba7dd37730a6183451a0dc6482f65e8a03e2b82810a16",
+      "bytes": 3727
+    },
+    "hero.webp": {
+      "sha256": "0651b6952e9611448de9c3b1c97d6687fdb16291f2444af6cd48f639ba2d0d10",
+      "bytes": 255796
+    },
+    "original.jpg": {
+      "sha256": "54231e3383ffd03dfe53a24dcaafba125113d6a2e4b4c9c33a9d1c292fbeccee",
+      "bytes": 194058
+    }
+  }
+}

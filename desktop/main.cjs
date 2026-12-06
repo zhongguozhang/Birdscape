@@ -143,7 +143,8 @@ function updateMenu() {
     }]));
   }
   tray.setContextMenu(Menu.buildFromTemplate([
-    { label: text.preview, click: showSaver },
+    { label: text.preview, click: () => showSaver() },
+    { label: text.previewLiving, click: () => showSaver(true) },
     { label: text.settings, click: showSettings },
     { label: text.about, click: showAbout },
     { type: 'separator' },
@@ -151,9 +152,9 @@ function updateMenu() {
   ]));
 }
 
-function loadWindow(window, kind, show) {
+function loadWindow(window, kind, show, in3D = false) {
   const mode = kind === 'mirror' ? '/?saver&mirror' : kind === 'saver' ? '/?saver' : '/';
-  const url = origin + mode + (kind === 'saver' && process.argv.includes('--birdscape-metrics') ? '&metrics' : '');
+  const url = origin + mode + (in3D ? '&living' : '') + (kind === 'saver' && process.argv.includes('--birdscape-metrics') ? '&metrics' : '');
   const contents = window.webContents;
   let painted = false;
   let hydrated = false;
@@ -289,10 +290,10 @@ function coveringWindow(display) {
   return window;
 }
 
-function showSaver() {
+function showSaver(in3D = false) {
   if (!saverArmed || saver || sessionBlocked()) return;
   const display = screen.getPrimaryDisplay();
-  const otherDisplays = settings.museum && settings.saverDisplays === 'all' ?
+  const otherDisplays = (settings.museum || in3D) && settings.saverDisplays === 'all' ?
     screen.getAllDisplays().filter((item) => item.id !== display.id) : [];
   settingsWindow?.destroy();
   currentExhibit = undefined;
@@ -330,7 +331,7 @@ function showSaver() {
         mirrors.add(mirror);
         mirror.once('closed', () => mirrors.delete(mirror));
         watchSaverInput(mirror);
-        loadWindow(mirror, 'mirror', () => { if (!stopping) mirror.showInactive(); });
+        loadWindow(mirror, 'mirror', () => { if (!stopping) mirror.showInactive(); }, in3D);
       }
       window.show();
       watchPointer();
@@ -347,7 +348,7 @@ function showSaver() {
     window.once('enter-full-screen', () => { clearTimeout(fallback); watchPointer(); });
     window.show();
     window.setFullScreen(true);
-  });
+  }, in3D);
 }
 
 function stopForPower() {
@@ -431,10 +432,10 @@ else app.whenReady().then(() => {
     app.setLoginItemSettings({ openAtLogin: open });
     return loginState();
   });
-  ipcMain.handle('saver:preview', (event) => {
+  ipcMain.handle('saver:preview', (event, in3D) => {
     if (!trusted(event, settingsWindow)) throw new Error('Untrusted preview request');
     trace('[saver] manual preview requested');
-    setImmediate(showSaver);
+    setImmediate(() => showSaver(in3D === true));
   });
   ipcMain.handle('museum:last-exhibit', (event) => {
     if (!trusted(event, saver)) throw new Error('Untrusted museum history request');

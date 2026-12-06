@@ -1,0 +1,294 @@
+{
+  "schema": 2,
+  "species": "upupa_epops",
+  "width": 1157,
+  "height": 1600,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "70284271f7195a5733d8d68f88fa69113b4bca1757bcdb20118ab6e30fe8115a",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "rig": {
+    "eye": [
+      636.35,
+      256.0
+    ],
+    "jaw": [
+      578.5,
+      288.0
+    ],
+    "neck": [
+      671.06,
+      400.0
+    ],
+    "breast": [
+      682.63,
+      464.0
+    ],
+    "perch": [
+      798.33,
+      576.0
+    ],
+    "tail": [
+      1029.73,
+      656.0
+    ],
+    "headRange": [
+      231.4,
+      368.0
+    ],
+    "billRange": [
+      161.98000000000002,
+      112.00000000000001
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      798.33,
+      576.0
+    ],
+    "eye": [
+      636.35,
+      256.0
+    ]
+  },
+  "paper": "#f2eddf",
+  "profile": [
+    1.0,
+    0.73,
+    0.35,
+    1.05,
+    0.9
+  ],
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        1157,
+        1600
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.09,
+      "bounds": [
+        437,
+        70,
+        427,
+        507
+      ]
+    },
+    {
+      "id": "foliage",
+      "file": "foliage.webp",
+      "z": 0.076,
+      "bounds": [
+        847,
+        326,
+        164,
+        142
+      ]
+    }
+  ],
+  "provenance": {
+    "title": "Hoopoe",
+    "author": "John Gould & Henry Constantine Richter; printed by Walter",
+    "year": 1873,
+    "folio": "The Birds of Great Britain",
+    "plate": "ii-12",
+    "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-12/",
+    "scan": "https://www.biodiversitylibrary.org/page/53020378",
+    "original": "https://github.com/wr/historical-bird-plates/releases/download/gould-britain-v2/sheet-birdsgreatbrita2goul-0054.jpg",
+    "download": "https://historical-bird-plates.wells.ee/img/gould-britain/ii-12-crop.webp",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/",
+    "mapping": {
+      "zh": "图谱刻字 UPUPA EPOPS 与现代戴胜学名一致。",
+      "en": "The engraved UPUPA EPOPS is the modern Eurasian Hoopoe."
+    }
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 124908
+  },
+  "relief": {
+    "outline": [
+      [
+        439.66,
+        316.8
+      ],
+      [
+        468.59,
+        291.2
+      ],
+      [
+        579.66,
+        262.4
+      ],
+      [
+        539.16,
+        238.4
+      ],
+      [
+        526.44,
+        188.8
+      ],
+      [
+        509.08,
+        96.0
+      ],
+      [
+        525.28,
+        83.2
+      ],
+      [
+        557.67,
+        97.6
+      ],
+      [
+        571.56,
+        72.0
+      ],
+      [
+        609.74,
+        88.0
+      ],
+      [
+        628.25,
+        73.6
+      ],
+      [
+        660.65,
+        97.6
+      ],
+      [
+        704.61,
+        104.0
+      ],
+      [
+        747.42,
+        124.8
+      ],
+      [
+        767.09,
+        206.4
+      ],
+      [
+        746.26,
+        252.8
+      ],
+      [
+        712.71,
+        278.4
+      ],
+      [
+        715.03,
+        334.4
+      ],
+      [
+        743.95,
+        360.0
+      ],
+      [
+        823.78,
+        400.0
+      ],
+      [
+        860.81,
+        492.8
+      ],
+      [
+        833.04,
+        548.8
+      ],
+      [
+        748.58,
+        574.4
+      ],
+      [
+        688.41,
+        564.8
+      ],
+      [
+        642.14,
+        515.2
+      ],
+      [
+        612.05,
+        468.8
+      ],
+      [
+        610.9,
+        416.0
+      ],
+      [
+        616.68,
+        334.4
+      ],
+      [
+        593.54,
+        288.0
+      ],
+      [
+        474.37,
+        312.0
+      ]
+    ],
+    "ground": 576.0,
+    "thickness": 0.113,
+    "terrain": [
+      [
+        0.74,
+        0.37,
+        0.23,
+        0.25,
+        0.043
+      ],
+      [
+        0.22,
+        0.64,
+        0.36,
+        0.29,
+        0.037
+      ],
+      [
+        0.87,
+        0.73,
+        0.19,
+        0.4,
+        0.028
+      ]
+    ]
+  },
+  "files": {
+    "hero.webp": {
+      "sha256": "ae4f76af5113815e634efb56dfda5ce1149894b97407e85a7583698b4af5ac29",
+      "bytes": 163372
+    },
+    "foliage.webp": {
+      "sha256": "59b586426ef17e39f253b66abfdd3741391538ea91197b6264382bfaa4e9b43b",
+      "bytes": 30658
+    },
+    "backdrop.webp": {
+      "sha256": "a1361776509600e961ae0e2724b75c12367e2cc9c35f209648392f8878d808db",
+      "bytes": 990978
+    },
+    "display.webp": {
+      "sha256": "8fab2d41cb2374e78c1c2694569bd8704db5685dc5f65cfe369d4c7cde6adf94",
+      "bytes": 207310
+    },
+    "original.webp": {
+      "sha256": "70284271f7195a5733d8d68f88fa69113b4bca1757bcdb20118ab6e30fe8115a",
+      "bytes": 144250
+    },
+    "fill-mask.png": {
+      "sha256": "3ed56e7383d31bb89f9b400970aec692c4343175e48ef708afe728842e63e32f",
+      "bytes": 5203
+    }
+  }
+}

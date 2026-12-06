@@ -1,0 +1,305 @@
+{
+  "schema": 2,
+  "species": "phylloscopus_collybita",
+  "width": 899,
+  "height": 1000,
+  "original": "display.webp",
+  "archiveOriginal": "original.webp",
+  "originalSha256": "c4f488ecf3d2747f2ecc9bcd9c3c6db3030bc34e8057536e179392ee24e5b3fe",
+  "scope": "Distribution",
+  "robinMesh": false,
+  "production": "collection-volume",
+  "profile": [
+    0.92,
+    1,
+    0.77,
+    0.83,
+    1
+  ],
+  "paper": "#f5efe3",
+  "rig": {
+    "eye": [
+      512,
+      400
+    ],
+    "jaw": [
+      549,
+      392
+    ],
+    "neck": [
+      480,
+      427
+    ],
+    "perch": [
+      414,
+      490
+    ],
+    "breast": [
+      455,
+      454
+    ],
+    "tail": [
+      279,
+      524
+    ],
+    "headRange": [
+      97.58000000000001,
+      79.04
+    ],
+    "billRange": [
+      39.18306394349477,
+      21.28
+    ]
+  },
+  "landmarks": {
+    "feet": [
+      414,
+      490
+    ],
+    "eye": [
+      512,
+      400
+    ]
+  },
+  "provenance": {
+    "folio": "“Chiff-chaff” (Common Chiffchaff) · Gould, The Birds of Great Britain, volume II, plate 66",
+    "author": "John Gould and Henry Constantine Richter",
+    "year": 1873,
+    "source": "https://historical-bird-plates.wells.ee/gould-britain/ii-66/",
+    "license": "Public Domain",
+    "licenseSource": "https://historical-bird-plates.wells.ee/about/"
+  },
+  "layers": [
+    {
+      "id": "backdrop",
+      "file": "backdrop.webp",
+      "z": 0,
+      "bounds": [
+        0,
+        0,
+        899,
+        1000
+      ]
+    },
+    {
+      "id": "hero",
+      "file": "hero.webp",
+      "z": 0.065,
+      "bounds": [
+        276,
+        377,
+        287,
+        152
+      ]
+    }
+  ],
+  "relief": {
+    "outline": [
+      [
+        559,
+        382
+      ],
+      [
+        552,
+        382
+      ],
+      [
+        546,
+        386
+      ],
+      [
+        522,
+        380
+      ],
+      [
+        499,
+        381
+      ],
+      [
+        476,
+        389
+      ],
+      [
+        456,
+        403
+      ],
+      [
+        429,
+        408
+      ],
+      [
+        402,
+        421
+      ],
+      [
+        355,
+        453
+      ],
+      [
+        334,
+        463
+      ],
+      [
+        330,
+        469
+      ],
+      [
+        331,
+        473
+      ],
+      [
+        328,
+        476
+      ],
+      [
+        282,
+        500
+      ],
+      [
+        282,
+        510
+      ],
+      [
+        279,
+        518
+      ],
+      [
+        279,
+        524
+      ],
+      [
+        285,
+        524
+      ],
+      [
+        298,
+        518
+      ],
+      [
+        304,
+        513
+      ],
+      [
+        314,
+        510
+      ],
+      [
+        316,
+        506
+      ],
+      [
+        333,
+        496
+      ],
+      [
+        368,
+        487
+      ],
+      [
+        372,
+        484
+      ],
+      [
+        389,
+        485
+      ],
+      [
+        397,
+        489
+      ],
+      [
+        404,
+        490
+      ],
+      [
+        412,
+        496
+      ],
+      [
+        419,
+        496
+      ],
+      [
+        421,
+        498
+      ],
+      [
+        464,
+        495
+      ],
+      [
+        482,
+        487
+      ],
+      [
+        494,
+        478
+      ],
+      [
+        509,
+        462
+      ],
+      [
+        519,
+        443
+      ],
+      [
+        525,
+        423
+      ],
+      [
+        536,
+        404
+      ],
+      [
+        549,
+        388
+      ]
+    ],
+    "ground": 490,
+    "terrain": [
+      [
+        0.46051167964404893,
+        0.49,
+        0.24,
+        0.25,
+        0.032
+      ],
+      [
+        0.53,
+        0.77,
+        0.47,
+        0.33,
+        0.035
+      ]
+    ],
+    "softEdge": true,
+    "thickness": 0.061411187052726746
+  },
+  "fill": {
+    "mask": "fill-mask.png",
+    "pixels": 35325
+  },
+  "files": {
+    "backdrop.webp": {
+      "sha256": "aec187d5d6a28565856be4051c54eb7b362fae2ed330d3aa089de661b381b514",
+      "bytes": 103910
+    },
+    "display.webp": {
+      "sha256": "c8c017b5938914de8dd929fa67cf668cdac05344946f2569769016d82fe15c26",
+      "bytes": 107236
+    },
+    "fill-mask.png": {
+      "sha256": "37d4bcda557cd3112ed2e1f3b1ac78866401ddfb9806926846ecafcc9b0a83dc",
+      "bytes": 2153
+    },
+    "hero.webp": {
+      "sha256": "89b0e5871a8e7bd316f17becb11ccfa1262dec82ad5217468f90c33fdb69eb5c",
+      "bytes": 53514
+    },
+    "original.webp": {
+      "sha256": "c4f488ecf3d2747f2ecc9bcd9c3c6db3030bc34e8057536e179392ee24e5b3fe",
+      "bytes": 87966
+    }
+  }
+}
